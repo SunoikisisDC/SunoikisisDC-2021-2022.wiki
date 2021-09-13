@@ -4,11 +4,11 @@
 1. **Thursday October 14 2021** [Text Encoding I: EpiDoc](Text-Encoding-I-EpiDoc) (Gabriel Bodard, Polina Yordanova) 
 1. **Thursday October 21 2021** [Text Analysis with Voyant](Text-Analysis-with-Voyant) (Christopher Ohge, …)
 1. **Thursday October 28 2021** [Text Encoding II: Objects](Text-Encoding-II-Objects) (Gabriel Bodard, Scott DiGiulio)
-1. **Thursday November 4 2021** [Philology II: Research with Treebanks](Philology-II-Research-with-Treebanks) (Nicole Iu, Francesco Mambrini, Marja Vierros)
+1. **Thursday November 4 2021** [Research with Treebanks](Research-with-Treebanks) (Nicole Iu, Francesco Mambrini, Marja Vierros)
 1. **Thursday November 11 2021** [Named Entity Recognition](Named-Entity-Recognition) (Monica Berti, Katie McDonough, Ludovic Moncla)
 1. **Thursday November 18 2021** [Translation and Text Alignment](Translation-and-Text-Alignment) (Chiara Palladino, Farnoosh Shamsian)
 1. **Thursday November 25 2021** [Text and Web Annotation](Text-and-Web-Annotation) (Monica Berti, Valeria Vitale)
-1. **Thursday December 2 2021** [Philology III: Computational Linguistics](Philology-III-Computational-Linguistics) (Alek Keersmaekers, Martina Astrid Rodda)
+1. **Thursday December 2 2021** [Computational Linguistics](Computational-Linguistics) (Alek Keersmaekers, Martina Astrid Rodda)
 1. **Thursday December 9 2021** (Leipzig only) session tba
 1. **Thursday December 16 2021** (Leipzig only) session tba
 
