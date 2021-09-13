@@ -1,5 +1,7 @@
 ## Sunoikisis Digital Classics, Fall 2021 programme
 
+All sessions are at 17:15–18:45 CEST/CET (German timezone)
+
 1. **Thursday October 7 2021** [Philological Search Tools](Philological-Search-Tools) (Gabriel Bodard, Peter Heslin, Alek Keersmaekers, James Tauber)
 1. **Thursday October 14 2021** [Text Encoding I: EpiDoc](Text-Encoding-I-EpiDoc) (Gabriel Bodard, Polina Yordanova) 
 1. **Thursday October 21 2021** [Text Analysis with Voyant](Text-Analysis-with-Voyant) (Christopher Ohge, …)
