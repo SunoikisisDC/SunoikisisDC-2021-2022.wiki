@@ -20,7 +20,7 @@ Slides: tba
 
 ### Further reading
 
-* tba
+* Lucia Vannini. 2018. "Review of Papyri.info". _RIDE_ 9 (2018). Available: https://doi.org/10.18716/ride.a.9.4
 
 ### Other resources
 
