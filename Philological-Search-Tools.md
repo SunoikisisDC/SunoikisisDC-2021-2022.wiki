@@ -20,6 +20,8 @@ Slides: tba
 
 ### Further reading
 
+* Brunner, Theodore F. (1993), “Classics and the Computer: The History of a Relationship.” In _Accessing Antiquity_, ed. Jon Solomon, 10-33. Tucson: U. Arizona Press.
+* Crane, Gregory. 2004. "Classics and the Computer: An End of the History." In _A Companion to Digital Humanities_, eds. Schreibman, Siemens, Unsworth, 46-55. Oxford: Blackwell. (http://www.digitalhumanities.org/companion/)
 * Lucia Vannini. 2018. "Review of Papyri.info". _RIDE_ 9 (2018). Available: https://doi.org/10.18716/ride.a.9.4
 
 ### Other resources
