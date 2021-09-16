@@ -34,6 +34,7 @@ In this session we will give an introduction to the concept of Treebanking (morp
 * Alek Keersmaekers et al. (2019). “Creating, Enriching and Valorising Treebanks of Ancient Greek: the ongoing Pedalion-project.” Paris. Available at: https://syntaxfest.github.io/syntaxfest19/proceedings/papers/paper_68.pdf
 * Mambrini, Francesco, 2019. “Nominal vs Copular Clauses in a Diachronic Corpus of Ancient Greek Historians.” _Journal of Greek Linguistics_ 19, 90-113. Available: https://doi.org/10.1163/15699846-01901003
 * Mambrini, F. and Passarotti, M. (2016). "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. A Treebank-Based Study." _Journal of Greek Linguistics_ 16 (2016:1), 87–116. Available: https://doi.org/10.1163/15699846-01601003
+* Francesca Dell'Oro, Helena Bermúdez Sabel & Paola Marongiu. 2020. “Implemented to Be Shared: the WoPoss Annotation of Semantic Modality in a Latin Diachronic Corpus.” _Sharing the Experience: Workflows for the Digital Humanities. Proceedings of the DARIAH-CH Workshop 2019_. Available: https://zenodo.org/record/3739440#.XzqoTZMzZTZ
 
 ### Other resources
 
