@@ -38,7 +38,9 @@ In this session, we will ...
 
 ### Other resources
 
-* tba
+* Ugarit: 
+* Alpheios: 
+* Projects using Ugarit
 
 ### Exercise
 
