@@ -40,4 +40,8 @@ In this session, we will
 
 ### Exercise
 
+* Option 1  
 Take a text in any language you want, and align it against one or more translations in Ugarit using bilingual alignment. How consistent can you be in the alignment? Write guidelines to address how standard linguistic and syntactic phenomena should be aligned across two languages. 
+
+* Option 2  
+Use the data from these alignments of the Iliad Book 1 and measure intersection data. 
