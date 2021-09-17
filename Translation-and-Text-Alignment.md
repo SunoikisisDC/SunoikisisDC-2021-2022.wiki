@@ -12,6 +12,7 @@ Slides: tba
 
 ### Session outline
 
+In this session, we will 
 * Overview on Text and Translation Alignment
 * Presentation of Ugarit
 * Overview of application in research and teaching
@@ -39,4 +40,4 @@ Slides: tba
 
 ### Exercise
 
-* tba
+Take a text in any language you want, and align it against one or more translations in Ugarit using bilingual alignment. How consistent can you be in the alignment? Write guidelines to address how standard linguistic and syntactic phenomena should be aligned across two languages. 
