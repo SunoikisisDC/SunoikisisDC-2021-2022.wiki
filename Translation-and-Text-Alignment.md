@@ -23,7 +23,7 @@ In this session, we will
 ### Seminar readings
 
 *  C. Palladino, Reading Texts in Digital Environments: Applications of Translation Alignment for Classical Language Learning. Journal of Interactive Technology and Pedagogy 18 (2020). Available: https://jitp.commons.gc.cuny.edu/reading-texts-in-digital-environments-applications-of-translation-alignment-for-classical-language-learning/ 
-* C. Palladino, M. Foradi, T. Yousef, Translation alignment for historical language learning: a case study. DHQ 15.3 (2021).
+* C. Palladino, M. Foradi, T. Yousef, Translation alignment for historical language learning: a case study. DHQ 15.3 (2021). Link TBA.
 
 ### Further reading
 
