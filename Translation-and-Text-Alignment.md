@@ -12,13 +12,8 @@ Slides: tba
 
 ### Session outline
 
-In this session, we will present Ugarit, a web-based tool for text and translation alignment, and provide an overview of its applications. 
-* Overview on Text and Translation Alignment
-* Presentation of Ugarit
-* Overview of application in research and teaching
-* Translation alignment in teaching and pedagogy
-* Using Ugarit and aligned data to evaluate different translations
-* Demo of Ugarit
+In this session, we will present Ugarit, a web-based tool for text and translation alignment, and provide an overview of its applications. First, we will introduce the notion of text and translation alignment, its foundations and methodologies across Humanities and Computer Science. Second, we will present Ugarit and give an overview of its main features. In the rest of the session, we will illustrate various applications and research projects that have used translation alignment or aligned data in Ugarit: 1. translation alignment for scholarly analysis of multilingual sources; 2. alignment to compare originals and translations in various languages; 3. translation alignment in teaching and pedagogy; 4. analysis on user behavior based on expertise and language background; 5. big data approaches and automated translation alignment.
+In the last part of the session, we will also offer a demo of Ugarit. 
 
 ### Seminar readings
 
@@ -35,12 +30,20 @@ In this session, we will present Ugarit, a web-based tool for text and translati
 * Raquel de Pedro (1999). The Translatability of Texts: A Historical Overview. Meta, XLIV, 4, 1999. Available: http://www3.uji.es/~aferna/EA0921/4a-Translatability.pdf
 * Maia Shukhoskvili, “Methodology of Translation Alignment of Georgian Text of Plato’s ‘Theaetetus,’” International Journal of Language and Linguistics 4, no. 4 (December 2017): 63–69. Available: http://ijllnet.com/journals/Vol_4_No_4_December_2017/8.pdf. 
 * Dimitar Iliev, “Laptops in the Auditorium: Facing Educational Challenges in Classics by Teaching Digital Tools,” Digital Presentation and Preservation of Cultural and Scientific Heritage, no. X (2020): 65–78. Available: https://dipp.math.bas.bg/images/2020/065-078_1.4_iDiPP2020-11_v.1c.pdf.
+* Anise Ferreira, Christopher Blackwell, and Chiara Palladino, “Edições digitais nas Clássicas: elementos de gênero na produção e leitura da língua grega e do latim,” Linha D’Água 33, no. 2 (July 24, 2020): 113–35. Available: https://doi.org/10.11606/issn.2236-4242.v33i2p113-135
 
 ### Other resources
 
-* Ugarit: 
-* Alpheios: 
-* Projects using Ugarit
+* Ugarit: http://ugarit.ialigner.com/
+* Alpheios: https://alpheios.net/ 
+
+#### Projects using Ugarit:
+* In language classrooms: Tufts University, Furman University, UNESP Brazil Araraquara, University of the Sciences Philadelphia, Dickinson College
+* Digital Rosetta Stone: https://rosetta-stone.dh.uni-leipzig.de/rs/the-digital-rosetta-stone/
+* Digital Fragmenta Historicorum Graecorum: http://www.dfhg-project.org/
+* Digital Agathemerus: http://digitalagathemerus.org/
+* Dynamic Lexicon: http://dynamiclexicon.com/
+* Master Thesis: Elias D. Eells, “Multilevel Alignment of Iliadic Texts” (Tufts University, 2021), https://www.proquest.com/openview/b492730369975b12b6adcde592d63f28/1?pq-origsite=gscholar&cbl=18750&diss=y
 
 ### Exercise
 
