@@ -12,7 +12,12 @@ Slides: tba
 
 ### Session outline
 
-* tba
+* Overview on Text and Translation Alignment
+* Presentation of Ugarit
+* Overview of application in research and teaching
+* Translation alignment in teaching and pedagogy
+* Using Ugarit and aligned data to evaluate different translations
+* Demo of Ugarit
 
 ### Seminar readings
 
@@ -26,6 +31,7 @@ Slides: tba
 * Philipp Koehn (2009). _Statistical Machine Translation_, Chapter 4: “Word-Based Models.” Cambridge University Press
 * Despoina Panou (2013). “Equivalence in Translation Theories: A Critical Evaluation, Theory and Practice.” _Language Studies_ 3.1, pp. 1-6. Available: http://www.academypublication.com/issues/past/tpls/vol03/01/01.pdf
 * Raquel de Pedro (1999). The Translatability of Texts: A Historical Overview. Meta, XLIV, 4, 1999. Available: http://www3.uji.es/~aferna/EA0921/4a-Translatability.pdf
+* Maia Shukhoskvili, “Methodology of Translation Alignment of Georgian Text of Plato’s ‘Theaetetus,’” International Journal of Language and Linguistics 4, no. 4 (December 2017): 63–69. Available: http://ijllnet.com/journals/Vol_4_No_4_December_2017/8.pdf. 
 
 ### Other resources
 
