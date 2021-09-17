@@ -48,10 +48,8 @@ In the last part of the session, we will also offer a demo of Ugarit.
 ### Exercise
 
 * Option 1  
-Take a text in any language you want, and align it against one or more translations in Ugarit using bilingual alignment. How consistent can you be in the alignment? Write guidelines to address how standard linguistic and syntactic phenomena should be aligned across two languages. 
+Take a text in any language you want, and align it against one or more translations in Ugarit using bilingual alignment. How consistent can you be in aligning the same types of words across the two languages? After the first attempt, write down guidelines to establish how linguistic and syntactic patterns in the source language should be aligned to the target language. Do another alignment (on the same text or another one) applying those guidelines as close as possible. 
+Do you achieve more consistency? Where was it difficult to respect the guidelines? Where was there space for choice or contradiction?
 
 * Option 2  
-Use the data from these alignments of the Iliad Book 1 and measure intersection data. 
-* http://www.ugarit.ialigner.com/text.php?id=28504
-* http://www.ugarit.ialigner.com/text.php?id=28502 
-* http://www.ugarit.ialigner.com/text.php?id=28503 
+For Computer Scientists and Coders: Use the data provided from these alignments of the Iliad Book 1 in Greek-Persian (http://www.ugarit.ialigner.com/text.php?id=28504, http://www.ugarit.ialigner.com/text.php?id=28502, http://www.ugarit.ialigner.com/text.php?id=28503). Extract the aligned pairs in tabular or XML format. Measure the intersection across the three English translations: where do the three translators overlap? Where do they differ? You can also try and measure various rates of alignment on each pair: 1-1, 1-N, N-1, N-N.  
