@@ -49,6 +49,6 @@ Take a text in any language you want, and align it against one or more translati
 
 * Option 2  
 Use the data from these alignments of the Iliad Book 1 and measure intersection data. 
-http://www.ugarit.ialigner.com/text.php?id=28504. 
-http://www.ugarit.ialigner.com/text.php?id=28502. 
-http://www.ugarit.ialigner.com/text.php?id=28503. 
+* http://www.ugarit.ialigner.com/text.php?id=28504
+* http://www.ugarit.ialigner.com/text.php?id=28502 
+* http://www.ugarit.ialigner.com/text.php?id=28503 
