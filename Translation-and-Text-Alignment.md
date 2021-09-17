@@ -12,7 +12,7 @@ Slides: tba
 
 ### Session outline
 
-In this session, we will ... 
+In this session, we will present Ugarit, a web-based tool for text and translation alignment, and provide an overview of its applications. 
 * Overview on Text and Translation Alignment
 * Presentation of Ugarit
 * Overview of application in research and teaching
@@ -49,3 +49,6 @@ Take a text in any language you want, and align it against one or more translati
 
 * Option 2  
 Use the data from these alignments of the Iliad Book 1 and measure intersection data. 
+http://www.ugarit.ialigner.com/text.php?id=28504
+http://www.ugarit.ialigner.com/text.php?id=28502
+http://www.ugarit.ialigner.com/text.php?id=28503
