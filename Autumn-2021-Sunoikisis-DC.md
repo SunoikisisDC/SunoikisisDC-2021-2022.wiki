@@ -4,7 +4,7 @@ All sessions are at 17:15–18:45 CEST/CET (German timezone)
 
 1. **Thursday October 7 2021** [Philological Search Tools](Philological-Search-Tools) (Gabriel Bodard, Peter Heslin, Alek Keersmaekers, James Tauber)
 1. **Thursday October 14 2021** [Text Encoding I: EpiDoc](Text-Encoding-I-EpiDoc) (Gabriel Bodard, Polina Yordanova) 
-1. **Thursday October 21 2021** [Text Analysis with Voyant](Text-Analysis-with-Voyant) (Christopher Ohge, …)
+1. **Thursday October 21 2021** [Text Analysis with Voyant](Text-Analysis-with-Voyant) (Gabriel Bodard, Christopher Ohge)
 1. **Thursday October 28 2021** [Text Encoding II: Objects](Text-Encoding-II-Objects) (Gabriel Bodard, Scott DiGiulio)
 1. **Thursday November 4 2021** [Research with Treebanks](Research-with-Treebanks) (Nicole Iu, Francesco Mambrini, Marja Vierros)
 1. **Thursday November 11 2021** [Named Entity Recognition](Named-Entity-Recognition) (Monica Berti, Katie McDonough, Ludovic Moncla)
