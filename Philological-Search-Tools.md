@@ -12,7 +12,7 @@ Slides: tba
 
 ### Session outline
 
-* tba
+In this session we will present a few tools and platforms available for searching and researching ancient Greek and Latin texts that are available online. These include simple online readers, search interfaces, open source tools, and linguistic research platforms. We shall then offer slightly more in-depth introductions to the [Scaife Viewer](https://scaife.perseus.org/), [Tristmegistos Words](https://www.trismegistos.org/words/) and [Diogenes v.4](https://d.iogen.es/d/)
 
 ### Seminar readings
 
