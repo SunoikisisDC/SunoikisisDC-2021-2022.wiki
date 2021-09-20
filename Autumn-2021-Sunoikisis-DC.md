@@ -1,4 +1,4 @@
-## Sunoikisis Digital Classics, Fall 2021 programme
+## Sunoikisis Digital Classics, Autumn 2021 programme
 
 All sessions are at 17:15–18:45 CEST/CET (German timezone)
 
