@@ -6,7 +6,7 @@ Thursday Oct 14, 17:15–18:45 CEST
 
 Convenors: Gabriel Bodard (U of London), Polina Yordanova (Helsinki)
 
-Youtube link: tba
+Youtube link: https://youtu.be/_yocloUZGfw
 
 Slides: tba
 
