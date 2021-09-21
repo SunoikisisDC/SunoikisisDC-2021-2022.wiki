@@ -6,7 +6,7 @@ Thursday Oct 7, 17:15–18:45 CEST
 
 Convenors: Gabriel Bodard (U of London), Peter Heslin (Durham), Alek Keersmaekers (KU Leuven), James Tauber (Eldarion)
 
-Youtube link: tba
+Youtube link: https://youtu.be/To7dBLjFV4M
 
 Slides: tba
 
