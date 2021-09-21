@@ -6,7 +6,7 @@ Thursday Nov 11, 17:15–18:45 CET
 
 Convenors: Monica Berti (Leipzig), Katie McDonough (Alan Turing Institute), Ludovic Moncla (INSA Lyon)
 
-Youtube link: tba
+Youtube link: https://youtu.be/qAjMooY-xzY
 
 Slides: tba
 
