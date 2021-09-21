@@ -6,7 +6,7 @@ Thursday Oct 28, 17:15–18:45 CEST
 
 Convenors: Gabriel Bodard (U of London), Scott DiGiulio (Mississippi State)
 
-Youtube link: tba
+Youtube link: https://youtu.be/Rr4DrbmQnB8
 
 Slides: tba
 
