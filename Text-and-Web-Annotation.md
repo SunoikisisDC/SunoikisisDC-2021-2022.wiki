@@ -6,7 +6,7 @@ Thursday Nov 25, 17:15–18:45 CET
 
 Convenors: Monica Berti (Leipzig), Valeria Vitale (Alan Turing Institute)
 
-Youtube link: tba
+Youtube link: https://youtu.be/sMElKoN51a4
 
 Slides: tba
 
