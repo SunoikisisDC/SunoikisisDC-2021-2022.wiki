@@ -12,7 +12,7 @@ Slides: tba
 
 ### Session outline
 
-* tba
+In this session we present text and web annotation, expanding a topic introduced in [Fall 2020](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/5-Web-Annotation). The goal of the session is twofold: 1) describe standards for annotations of historical texts returning to topics described in sessions 5 [Research with Treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Research-with-Treebanks) and 6 (Named Entity Recognition)(https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Named-Entity-Recognition); 2) look at some common tools for collaborative annotation of digital and web resources. Dr. Berti will talk about INCEpTION and WebAnno, and their use in philological research. Dr Vitale will talk about ... 
 
 ### Seminar readings
 
