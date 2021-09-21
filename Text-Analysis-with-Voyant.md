@@ -6,7 +6,7 @@ Thursday Oct 21, 17:15–18:45 CEST
 
 Convenors: Gabriel Bodard (U of London), Christopher Ohge (U of London)
 
-Youtube link: tba
+Youtube link: https://youtu.be/bKvhmgk1uVo
 
 Slides: tba
 
