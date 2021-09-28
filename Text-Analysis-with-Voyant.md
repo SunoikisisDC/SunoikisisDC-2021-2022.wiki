@@ -27,7 +27,7 @@ This session will focus on a range of approaches in digital text analysis, which
 
 ### Other resources
 
-* [Voyant Tools: Getting started](https://voyant-tools.org/docs/)
+* [Voyant Tools: Getting started](https://voyant-tools.org/docs/#!/guide/start)
 
 ### Exercise
 
