@@ -16,15 +16,14 @@ In this session we will present a few tools and platforms available for searchin
 
 ### Seminar readings
 
-* tba
+* Anna Krohn & Gregory Crane. 2014. "Technology and Greek in the Translation Course." In _Classical Association Annual Conference, Nottingham, England_. University of Nottingham. Available: http://hdl.handle.net/10427/002047
+* Lucia Vannini. 2018. "Review of Papyri.info". _RIDE_ 9 (2018). Available: https://doi.org/10.18716/ride.a.9.4
 
 ### Further reading
 
 * Theodore F. Brunner. 1993. “Classics and the Computer: The History of a Relationship.” In _Accessing Antiquity_, ed. Jon Solomon, 10-33. Tucson: U. Arizona Press.
 * Gregory Crane. 2004. "Classics and the Computer: An End of the History." In _A Companion to Digital Humanities_, eds. Schreibman, Siemens, Unsworth, 46-55. Oxford: Blackwell. Available: [http://www.digitalhumanities.org/companion/](http://www.digitalhumanities.org/companion/view?docId=blackwell/9781405103213/9781405103213.xml&chunk.id=ss1-2-4&toc.depth=1&toc.id=ss1-2-4&brand=default)
-* Anna Krohn, Gregory Crane. 2014. "Technology and Greek in the Translation Course." In _Classical Association Annual Conference, Nottingham, England_. University of Nottingham. Available: http://hdl.handle.net/10427/002047
 * Stephen Andrew Sansom. 2019. "Review: Perseus Digital Library Scaife Viewer." _Society for Classical Studies_, Mar 1, 2019. Available: https://classicalstudies.org/scs-blog/stephen-andrew-sansom/review-perseus-digital-library-scaife-viewer
-* Lucia Vannini. 2018. "Review of Papyri.info". _RIDE_ 9 (2018). Available: https://doi.org/10.18716/ride.a.9.4
 
 ### Other resources
 
