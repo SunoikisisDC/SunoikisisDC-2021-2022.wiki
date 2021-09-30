@@ -20,7 +20,7 @@ In this session we will introduce the principles of XML markup for transcription
 
 ### Further reading
 
-* tba
+* Irene Vagionakis. 2021. “Cretan Institutional Inscriptions: A New EpiDoc Database” _Journal of the Text Encoding Initiative_. Available: https://doi.org/10.4000/jtei.3570
 
 ### Other resources
 
