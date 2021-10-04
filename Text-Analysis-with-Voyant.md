@@ -16,16 +16,17 @@ This session will focus on a range of approaches in digital text analysis, which
 
 ### Seminar readings
 
-* Burrows, J. F. ‘Textual Analysis’, in A Companion to Digital Humanities (Blackwell, 2004) http://www.digitalhumanities.org//companion/view?docId=blackwell/9781405103213/9781405103213.xml&chunk.id=ss1-4-4&toc.depth=1&toc.id=ss1-4-4&brand=9781405103213_brand
-
-* Ohge, Christopher and Olsen-Smith, Steven. Computation and Digital Text Analysis at Melville's Marginalia Online, Leviathan: A Journal of Melville Studies 20.2 (June 2018). https://muse.jhu.edu/issue/38709
+* …
 
 ### Further reading
 
-* Hawkins, Laura F., “Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries”, *Digital Humanities Quarterly* 12.1, 2018, http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html.
+* J.F. Burrows. 2004. “Textual Analysis.” _Companion to Digital Humanities_ (Blackwell, 2004). Available: http://www.digitalhumanities.org//companion/view?docId=blackwell/9781405103213/9781405103213.xml&chunk.id=ss1-4-4&toc.depth=1&toc.id=ss1-4-4&brand=9781405103213_brand
+* Hawkins, Laura F., “Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries”, *Digital Humanities Quarterly* 12.1, 2018. Available: http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html.
+* Ohge, Christopher and Olsen-Smith, Steven. 2018. “Computation and Digital Text Analysis at Melville's Marginalia Online.’ _Leviathan: A Journal of Melville Studies_ 20.2. Available: http://muse.jhu.edu/issue/38709
 * Rockwell, Geoffrey and Sinclair, Stéfan, “The Swallow Flies Swiftly Through: An Analysis of Humanist”, in *Hermeneutica. Computer-Assisted Interpretation in the Humanities*, Cambridge, Massachusetts, MIT Press, 2016, http://hermeneuti.ca/swallow-flies.
 * Rockwell, Geoffrey and Sinclair, Stéfan, *Hermeneutica. Computer-Assisted Interpretation in the Humanities*, Cambridge, Massachusetts, MIT Press, 2016. Companion website: http://hermeneuti.ca.
 * Rockwell, Geoffrey, “What is Text Analysis, Really?”, *Literary and Linguistic Computing* 18.2, 2003, 209-219. Available: http://www.geoffreyrockwell.com/publications/WhatIsTAnalysis.pdf.
+* Justin A. Stover & Mike Kestermont. 2016. “The Authorship of the _Historia Augusta_: Two new computational studies.” _BICS_ 59.2, pp. 140-157. Available: https://doi.org/10.1111/j.2041-5370.2016.12043.x
 
 ### Other resources
 
