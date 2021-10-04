@@ -18,7 +18,7 @@ This session will focus on a range of approaches in digital text analysis, which
 
 * Burrows, J. F. ‘Textual Analysis’, in A Companion to Digital Humanities (Blackwell, 2004) http://www.digitalhumanities.org//companion/view?docId=blackwell/9781405103213/9781405103213.xml&chunk.id=ss1-4-4&toc.depth=1&toc.id=ss1-4-4&brand=9781405103213_brand
 
-* Ohge, Christopher and Olsen-Smith, Steven. Computation and Digital Text Analysis at Melville's Marginalia Online, Leviathan: A Journal of Melville Studies 20.2 (June 2018).
+* Ohge, Christopher and Olsen-Smith, Steven. Computation and Digital Text Analysis at Melville's Marginalia Online, Leviathan: A Journal of Melville Studies 20.2 (June 2018). https://muse.jhu.edu/issue/38709
 
 ### Further reading
 
