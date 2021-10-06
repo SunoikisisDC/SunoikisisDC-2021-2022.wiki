@@ -40,4 +40,5 @@ In this session we will present a few tools and platforms available for searchin
 
 1. Choose at least two or three of the search tools demonstrated or discussed in this session, and use them to explore a text or aspect of Greek and Latin language that you are familiar with or that interests you.
 1. You could also explore a text in a language that you do not know well (have a translation handy for reference) and see what you can learn about the individual words, parts of speech, forms, structure, etc.
-1. 
+1. Think about the sorts of questions you might want to ask of your text or language.
+1. What search and browse features are offered by the different tools? How do they compare with one another? What can you do with these tools that you cannot do with Google? (And vice versa?)
