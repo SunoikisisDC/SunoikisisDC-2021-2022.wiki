@@ -8,7 +8,7 @@ Convenors: Gabriel Bodard (U of London), Peter Heslin (Durham), Alek Keersmaeker
 
 Youtube link: https://youtu.be/To7dBLjFV4M
 
-Slides: tba
+Slides: [Online presentation](http://tinyurl.com/d36d5wpj); [download PDF](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Autumn/1-Pilological-Search-Tools.pdf)
 
 ### Session outline
 
