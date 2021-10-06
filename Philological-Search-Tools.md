@@ -27,8 +27,17 @@ In this session we will present a few tools and platforms available for searchin
 
 ### Other resources
 
-* tba
+* [Scaife Viewer](https://scaife.perseus.org/)
+* [Trismegistos Words](https://www.trismegistos.org/words/)
+* [Diogenes v.4](https://d.iogen.es/d/)
+* [Perseus Search](http://www.perseus.tufts.edu/hopper/search)
+* [Papyri.info Search](http://papyri.info/search/)
+* [EAGLE search](https://www.eagle-network.eu/basic-search/)
+* [Logeion](https://logeion.uchicago.edu/)
+* [InsAph search](http://insaph.kcl.ac.uk/iaph2007/search/search_text.html)
 
 ### Exercise
 
-* tba
+1. Choose at least two or three of the search tools demonstrated or discussed in this session, and use them to explore a text or aspect of Greek and Latin language that you are familiar with or that interests you.
+1. You could also explore a text in a language that you do not know well (have a translation handy for reference) and see what you can learn about the individual words, parts of speech, forms, structure, etc.
+1. 
