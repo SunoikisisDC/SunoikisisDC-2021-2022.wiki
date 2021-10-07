@@ -31,3 +31,4 @@ Individual session pages list bibliographies on each topic. For general, introdu
 * _Crossing Experiences in Digital Epigraphy: From Practice to Discipline_ (2018). Edited by Annamaria De Santis and Irene Rossi. De Gruyter. Available: https://doi.org/10.1515/9783110607208
 * _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_ (2019). Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter. Available: https://doi.org/10.1515/9783110599572
 * _Linked Ancient World Data: Practical Introductions_ (2020). Edited by Paul Dilley, Ryan Horne & Sarah Bond. _ISAW Papers_ 20. Available (forthcoming): http://dlib.nyu.edu/awdl/isaw/isaw-papers/20/
+* _Digital Editions of Historical Fragmentary Texts_ (2021). Monica Berti. Digital Classics Books, Band 5. Heidelberg: Propylaeum. Available at https://doi.org/10.11588/propylaeum.898
