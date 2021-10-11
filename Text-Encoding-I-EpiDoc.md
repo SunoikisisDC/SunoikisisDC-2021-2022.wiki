@@ -16,7 +16,7 @@ In this session we will introduce the principles of XML markup for transcription
 
 ### Seminar readings
 
-* tba
+* Irene Vagionakis. 2021. “Cretan Institutional Inscriptions: A New EpiDoc Database” _Journal of the Text Encoding Initiative_. Available: https://doi.org/10.4000/jtei.3570
 
 ### Further reading
 
@@ -31,7 +31,6 @@ In this session we will introduce the principles of XML markup for transcription
 * Liuzzo, Pietro Maria. “Chapter 2: Comparing Inscriptions” _Digital Approaches to Ethiopian and Eritrean Studies_. Aethiopica Supplement 8. Harrassowitz Verlag, 2019. Pp. 47–74. Available: https://doi.org/10.2307/j.ctvrnfr3q
 * Charlotte Roueché, 'Digitizing Inscribed Texts', in Text Editing, Print and the Digital World (Ashgate, 2008) pp. 159–168.
 * Joshua D. Sosin, 'Digital Papyrology', Congress of the International Association of Papyrologists, 19 August 2010, Geneva. Available: http://blog.stoa.org/archives/1263
-* Irene Vagionakis. 2021. “Cretan Institutional Inscriptions: A New EpiDoc Database” _Journal of the Text Encoding Initiative_. Available: https://doi.org/10.4000/jtei.3570
 
 ### Other resources
 
