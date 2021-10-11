@@ -28,7 +28,7 @@ In this session we will introduce the principles of XML markup for transcription
 * G. Bodard & S. Stoyanova (2016). “Epigraphers and Encoders: Strategies for Teaching and Learning Digital Epigraphy.” In Bodard/Romanello (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_. (London: Ubiquity Press). Pp. 51–68. Available: http://dx.doi.org/10.5334/bat.d
 * H. Cayless, C. Roueché et al., "Epigraphy in 2017." _Digital Humanities Quarterly_ 3.1 (2009). Available: http://digitalhumanities.org/dhq/vol/3/1/000030/000030.html
 * S. Dee, M. Foradi & F. Saric. 2016. “Learning by Doing: Learning to Implement the TEI Guidelines Through Digital Classics Publication.” In: Romanello M. & Bodard G (eds.), _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.b
-* Liuzzo, Pietro Maria. “Chapter 2: Comparing Inscriptions” _Digital Approaches to Ethiopian and Eritrean Studies_. Aethiopica Supplement 8. Harrassowitz Verlag, 2019. Pp. 47–74. Available: https://doi.org/10.2307/j.ctvrnfr3q
+* Liuzzo, Pietro Maria. “Chapter 2: Comparing Inscriptions” _Digital Approaches to Ethiopian and Eritrean Studies_. Aethiopica Supplement 8. Harrassowitz Verlag, 2019. Pp. 47–74. Available: https://doi.org/10.2307/j.ctvrnfr3q.8
 * Charlotte Roueché, 'Digitizing Inscribed Texts', in Text Editing, Print and the Digital World (Ashgate, 2008) pp. 159–168.
 * Joshua D. Sosin, 'Digital Papyrology', Congress of the International Association of Papyrologists, 19 August 2010, Geneva. Available: http://blog.stoa.org/archives/1263
 
