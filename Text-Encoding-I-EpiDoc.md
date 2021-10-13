@@ -37,6 +37,8 @@ In this session we will introduce the principles of XML markup for transcription
 
 * [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)
 * [EpiDoc Quick-reference sheet](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)
+* [EFES User Guide](https://github.com/EpiDoc/EFES/wiki/User-Guide)
+* [EpiDoc training videos](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials)
 * [Leiden System](https://en.wikipedia.org/wiki/Leiden_System)
 * [TEI Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/)
 
@@ -52,3 +54,10 @@ In this session we will introduce the principles of XML markup for transcription
      * Greek inscriptions: [PHI](https://inscriptions.packhum.org/), [AIUK collections on AIO](https://www.atticinscriptions.com/browse/bysource/). Suggestions: [PH2302](https://inscriptions.packhum.org/text/2302), [PH334064](https://inscriptions.packhum.org/text/334064), [AIUK 2 no. 5](https://www.atticinscriptions.com/inscription/AIUK2/5?text_type=greek), [AIUK 2 no. 8](https://www.atticinscriptions.com/inscription/AIUK2/8?text_type=greek).
      * Papyri: [Papyri.info](http://papyri.info). Suggestions: [BGU 1.4](http://papyri.info/ddbdp/bgu;1;4), [P.Oxy 5364](http://papyri.info/ddbdp/p.oxy;83;5364).
      * English inscriptions: [Download archive](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/gravestones.zip). Suggestions: 4334688516_155ff19988_o.jpg, 11402116453_87a952462e_h.jpg.
+
+#### Exercise 2 (optional)
+
+* If you would like to see how your EpiDoc looks when transformed into web pages ready for publication, you may optionally choose to download and install the [EFES](http://github.com/EpiDoc/EFES) platform, and place your XML files in the folder `/content/xml/epidoc/`. Instructions and useful links below:
+   * [Video tutorial on installing and using EFES](https://youtu.be/zk4Pt3MdJpg) (20 minutes)
+   * [Download and extract EFES](http://github.com/EpiDoc/EFES)
+   * User Guide: [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
