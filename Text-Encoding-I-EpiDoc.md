@@ -42,8 +42,8 @@ In this session we will introduce the principles of XML markup for transcription
 
 ### Exercise
 
-1. In preparation for this session, you should install and activate the 30-day free demo version of the [Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html).
-   * (If you prefer not to install the trial version of Oxygen, you may also work with [Sublime Text Editor](https://www.sublimetext.com/) or [Atom Editor](https://atom.io/), or even a simple text editor on your computer.
+1. In preparation for this session, you should install and activate the 30-day free trial version of the [Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html).
+   * (If you prefer not to install the trial version of Oxygen, you may also work with [Sublime Text Editor](https://www.sublimetext.com/) or [Atom Editor](https://atom.io/), or even a simple text editor on your computer.)
 1. Create EpiDoc files for 2 or 3 inscriptions or papyri of your choice. Encode the features of the ancient text using the Leiden-to-Epidoc equivalencies presented in this session.
    * You may use a copy of the [EpiDoc XML Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml) to start each new text.
    * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/), or [IOSPE](https://iospe.kcl.ac.uk/), or [CGRN](http://cgrn.ulg.ac.be/).
