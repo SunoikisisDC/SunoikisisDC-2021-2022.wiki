@@ -8,7 +8,7 @@ Convenors: Gabriel Bodard (U of London), Polina Yordanova (Helsinki)
 
 Youtube link: https://youtu.be/_yocloUZGfw
 
-Slides: tba
+Slides: [Google Presentation](https://docs.google.com/presentation/d/1AL-oYViA_G9BW1hxYoKV9MpwNDQD1h_cKIH76B5y7WU/present)
 
 ### Session outline
 
