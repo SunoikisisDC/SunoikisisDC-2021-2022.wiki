@@ -36,9 +36,19 @@ In this session we will introduce the principles of XML markup for transcription
 ### Other resources
 
 * [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)
+* [EpiDoc Quick-reference sheet](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)
 * [Leiden System](https://en.wikipedia.org/wiki/Leiden_System)
 * [TEI Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/)
 
 ### Exercise
 
-* tba
+1. In preparation for this session, you should install and activate the 30-day free demo version of the [Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html).
+   * (If you prefer not to install the trial version of Oxygen, you may also work with [Sublime Text Editor](https://www.sublimetext.com/) or [Atom Editor](https://atom.io/), or even a simple text editor on your computer.
+1. Create EpiDoc files for 2 or 3 inscriptions or papyri of your choice. Encode the features of the ancient text using the Leiden-to-Epidoc equivalencies presented in this session.
+   * You may use a copy of the [EpiDoc XML Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml) to start each new text.
+   * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/), or [IOSPE](https://iospe.kcl.ac.uk/), or [CGRN](http://cgrn.ulg.ac.be/).
+   * Possible sources of the texts:
+     * Latin inscriptions: [EDH](https://edh-www.adw.uni-heidelberg.de/home/), [EDR](http://www.edr-edr.it/). Suggestions: [HD000063](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000063), [HD000319](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000319), [EDR000014](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?id_nr=EDR000014), [EDR000015](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&id_nr=EDR000015).
+     * Greek inscriptions: [PHI](https://inscriptions.packhum.org/), [AIUK collections on AIO](https://www.atticinscriptions.com/browse/bysource/). Suggestions: [PH2302](https://inscriptions.packhum.org/text/2302), [PH334064](https://inscriptions.packhum.org/text/334064), [AIUK 2 no. 5](https://www.atticinscriptions.com/inscription/AIUK2/5?text_type=greek), [AIUK 2 no. 8](https://www.atticinscriptions.com/inscription/AIUK2/8?text_type=greek).
+     * Papyri: [Papyri.info](http://papyri.info). Suggestions: [BGU 1.4](http://papyri.info/ddbdp/bgu;1;4), [P.Oxy 5364](http://papyri.info/ddbdp/p.oxy;83;5364).
+     * English inscriptions: [Download archive](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/gravestones.zip). Suggestions: 4334688516_155ff19988_o.jpg, 11402116453_87a952462e_h.jpg.
