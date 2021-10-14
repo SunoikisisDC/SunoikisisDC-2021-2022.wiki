@@ -8,7 +8,7 @@ Convenors: Gabriel Bodard (U of London), Polina Yordanova (Helsinki)
 
 Youtube link: https://youtu.be/_yocloUZGfw
 
-Slides: [Google Presentation](https://docs.google.com/presentation/d/1AL-oYViA_G9BW1hxYoKV9MpwNDQD1h_cKIH76B5y7WU/present)
+Slides: [Google Presentation](https://docs.google.com/presentation/d/1AL-oYViA_G9BW1hxYoKV9MpwNDQD1h_cKIH76B5y7WU/present) ; [downloadable PDF](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Autumn/2-Text-Encoding-I-EpiDoc.pdf)
 
 ### Session outline
 
