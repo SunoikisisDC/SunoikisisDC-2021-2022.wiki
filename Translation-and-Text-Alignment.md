@@ -18,7 +18,7 @@ In the last part of the session, we will also offer a demo of Ugarit.
 ### Seminar readings
 
 *  C. Palladino, Reading Texts in Digital Environments: Applications of Translation Alignment for Classical Language Learning. Journal of Interactive Technology and Pedagogy 18 (2020). Available: https://jitp.commons.gc.cuny.edu/reading-texts-in-digital-environments-applications-of-translation-alignment-for-classical-language-learning/ 
-* C. Palladino, M. Foradi, T. Yousef, Translation alignment for historical language learning: a case study. DHQ 15.3 (2021). Link TBA.
+* C. Palladino, M. Foradi, T. Yousef, Translation alignment for historical language learning: a case study. DHQ 15.3 (2021). Available: http://www.digitalhumanities.org/dhq/vol/15/3/000563/000563.html.
 * Tariq Yousef (2019), "Ugarit: Translation Alignment Visualization". LEVIA’19: Leipzig Symposium on Visualization in Applications 2019. Leipzig. Available: https://osf.io/thsp5.
 
 ### Further readings 
