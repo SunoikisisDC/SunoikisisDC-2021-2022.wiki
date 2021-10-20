@@ -31,7 +31,9 @@ This session will focus on a range of approaches in digital text analysis, which
 
 * [Voyant Tools: Getting started](https://voyant-tools.org/docs/#!/guide/start)
 * [Diorisis Ancient Greek Corpus](https://figshare.com/articles/dataset/The_Diorisis_Ancient_Greek_Corpus/6187256)
-* [Visualization in Melville's Marginalia](http://melvillesmarginalia.org/pages/policies#visualization)
+* Projects and data from examples:
+  1. Aelian's NA (tba) ([ZIP of 16 books of NA (Perseus)](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/data/Aelian-16-books.zip); [lemmata (from Diorisis)](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/data/Aelian_DA_lemmatized.txt))
+  1. [Visualization in Melville's Marginalia](http://melvillesmarginalia.org/pages/policies#visualization)
 
 ### Exercise
 
