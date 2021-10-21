@@ -8,7 +8,7 @@ Convenors: Aurélien Berra (Paris-Nanterre), Gabriel Bodard (U of London), Chris
 
 Youtube link: https://youtu.be/bKvhmgk1uVo
 
-Slides: tba
+Slides can be accessed [here](https://docs.google.com/presentation/d/1FbFOpTF6TOqyXu5XqhEkO-Q5DZ3SAJLgU_5wJ6dUmzE/edit?usp=sharing).
 
 ### Session outline
 
