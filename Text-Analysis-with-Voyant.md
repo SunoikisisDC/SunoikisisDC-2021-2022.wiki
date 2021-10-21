@@ -39,4 +39,6 @@ This session will focus on a range of approaches in digital text analysis, which
 
 ### Exercise
 
-* tba
+* Select an Ancient Greek or Latin (or translated) text to analyse and import it into [Voyant Tools](https://voyant-tools.org/)
+* Explore several tools, and test the effect of applying a stopword list to understand the interest of this typical pre-processing step (Voyant provides customisable lists for many languages): What do you observe? Which types of analysis or visualisation were most useful to get insights into your corpus, and why?
+* Do the same analysis again on a lemmatised text (if you have used one of the texts suggested below, we also provide lemmatised versions): What is the impact of such linguistic pre-processing on your interpretation?
