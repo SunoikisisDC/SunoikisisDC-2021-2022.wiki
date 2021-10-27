@@ -28,7 +28,9 @@ In session we will build on the discussion in "Text Encoding I: EpiDoc," where w
 
 ### Other resources
 
-* tba
+* [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)
+* [EpiDoc training videos](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials)
+* [Description and History Quick-reference sheet](https://github.com/EpiDoc/Training-materials/raw/master/Quickrefs/structure-cheatsheet.pdf)
 
 ### Exercise
 
