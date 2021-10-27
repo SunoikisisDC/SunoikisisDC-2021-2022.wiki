@@ -8,7 +8,7 @@ Convenors: Gabriel Bodard (U of London), Scott DiGiulio (Mississippi State)
 
 Youtube link: https://youtu.be/Rr4DrbmQnB8
 
-Slides: tba
+Slides: [view presentation](tinyurl.com/EpiDocObjects); download PDF (tba)
 
 ### Session outline
 
@@ -34,4 +34,5 @@ In session we will build on the discussion in "Text Encoding I: EpiDoc," where w
 
 ### Exercise
 
-* Take a few of the objects whose inscriptions you encoded [for the previous session](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Encoding-I-EpiDoc#exercise), or any other inscriptions (or even uninscribed objects) you are interested in or know well, and attempt to encode any of the contextual, descriptive and historical information about them that you can in EpiDoc, as described in this video, the EpiDoc Guidelines and the Quick-reference sheet given above.
+1. Take a few of the objects whose inscriptions you encoded [for the previous session](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Encoding-I-EpiDoc#exercise), or any other inscriptions (or even uninscribed objects) you are interested in or know well.
+2. Attempt to encode any of the contextual, descriptive and historical information about these objects that you can in EpiDoc, as described in this video, the EpiDoc Guidelines and the Quick-reference sheet given above.
