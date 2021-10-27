@@ -34,4 +34,4 @@ In session we will build on the discussion in "Text Encoding I: EpiDoc," where w
 
 ### Exercise
 
-* tba
+* Take a few of the objects whose inscriptions you encoded [for the previous session](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Encoding-I-EpiDoc#exercise), or any other inscriptions (or even uninscribed objects) you are interested in or know well, and attempt to encode any of the contextual, descriptive and historical information about them that you can in EpiDoc, as described in this video, the EpiDoc Guidelines and the Quick-reference sheet given above.
