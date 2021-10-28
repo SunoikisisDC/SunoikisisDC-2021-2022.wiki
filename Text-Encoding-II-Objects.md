@@ -8,7 +8,7 @@ Convenors: Gabriel Bodard (U of London), Scott DiGiulio (Mississippi State)
 
 Youtube link: https://youtu.be/Rr4DrbmQnB8
 
-Slides: [view presentation](tinyurl.com/EpiDocObjects); [download PDF](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Autumn/4-Text-Encoding-II-%20Objects.pdf)
+Slides: [view presentation](http://tinyurl.com/EpiDocObjects); [download PDF](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Autumn/4-Text-Encoding-II-%20Objects.pdf)
 
 ### Session outline
 
