@@ -16,31 +16,34 @@ In this session we will give an introduction to the concept of Treebanking (morp
 
 ### Seminar readings
 
-* tba
+* Mambrini, F. (2016). "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In Romanello M. & Bodard G, Digital Classics Outside the Echo-Chamber. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.f
+* Vierros, M. (2018). Linguistic Annotation of the Digital Papyrological Corpus: Sematia. In Nicola Reggiani (Editor), Digital Papyrology II: Case Studies on the Digital Edition of Ancient Greek Papyri (pp. 105–118). Berlin, Boston: De Gruyter. Available: [https://doi.org/10.1515/9783110547450-006](https://doi.org/10.1515/9783110547450-006)
 
 ### Further reading
 
-* Mambrini, F. (2016). "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In Romanello M. & Bodard G, Digital Classics Outside the Echo-Chamber. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.f
-* Vierros, M. (2018). Linguistic Annotation of the Digital Papyrological Corpus: Sematia. In Nicola Reggiani (Editor), Digital Papyrology II: Case Studies on the Digital Edition of Ancient Greek Papyri (pp. 105–118). Berlin, Boston: De Gruyter. Available: [https://doi.org/10.1515/9783110547450-006](https://doi.org/10.1515/9783110547450-006)
 * Bamman, D. and Crane, G. (2011). The Ancient Greek and Latin Dependency Treebanks. Language Technology for Cultural Heritage (pp. 79–98). Available: http://people.ischool.berkeley.edu/~dbamman/pubs/pdf/latech2011.pdf
 * Celano, Giuseppe G. A and Gregory Crane (2015). "Semantic Role Annotation in the Ancient Greek Dependency Treebank." In Dickinson Markus et al., _Proceedings of the Fourteenth International Workshop on Treebanks and linguistic Theories_ (TLT14), 26-34. Available: http://tlt14.ipipan.waw.pl/files/4614/5063/3858/TLT14_proceedings.pdf
 * Celano, Giuseppe G.A. (2019). "The Dependency Treebanks for Ancient Greek and Latin." In Monica Berti (ed), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution._ De Gruyter. Pp. 279–298. Available: https://doi.org/10.1515/9783110599572-016
-* Reggiani, Nicola, 2017. "New Trends in Papyrology. Quantitative anaysis of textual data: past and future of computational linguistics applied to papyrology." Chapter 7.1 in _Digital Papyrology I: Methods, Tools and Trends_. De Gruyter. Pp. 178–189. Available: https://doi.org/10.1515/9783110547474-007
-* Smith, Neel, 2016. "Morphological Analysis of Historical Languages." _Bulletin of the Institute of Classical Studies_ 59.2, 89–102. Available: https://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12040.x 
-* Gorman, Vanessa B. & Robert J. Gorman (2016). “Approaching Questions of Text Reuse in Ancient Greek Using Computational Syntactic Stylometry.” _Open Linguistics_ 2, 500-510. Available: https://doi.org/10.1515/opli-2016-0026
-* Passarotti, Marco (2019). "The Project of the Index Thomisticus Treebank." In Monica Berti (ed), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Pp. 299–320. Available: https://doi.org/10.1515/9783110599572-017
+* Francesca Dell'Oro, Helena Bermúdez Sabel & Paola Marongiu. 2020. “Implemented to Be Shared: the WoPoss Annotation of Semantic Modality in a Latin Diachronic Corpus.” _Sharing the Experience: Workflows for the Digital Humanities. Proceedings of the DARIAH-CH Workshop 2019_. Available: https://zenodo.org/record/3739440#.XzqoTZMzZTZ
 * Gorman, Robert J. (2019). “Author Identification of Short Texts Using Dependency Treebanks without Vocabulary.”  _Digital Scholarship in the Humanities_. Available: https://doi.org/10.1093/llc/fqz070
+* Gorman, Vanessa B. & Robert J. Gorman (2016). “Approaching Questions of Text Reuse in Ancient Greek Using Computational Syntactic Stylometry.” _Open Linguistics_ 2, 500-510. Available: https://doi.org/10.1515/opli-2016-0026
 * Haug, Dag. 2015. “Treebanks in historical linguistic research.” In Carlotta Viti (ed.), _Perspectives on Historical Syntax_, Benjamins, pp. 188-202. http://folk.uio.no/daghaug/historical-treebanks.pdf
 * Alek Keersmaekers et al. (2019). “Creating, Enriching and Valorising Treebanks of Ancient Greek: the ongoing Pedalion-project.” Paris. Available at: https://syntaxfest.github.io/syntaxfest19/proceedings/papers/paper_68.pdf
 * Mambrini, Francesco, 2019. “Nominal vs Copular Clauses in a Diachronic Corpus of Ancient Greek Historians.” _Journal of Greek Linguistics_ 19, 90-113. Available: https://doi.org/10.1163/15699846-01901003
 * Mambrini, F. and Passarotti, M. (2016). "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. A Treebank-Based Study." _Journal of Greek Linguistics_ 16 (2016:1), 87–116. Available: https://doi.org/10.1163/15699846-01601003
-* Francesca Dell'Oro, Helena Bermúdez Sabel & Paola Marongiu. 2020. “Implemented to Be Shared: the WoPoss Annotation of Semantic Modality in a Latin Diachronic Corpus.” _Sharing the Experience: Workflows for the Digital Humanities. Proceedings of the DARIAH-CH Workshop 2019_. Available: https://zenodo.org/record/3739440#.XzqoTZMzZTZ
+* Reggiani, Nicola, 2017. "New Trends in Papyrology. Quantitative anaysis of textual data: past and future of computational linguistics applied to papyrology." Chapter 7.1 in _Digital Papyrology I: Methods, Tools and Trends_. De Gruyter. Pp. 178–189. Available: https://doi.org/10.1515/9783110547474-007
+* Passarotti, Marco (2019). "The Project of the Index Thomisticus Treebank." In Monica Berti (ed), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Pp. 299–320. Available: https://doi.org/10.1515/9783110599572-017
+* Smith, Neel, 2016. "Morphological Analysis of Historical Languages." _Bulletin of the Institute of Classical Studies_ 59.2, 89–102. Available: https://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12040.x 
 
 ### Other resources
 
-* tba
+* [PapyGreek](https://papygreek.hum.helsinki.fi/)
+* [DendroSearch](http://en.pedalion.org/node/205069)
+* [Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3)](https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf) (esp p. 3-21; 24; 26)
+* [Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0.](https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines) (esp. Chapter 3, including analysis of the hyperlinked examples)
 
 ### Exercise
 
 1. Watch the [Greek and Latin Treebanking Tutorial](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-6-Treebanking-1) offered by Vanessa Gorman and Polina Yordanova, and attempt to annotate either the Greek (Aesop) or Latin (Phaedrus) sentences given at the bottom of that session page using Arethusa.
+
 2. (DendroSearch exercise TBA)
