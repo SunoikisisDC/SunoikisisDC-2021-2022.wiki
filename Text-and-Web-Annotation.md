@@ -16,7 +16,7 @@ In this session we present text and web annotation, expanding a topic introduced
 
 ### Seminar readings
 
-* Vitale, V., de Soto, P., Simon, R., Barker, E., Isaksen, L. Kahn, R., (2021), "Pelagios – Connecting Histories of Place. Part I: Methods and Tools". International Journal of Humanities and Arts Computing, Volume 15 Issue 1-2, Page 5-32. Available: https://www.euppublishing.com/doi/abs/10.3366/ijhac.2021.0260
+* Vitale, V., de Soto, P., Simon, R., Barker, E., Isaksen, L. Kahn, R., (2021), "Pelagios – Connecting Histories of Place. Part I: Methods and Tools". _International Journal of Humanities and Arts Computing_ 15.1-2, pp. 5-32. Available: http://doi.org/10.3366/ijhac.2021.0260
 
 ### Further reading
 
