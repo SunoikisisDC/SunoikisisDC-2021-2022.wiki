@@ -32,7 +32,10 @@ In this session we present text and web annotation, expanding a topic introduced
 
 ### Other resources
 
-* tba
+* [INCEpTION](https://inception-project.github.io/)
+* [WebAnno](https://webanno.github.io/webanno/)
+* [Recogito](https://recogito.pelagios.org/)
+* [Recogito Tutorial](https://recogito.pelagios.org/help/tutorial)
 
 ### Exercise
 
