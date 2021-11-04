@@ -47,6 +47,7 @@ In this session we will give an introduction to the concept of Treebanking (morp
 ### Exercise
 
 1. Watch the [Greek and Latin Treebanking Tutorial](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-6-Treebanking-1) offered by Vanessa Gorman and Polina Yordanova, and attempt to annotate either the Greek (Aesop) or Latin (Phaedrus) sentences given at the bottom of that session page using Arethusa.
+   1. If you prefer to try treebanking on some English text, look instead at the [Guidelines for Universal Dependencies syntax](https://universaldependencies.org/guidelines.html), and when entering your text in [Arethusa](), select "_Click to toggle advanced options..._" and then choose the format "UD English" from the list.
 
 2. Let us try to do some queries like the one used in [Mambrini and Passarotti 2016](https://doi.org/10.1163/15699846-01601003) (see above on Further readings). 
    - We start by looking at **coordinated subjects** governed by any type of verb. In the "Perseus family" of treebanks coordinated elements are governed by the coordinating conjunction. This would yield a structure like `VERB -[COORD]->Conjunction-[SBJ_CO]->*`.
