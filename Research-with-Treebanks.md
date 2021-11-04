@@ -41,9 +41,17 @@ In this session we will give an introduction to the concept of Treebanking (morp
 * [DendroSearch](http://en.pedalion.org/node/205069)
 * [Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3)](https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf) (esp p. 3-21; 24; 26)
 * [Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0.](https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines) (esp. Chapter 3, including analysis of the hyperlinked examples)
+* [Guidelines for annotation of Universal Dependencies (UD)](https://universaldependencies.org/guidelines.html)
+* [PML-TQ online tool to search UD](https://lindat.mff.cuni.cz/services/pmltq/#!/treebanks)
 
 ### Exercise
 
 1. Watch the [Greek and Latin Treebanking Tutorial](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-6-Treebanking-1) offered by Vanessa Gorman and Polina Yordanova, and attempt to annotate either the Greek (Aesop) or Latin (Phaedrus) sentences given at the bottom of that session page using Arethusa.
 
-2. (DendroSearch exercise TBA)
+2. Let us try to do some queries like the one used in [Mambrini and Passarotti 2016](https://doi.org/10.1163/15699846-01601003) (see above on Further readings). 
+   - We start by looking at **coordinated subjects** governed by any type of verb. In the "Perseus family" of treebanks coordinated elements are governed by the coordinating conjunction. This would yield a structure like `VERB -[COORD]->Conjunction-[SBJ_CO]->*`.
+   - Using [DendroSearch](http://en.pedalion.org/node/205069), look for this structure in Herodotus and the NT using the treebanks converted from the PROIEL project.
+   - **Bonus question**: can you perform the same query using the same PROIEL treebank in UD, using [PML-TQ](https://lindat.mff.cuni.cz/services/pmltq/#!/treebanks). 
+   - Even more bonus questions: can you figure out how to output a table with the totals of plural and singular verbs using PML-TQ? Can you use both DendroSearch and PML-TQ to specify some order constraints (subjects before/after the verb)?
+
+**Hint:** coordination is treated differently in UD. You will have to read, first, how the structure is annotated. Read [here](https://universaldependencies.org/u/overview/specific-syntax.html#coordination) carefully.
