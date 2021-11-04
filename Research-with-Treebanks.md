@@ -8,7 +8,7 @@ Convenors: Nicole Iu (U of London), Francesco Mambrini (Milan), Marja Vierros (H
 
 Youtube link: https://youtu.be/nQgHA7AYf3Y
 
-Slides: tba
+Slides: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Autumn/5-Research-with-Treebanks.pdf) (PDF)
 
 ### Session outline
 
