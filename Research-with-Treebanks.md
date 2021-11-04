@@ -51,7 +51,8 @@ In this session we will give an introduction to the concept of Treebanking (morp
 2. Let us try to do some queries like the one used in [Mambrini and Passarotti 2016](https://doi.org/10.1163/15699846-01601003) (see above on Further readings). 
    - We start by looking at **coordinated subjects** governed by any type of verb. In the "Perseus family" of treebanks coordinated elements are governed by the coordinating conjunction. This would yield a structure like `VERB -[COORD]->Conjunction-[SBJ_CO]->*`.
    - Using [DendroSearch](http://en.pedalion.org/node/205069), look for this structure in Herodotus and the NT using the treebanks converted from the PROIEL project.
-   - **Bonus question**: can you perform the same query using the same PROIEL treebank in UD, using [PML-TQ](https://lindat.mff.cuni.cz/services/pmltq/#!/treebanks). 
+   - **Bonus question**: can you perform the same query using the same PROIEL treebank in UD, using [PML-TQ](https://lindat.mff.cuni.cz/services/pmltq/#!/treebanks)?
    - Even more bonus questions: can you figure out how to output a table with the totals of plural and singular verbs using PML-TQ? Can you use both DendroSearch and PML-TQ to specify some order constraints (subjects before/after the verb)?
 
-**Hint:** coordination is treated differently in UD. You will have to read, first, how the structure is annotated. Read [here](https://universaldependencies.org/u/overview/specific-syntax.html#coordination) carefully.
+**Hint 1:** coordination is treated differently in UD. You will have to read, first, how the structure is annotated. Read [here](https://universaldependencies.org/u/overview/specific-syntax.html#coordination) carefully.
+**Hint 2:** PML-TQ is powerful, but it might be a bit intimidating. The documentation is found [here](https://lindat.mff.cuni.cz/services/pmltq/#!/treebank/udla_proiel28/help).
