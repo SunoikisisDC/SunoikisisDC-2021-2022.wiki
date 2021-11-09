@@ -2,30 +2,8 @@
 
 ## Session 6: Named Entity Recognition
 
-Thursday Nov 11, 17:15–18:45 CET
+**THIS SESSION IS CANCENLLED DUE TO ILL-HEALTH. WE HOPE TO RESCHEDULE AT A LATER DATE.**
 
-Convenors: Monica Berti (Leipzig), Katie McDonough (Alan Turing Institute), Ludovic Moncla (INSA Lyon)
+_Thursday Nov 11, 17:15–18:45 CET_
 
-Youtube link: https://youtu.be/qAjMooY-xzY
-
-Slides: tba
-
-### Session outline
-
-* tba
-
-### Seminar readings
-
-* tba
-
-### Further reading
-
-* tba
-
-### Other resources
-
-* tba
-
-### Exercise
-
-* tba
+_Convenors: Monica Berti (Leipzig), Katie McDonough (Alan Turing Institute), Ludovic Moncla (INSA Lyon)_
