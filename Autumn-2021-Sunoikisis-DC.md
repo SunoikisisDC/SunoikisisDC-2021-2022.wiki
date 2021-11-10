@@ -7,7 +7,7 @@ All sessions are at 17:15–18:45 CEST/CET (German timezone)
 1. **Thursday October 21 2021** [Text Analysis with Voyant](Text-Analysis-with-Voyant) (Aurélien Berra, Gabriel Bodard, Christopher Ohge)
 1. **Thursday October 28 2021** [Text Encoding II: Objects](Text-Encoding-II-Objects) (Gabriel Bodard, Scott DiGiulio)
 1. **Thursday November 4 2021** [Research with Treebanks](Research-with-Treebanks) (Nicole Iu, Francesco Mambrini, Marja Vierros)
-1. **Thursday November 11 2021** [Named Entity Recognition](Named-Entity-Recognition) (Monica Berti, Katie McDonough, Ludovic Moncla)
+1. **Thursday November 11 2021** CANCELLED
 1. **Thursday November 18 2021** [Translation and Text Alignment](Translation-and-Text-Alignment) (Chiara Palladino, Farnoosh Shamsian)
 1. **Thursday November 25 2021** [Text and Web Annotation](Text-and-Web-Annotation) (Monica Berti, Valeria Vitale)
 1. **Thursday December 2 2021** [Computational Linguistics](Computational-Linguistics) (Alek Keersmaekers, Martina Astrid Rodda)
