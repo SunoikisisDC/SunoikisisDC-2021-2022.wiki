@@ -12,7 +12,13 @@ Slides: tba
 
 ### Session outline
 
-In this session, we will present Ugarit, a web-based tool for text and translation alignment, and provide an overview of its applications. First, we will introduce the notion of text and translation alignment, its foundations and methodologies across Humanities and Computer Science. Second, we will present Ugarit and give an overview of its main features. In the rest of the session, we will illustrate various applications and research projects that have used translation alignment or aligned data in Ugarit: 1. translation alignment for scholarly analysis of multilingual sources; 2. alignment to compare originals and translations in various languages; 3. translation alignment in teaching and pedagogy; 4. analysis on user behavior based on expertise and language background; 5. big data approaches and automated translation alignment.
+In this session, we will present Ugarit, a web-based tool for text and translation alignment, and provide an overview of its applications. First, we will introduce the notion of text and translation alignment, its foundations and methodologies across Humanities and Computer Science. Second, we will present Ugarit and give an overview of its main features. In the rest of the session, we will illustrate various applications and research projects that have used translation alignment or aligned data in Ugarit:
+1. translation alignment for scholarly analysis of multilingual sources;
+2. alignment to compare originals and translations in various languages;
+3. translation alignment in teaching and pedagogy;
+4. analysis on user behavior based on expertise and language background;
+5. big data approaches and automated translation alignment.
+
 In the last part of the session, we will also offer a demo of Ugarit. 
 
 ### Seminar readings
