@@ -8,7 +8,7 @@ All sessions start at 16:15 UK/17:15 CEST/CET and last for approx 90 minutes.
 1. **Thursday October 28 2021** [Text Encoding II: Objects](Text-Encoding-II-Objects) (Gabriel Bodard, Scott DiGiulio)
 1. **Thursday November 4 2021** [Research with Treebanks](Research-with-Treebanks) (Nicole Iu, Francesco Mambrini, Marja Vierros)
 1. **Thursday November 11 2021** CANCELLED
-1. **Thursday November 18 2021** [Translation and Text Alignment](Translation-and-Text-Alignment) (Chiara Palladino, Farnoosh Shamsian)
+1. **Thursday November 18 2021** [Translation and Text Alignment](Translation-and-Text-Alignment) (Chiara Palladino, Farnoosh Shamsian, Maia Shukhosvili)
 1. **Thursday November 25 2021** [Text and Web Annotation](Text-and-Web-Annotation) (Monica Berti, Valeria Vitale)
 1. **Thursday December 2 2021** [Computational Linguistics](Computational-Linguistics) (Alek Keersmaekers, Martina Astrid Rodda)
 1. **Thursday December 9 2021** (Leipzig only) session tba
