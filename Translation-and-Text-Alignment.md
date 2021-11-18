@@ -45,14 +45,14 @@ In the last part of the session, we will also offer a demo of Ugarit.
 * Ugarit: http://ugarit.ialigner.com/
 * Alpheios: https://alpheios.net/ 
 
-* Ugarit alignments of the inscription:
-http://www.ugarit.ialigner.com/text.php?id=28776
-http://www.ugarit.ialigner.com/text.php?id=28777
-http://www.ugarit.ialigner.com/text.php?id=28778
-* Alignement of Iliad:
-http://www.ugarit.ialigner.com/text.php?id=28503
-http://www.ugarit.ialigner.com/text.php?id=28504
-http://www.ugarit.ialigner.com/text.php?id=28502
+* Alignments of the inscription:
+#http://www.ugarit.ialigner.com/text.php?id=28776
+#http://www.ugarit.ialigner.com/text.php?id=28777
+#http://www.ugarit.ialigner.com/text.php?id=28778
+* Alignments of Iliad:
+#http://www.ugarit.ialigner.com/text.php?id=28503
+#http://www.ugarit.ialigner.com/text.php?id=28504
+#http://www.ugarit.ialigner.com/text.php?id=28502
 
 * Parthian resources:
 https://parthiansources.com/
