@@ -37,11 +37,26 @@ In the last part of the session, we will also offer a demo of Ugarit.
 * Raquel de Pedro (1999). The Translatability of Texts: A Historical Overview. Meta, XLIV, 4, 1999. Available: http://www3.uji.es/~aferna/EA0921/4a-Translatability.pdf
 * Maia Shukhoskvili, “Methodology of Translation Alignment of Georgian Text of Plato’s ‘Theaetetus,’” International Journal of Language and Linguistics 4, no. 4 (December 2017): 63–69. Available: http://ijllnet.com/journals/Vol_4_No_4_December_2017/8.pdf. 
 * Tariq Yousef (2019), "Ugarit: Translation Alignment Visualization". LEVIA’19: Leipzig Symposium on Visualization in Applications 2019. Leipzig. Available: https://osf.io/thsp5.
+* Jam, pedram (2019), Dastgerd and Daskara, Nameye Farhangestan: Farhangnevisi (15), 76-115. (in Persian)
+
 
 ### Other resources
 
 * Ugarit: http://ugarit.ialigner.com/
 * Alpheios: https://alpheios.net/ 
+
+* Ugarit alignments of the inscription:
+http://www.ugarit.ialigner.com/text.php?id=28776
+http://www.ugarit.ialigner.com/text.php?id=28777
+http://www.ugarit.ialigner.com/text.php?id=28778
+* Alignement of Iliad:
+http://www.ugarit.ialigner.com/text.php?id=28503
+http://www.ugarit.ialigner.com/text.php?id=28504
+http://www.ugarit.ialigner.com/text.php?id=28502
+
+* Parthian resources:
+https://parthiansources.com/
+
 
 #### Projects using Ugarit:
 * In language classrooms: Tufts University, Furman University, UNESP Brazil Araraquara, University of the Sciences Philadelphia, Dickinson College
