@@ -4,7 +4,7 @@
 
 Thursday Nov 18, 17:15–18:45 CET
 
-Convenors: Chiara Palladino (Furman), Farnoosh Shamsian (Leipzig), Maia Shukhosvili (Tbilisi)
+Convenors: Chiara Palladino (Furman), Farnoosh Shamsian (Leipzig), Maia Shukhoshvili (Tbilisi)
 
 Youtube link: https://youtu.be/r-E9bB0laKk
 
