@@ -67,7 +67,8 @@ In the last part of the session, we will also offer a demo of Ugarit.
 ### Exercise
 
 * Option 1  
-Take a text in any language you want, and align it against one or more translations in Ugarit using bilingual alignment. How consistent can you be in aligning the same types of words across the two languages? After the first attempt, write down guidelines to establish how linguistic and syntactic patterns in the source language should be aligned to the target language. Do another alignment (on the same text or another one) applying those guidelines as close as possible. 
+Take a text in any language you want, and align it against one or more translations in Ugarit using bilingual alignment. How consistent can you be in aligning the same types of words across the two languages? After the first attempt, write down guidelines to establish how linguistic and syntactic patterns in the source language should be aligned to the target language. Do another alignment (on the same text or another) applying those guidelines as closely as possible.
+
 Do you achieve more consistency? Where was it difficult to respect the guidelines? Where was there space for choice or contradiction?
 
 * Option 2  
