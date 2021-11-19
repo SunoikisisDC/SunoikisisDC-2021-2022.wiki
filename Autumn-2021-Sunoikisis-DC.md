@@ -11,8 +11,6 @@ All sessions start at 16:15 UK/17:15 CEST/CET and last for approx 90 minutes.
 1. **Thursday November 18 2021** [Translation and Text Alignment](Translation-and-Text-Alignment) (Chiara Palladino, Farnoosh Shamsian, Maia Shukhosvili)
 1. **Thursday November 25 2021** [Text and Web Annotation](Text-and-Web-Annotation) (Monica Berti, Valeria Vitale)
 1. **Thursday December 2 2021** [Computational Linguistics](Computational-Linguistics) (Alek Keersmaekers, Martina Astrid Rodda)
-1. **Thursday December 9 2021** (Leipzig only) session tba
-1. **Thursday December 16 2021** (Leipzig only) session tba
 
 ***
 
