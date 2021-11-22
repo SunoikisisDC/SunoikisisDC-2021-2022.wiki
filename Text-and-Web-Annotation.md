@@ -16,6 +16,7 @@ In this session we present text and web annotation, expanding a topic introduced
 
 ### Seminar readings
 
+* Thabet Slimani. 2013. "Semantic Annotation: the Mainstay of Semantic Web." _International Journal of Computer Applications Technology and Research_ 2.6 (December 10, 2013), pp. 763–70. Available: https://arxiv.org/pdf/1312.4794.pdf
 * Vitale, V., de Soto, P., Simon, R., Barker, E., Isaksen, L. Kahn, R., (2021), "Pelagios – Connecting Histories of Place. Part I: Methods and Tools". _International Journal of Humanities and Arts Computing_ 15.1-2, pp. 5-32. Available: http://doi.org/10.3366/ijhac.2021.0260
 
 ### Further reading
@@ -28,7 +29,6 @@ In this session we present text and web annotation, expanding a topic introduced
 * Eyal Oren et al. 2006. “What Are Semantic Annotations?” _Relatório técnico_. DERI Galway. Available: http://www.siegfried-handschuh.net/pub/2006/whatissemannot2006.pdf 
 * Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
 * Rainer Simon, Valeria Vitale, Rebecca Kahn, Elton Barker & Leif Isaksen. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14-3, 150–163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
-* Thabet Slimani. 2013. "Semantic Annotation: the Mainstay of Semantic Web." _International Journal of Computer Applications Technology and Research_ 2.6 (December 10, 2013), pp. 763–70. Available: https://pdfs.semanticscholar.org/7436/101039931d2fb1ad4f0904fc425c0661a92e.pdf
 
 ### Other resources
 
