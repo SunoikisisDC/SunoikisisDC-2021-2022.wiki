@@ -8,7 +8,7 @@ Convenors: Monica Berti (Leipzig), Valeria Vitale (Alan Turing Institute)
 
 Youtube link: https://youtu.be/sMElKoN51a4
 
-Slides: tba
+[Monica's slides](https://docs.google.com/presentation/d/13-mFbbdEBaROOw0Ma6Ppyc0THrQTLrjfqORGjT6iOe8/edit?usp=sharing)
 
 ### Session outline
 
