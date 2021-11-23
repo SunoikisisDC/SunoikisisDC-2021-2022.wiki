@@ -48,4 +48,5 @@ In this session we present text and web annotation, expanding a topic introduced
 
 **Option 2**
 
-1. tba
+1. Familiarize yourself with the User Guidelines of the INCEpTION project: [https://inception-project.github.io/releases/21.1/docs/user-guide.html](https://inception-project.github.io/releases/21.1/docs/user-guide.html)
+2. Focus on the INCEpTION [Structure of an Annotation Project](https://inception-project.github.io/releases/21.1/docs/user-guide.html#_structure_of_an_annotation_project)
