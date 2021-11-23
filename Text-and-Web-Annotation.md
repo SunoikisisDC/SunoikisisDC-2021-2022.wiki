@@ -21,8 +21,9 @@ In this session we present text and web annotation, expanding a topic introduced
 
 ### Further reading
 
-* Almas B. & Beaulieu M. 2016. "The Perseids Platform: Scholarship for all!" In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber_. Ubiquity Press. Available: https://doi.org/10.5334/bat.j
+* Almas B. & Beaulieu M. 2016. "The Perseids Platform: Scholarship for all!" In Romanello M. & Bodard G. _Digital Classics Outside the Echo-Chamber_. Ubiquity Press. Available: https://doi.org/10.5334/bat.j
 * Berti M. "Named Entity Annotation for Ancient Greek with INCEpTION" In *Proceedings of CLARIN Annual Conference 2019*. Eds. K. Simov and M. Eskevich. Leipzig, Germany: CLARIN 2019, pp. 1-4. Available: https://office.clarin.eu/v/CE-2019-1512_CLARIN2019_ConferenceProceedings.pdf
+* Berti M. "Distributed Annotations of Fragmentary Texts." In Berti M. _Digital Editions of Historical Fragmentary Texts_. Heidelberg. DCB 5. Available: https://doi.org/10.11588/propylaeum.898
 * Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/articles/10.5334/kula.53/
 * Patricia Murrieta-Flores & Ian Gregory. 2015. "Further Frontiers in GIS: Extending Spatial Analysis to Textual Sources in Archaeology." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0010
 * David Nadeau. 2007. “A survey of named entity recognition and classification.” _Linguisticae Investigationes_. Available: http://www.islab.ece.ntua.gr/attachments/article/71/NER-SURVEY.pdf
