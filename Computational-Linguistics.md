@@ -16,21 +16,25 @@ This session will introduce some questions and approaches in Computational Lingu
 
 ### Seminar readings
 
-* tba
+* Perek, Florent. “Using Distributional Semantics to Study Syntactic Productivity in Diachrony: A Case Study.” Linguistics 54 (2016): 149–88. https://doi.org/10.1515/ling-2015-0043.
 
 ### Further reading
 
 * Yannis Assael, Thea Sommerschield & Jonathan Prag. 2019. “Restoring ancient text using deep learning: a case study on Greek epigraphy.” _Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing_, pp. 6368–6375. Available: https://arxiv.org/abs/1910.06262
 * Kristina Gulordava. 2018. _Word order variation and dependency length minimisation : a cross-linguistic computational approach._ Thèse de doctorat : Univ. Genève. Available: https://doi.org/10.13097/archive-ouverte/unige:106855. (Esp. chapter 3, “The DLM principle and word order variability at the language level,” pp. 64-106).
+* Jenset, Gard B. “Mapping Meaning with Distributional Methods: A Diachronic Corpus-Based Study of Existential There.” Journal of Historical Linguistics 3 (2013): 272–306.
 * Alek Keersmaekers. 2020. “Automatic Semantic Role Labeling in Ancient Greek Using Distributional Semantic Modeling.” _Proceedings of 1st Workshop on Language Technologies for Historical and Ancient Languages_, pp. 59–67. Available: https://www.aclweb.org/anthology/2020.lt4hala-1.9
 * Alek Keersmaekers, 2020. “Creating a richly annotated corpus of papyrological Greek: The possibilities of natural language processing approaches to a highly inflected historical language.” _Digital Scholarship in the Humanities_ 35-1, pp. 67–82. DOI: https://doi.org/10.1093/llc/fqz004 (not open access)
 * Mike Kestermont & Justin A. Stover. 2016. "The Authorship of the _Historia Augusta_: Two new computational studies." _Bulletin of the Institute of Classical Studies_ 59.2. Pp. 140–157. Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.2041-5370.2016.12043.x
+* Lebani, Gianluca E., Marco Silvio Giuseppe Senaldi, and Alessandro Lenci. “Modeling Idiom Variability with Entropy and Distributional Semantics.” In Proceedings of the 6th Conference on Quantitative Investigations in Theoretical Linguistics. Tübingen: Universität Tübingen, 2015. DOI:10.15496/PUBLIKATION-8615
 * Barbara McGillivray. 2013. _Methods in Latin Computational Linguistics._ Brill. (Not open access.)
 * Marton Ribary & Barbara McGillivray. 2020. “A Corpus Approach to Roman Law Based on Justinian’s Digest.” _Informatics_ 7, 44. Available: https://doi.org/10.3390/informatics7040044
+* Rodda, Martina Astrid, Marco Silvio Giuseppe Senaldi, and Alessandro Lenci. “Panta Rei: Tracking Semantic Change with Distributional Semantics in Ancient Greek.” Italian Journal of Computational Linguistics 3, no. 1 (2017): 11–24.
+* Rodda, Martina Astrid, Philomen Probert, and Barbara McGillivray. “Vector Space Models of Ancient Greek Word Meaning, and a Case Study on Homer.” TAL – Traitement Automatique Des Langues 60, no. 3 (2019).
 
 ### Other resources
 
-* tba
+* DISSECT -- Distributional Semantics Composition Toolkit https://github.com/composes-toolkit/dissect.
 
 ### Exercise
 
