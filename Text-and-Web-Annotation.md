@@ -44,15 +44,7 @@ In this session we present text and web annotation, expanding a topic introduced
 
 1. Create an account on [Recogito](https://recogito.pelagios.org/)
 2. Either 
-   1. Log into Recogito, and annotate one of the following historical texts that we have uploaded for you:
-
- The Seventh Book of the Peloponnesian War : https://recogito.pelagios.org/document/dbgnn3b5vzbsmi 
-
-
- The Travels of Ibn Battuta: https://recogito.pelagios.org/document/k2eo1vl5dngv8g
-
-
-All the annotations created by the various users will be visualised in the same document. You can also comment (kindly) on existing annotations. What have you learned through the annotation process? Were other users' annotations useful to you? Did they change your perspective?
+   1. Log into Recogito, and annotate one of the following historical texts that we have uploaded for you: The Seventh Book of the Peloponnesian War [https://recogito.pelagios.org/document/dbgnn3b5vzbsmi] or The Travels of Ibn Battuta: [https://recogito.pelagios.org/document/k2eo1vl5dngv8g]. All the annotations created by the various users will be visualised in the same document. You can also comment (kindly) on existing annotations. What have you learned through the annotation process? Were other users' annotations useful to you? Did they change your perspective?
    2. Upload on Recogito a document of your choice (either in text or image format) with a relevant number of place references. Think of a research question that you want to investigate, or a perspective that you want to highlight using map-based visualisation and tags. Perform the annotation and tagging and present your visualisation choices.
 
 **Option 2**
