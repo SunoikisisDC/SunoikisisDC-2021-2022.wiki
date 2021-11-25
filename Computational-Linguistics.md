@@ -39,6 +39,6 @@ This session will introduce some questions and approaches in Computational Lingu
 ### Exercise
 
 1. Go back to the exercises for sessions 1 (Philological Search Tools) and 3 (Text Analysis with Voyant). Choose one of the texts you looked at for these exercises and discuss:
-* How would you apply (one of) the approaches discussed in this session to the analysis of your target text?
-* What resources would you need (e.g. corpora, lemmatised/treebanked texts, software)?
-* Are these resources available, and where would you find them?
+   - How would you apply (one of) the approaches discussed in this session to the analysis of your target text?
+   - What resources would you need (e.g. corpora, lemmatised/treebanked texts, software)?
+   - Are these resources available, and where would you find them?
