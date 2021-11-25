@@ -4,7 +4,7 @@
 
 Thursday Dec 2, 17:15–18:45 CET
 
-Convenors: Alek Keersmaekers (KU Leiven), Martina Astrid Rodda (Oxford)
+Convenors: Alek Keersmaekers (KU Leuven), Martina Astrid Rodda (Oxford)
 
 Youtube link: https://youtu.be/hPGw1yNTZUs
 
