@@ -34,7 +34,7 @@ This session will introduce some questions and approaches in Computational Lingu
 
 ### Other resources
 
-* DISSECT -- Distributional Semantics Composition Toolkit https://github.com/composes-toolkit/dissect.
+* DISSECT -- Distributional Semantics Composition Toolkit https://doi.org/10.5281/zenodo.3368837.
 
 ### Exercise
 
