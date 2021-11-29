@@ -38,6 +38,7 @@ In this session we present text and web annotation, expanding a topic introduced
 * [WebAnno](https://webanno.github.io/webanno/)
 * [Recogito](https://recogito.pelagios.org/)
 * [Recogito Tutorial](https://recogito.pelagios.org/help/tutorial)
+* [Annotation Tools](https://docs.google.com/spreadsheets/d/1pScqOukgq3gLkL51fA_VUw9ubs_I08NwNJde-g3LEis/edit#gid=0)
 
 ### Exercise
 
