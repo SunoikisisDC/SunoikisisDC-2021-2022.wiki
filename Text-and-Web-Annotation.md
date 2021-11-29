@@ -28,6 +28,7 @@ In this session we present text and web annotation, expanding a topic introduced
 * Patricia Murrieta-Flores & Ian Gregory. 2015. "Further Frontiers in GIS: Extending Spatial Analysis to Textual Sources in Archaeology." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0010
 * David Nadeau. 2007. “A survey of named entity recognition and classification.” _Linguisticae Investigationes_. Available: http://www.islab.ece.ntua.gr/attachments/article/71/NER-SURVEY.pdf
 * Eyal Oren et al. 2006. “What Are Semantic Annotations?” _Relatório técnico_. DERI Galway. Available: http://www.siegfried-handschuh.net/pub/2006/whatissemannot2006.pdf 
+* H. Lordick et al. "Digitale Annotationen in der geisteswissenschaftlichen Praxis." In _Bibliothek Forschung und Praxis_ 40(2) 2016. Available: https://doi.org/10.1515/bfp-2016-0042
 * Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
 * Rainer Simon, Valeria Vitale, Rebecca Kahn, Elton Barker & Leif Isaksen. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14-3, 150–163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
 
