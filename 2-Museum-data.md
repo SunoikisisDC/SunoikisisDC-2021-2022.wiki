@@ -3,7 +3,7 @@
 
 Thursday January 20, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
-**Convenors**: Paula Granados (British Museum), Katharina Meinecke (Leipzig), Susanne Töpfer (Museo Egizio Torino)
+**Convenors**: Paula Granados García (British Museum), Katharina Meinecke (Leipzig), Susanne Töpfer (Museo Egizio Torino)
 
 **Youtube link**: tba
 
