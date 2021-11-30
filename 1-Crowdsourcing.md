@@ -13,7 +13,7 @@ Thursday January 13, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 …
 
-## Seminar readings
+### Seminar readings
 
 * …
 
