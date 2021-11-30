@@ -1,7 +1,7 @@
 ## SunoikisisDC Digital Approaches to Cultural Heritage, Spring 2022
 ## Session 6: Linked geographical data and annotation
 
-Thursday February 10, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
+Thursday February 17, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 **Convenors**: Paula Granados (British Museum), Valeria Vitale (Alan Turing Institute)
 
