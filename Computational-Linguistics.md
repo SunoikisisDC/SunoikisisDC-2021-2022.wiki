@@ -16,11 +16,11 @@ This session will introduce some questions and approaches in Computational Lingu
 
 ### Seminar readings
 
-* Perek, Florent. “Using Distributional Semantics to Study Syntactic Productivity in Diachrony: A Case Study.” Linguistics 54 (2016): 149–88. https://doi.org/10.1515/ling-2015-0043.
+* Yannis Assael, Thea Sommerschield & Jonathan Prag. 2019. “Restoring ancient text using deep learning: a case study on Greek epigraphy.” _Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing_, pp. 6368–6375. Available: https://arxiv.org/abs/1910.06262
+* Florent Perek. “Using Distributional Semantics to Study Syntactic Productivity in Diachrony: A Case Study.” _Linguistics_ 54 (2016): 149–88. Available: https://doi.org/10.1515/ling-2015-0043.
 
 ### Further reading
 
-* Yannis Assael, Thea Sommerschield & Jonathan Prag. 2019. “Restoring ancient text using deep learning: a case study on Greek epigraphy.” _Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing_, pp. 6368–6375. Available: https://arxiv.org/abs/1910.06262
 * Kristina Gulordava. 2018. _Word order variation and dependency length minimisation : a cross-linguistic computational approach._ Thèse de doctorat : Univ. Genève. Available: https://doi.org/10.13097/archive-ouverte/unige:106855. (Esp. chapter 3, “The DLM principle and word order variability at the language level,” pp. 64-106).
 * Jenset, Gard B. 2013. “Mapping Meaning with Distributional Methods: A Diachronic Corpus-Based Study of Existential There.” _Journal of Historical Linguistics_ 3: 272–306.
 * Alek Keersmaekers. 2020. “Automatic Semantic Role Labeling in Ancient Greek Using Distributional Semantic Modeling.” _Proceedings of 1st Workshop on Language Technologies for Historical and Ancient Languages_, pp. 59–67. Available: https://www.aclweb.org/anthology/2020.lt4hala-1.9
