@@ -8,7 +8,7 @@ Convenors: Alek Keersmaekers (KU Leuven), Martina Astrid Rodda (Oxford)
 
 Youtube link: https://youtu.be/hPGw1yNTZUs
 
-Slides: tba
+Slides: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Autumn/9-Computational-Linguistics.pdf) (PDF)
 
 ### Session outline
 
