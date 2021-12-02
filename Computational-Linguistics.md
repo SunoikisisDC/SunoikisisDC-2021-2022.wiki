@@ -42,4 +42,4 @@ This session will introduce some questions and approaches in Computational Lingu
     - How would you apply (one of) the approaches discussed in this session to the analysis of your target text?
     - What resources would you need (e.g. corpora, lemmatised/treebanked texts, software)?
     - Are these resources available, and where?
-    - (How) Would the approaches discussed in this session allow you to develop your initial research questions from sessions 1 and 3?
+    - (How) would the approaches discussed in this session allow you to develop your initial research questions from sessions 1 and 3?
