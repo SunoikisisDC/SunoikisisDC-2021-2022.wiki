@@ -9,7 +9,7 @@ All sessions are at 17:15–18:45 CEST/CET (German timezone)
 1. **Thu, Feb 10** [3D modelling and reconstruction](5-3D-modelling) (Orly Lewis, Tosca Lynch, Alicia Walsh)
 1. **Thu, Feb 17** [Linked geographical data and annotation](6-Linked-Geodata) (Paula Granados García, Valeria Vitale)
 1. **Thu, Feb 24** [Reuse of heritage data and open licenses](7-Reuse-of-heritage) (Douglas McCarthy, Andrea Wallace)
-1. **Thu, Mar 3** [Geographic Information Systems](8-GIS) (Rebecca Seifried)
+1. **Thu, Mar 3** [Geographic Information Systems](8-GIS) (Sarah Murray, Rebecca Seifried)
 1. **Thu, Mar 10** [Archaeology, VR and other gaming technologies](9-VR-and-archaeology) (Coré Ferrer-Alcantud, Andrew Reinhard)
 
 ***
