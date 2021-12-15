@@ -19,11 +19,21 @@ This session will address some of the issues, opportunities and risks around "cr
 
 ### Further reading
 
-* …
+* Bevan, A., Pett, D. et al. 2014. "Citizen Archaeologists. Online Collaborative Research about the Human Past." _Human Computation_ 1:2:185-199 DOI: 10.15346/hc.v1i2.9
+* Bland, R. 2008. "The development and future of the Treasure Act and Portable Antiquities Scheme," in S Thomas and P Stone (eds.), _Metal Detecting and Archaeology_, Woodbridge: Boydell Press, 63-85.
+* Bland, R. 2013 "Response: the Treasure Act and Portable Antiquities Scheme." _Internet Archaeology_ 33. Available: http://dx.doi.org/10.11141/ia.33.8 (this is in part a response to other papers in the same volume which again may be of interest if you wish to take this further. Especially the papers by Campbell, Wilson and Harrison)
+* Dunn, S. And Hedges, M.  2013. "Crowd-sourcing as a Component of Humanities Research Infrastructures." _International Journal of Humanities and Arts Computing_ 7.1, 147-169. Available: http://dx.doi.org/10.3366/ijhac.2013.0086
+* Gill, D. 2010. "The Portable Antiquities Scheme and the Treasure Act: Protecting the Archaeology of England and Wales?" _Papers of the Institute of Archaeology_ 20, 1-11. Available: http://www.pia-journal.co.uk/3/volume/20/issue/0/ (you may also find the other short papers in this volume of interest)
+* Orlandi, S. 2016. "Ancient Inscriptions between Citizens and Scholars: The Double Soul of the EAGLE Project." In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.l
+* Mia Ridge (2013). "From Tagging to Theorizing: Deepening Engagement with Cultural Heritage through Crowdsourcing." _Curator_ 56.4, 435–450. Available: http://oro.open.ac.uk/39117/
+* Ridge, Mia (2016). Making digital history: The impact of digitality on public participation and scholarly practices in historical research. PhD thesis Open University. Available: http://oro.open.ac.uk/45519/
+* Robbins, K. 2013. "Balancing the scales: exploring the variable effects of collection bias on data collected by the Portable Antiquities Scheme." _Landscapes_ 14.1, 54-72.
 
 ### Other resources
 
-* …
+* [Portable Antiquities Scheme](https://finds.org.uk/)
+* [Thames Discovery Programme](http://www.thamesdiscovery.org/)
+* [Wikimedia Commons](https://commons.wikimedia.org/)
 
 ### Exercise
 
