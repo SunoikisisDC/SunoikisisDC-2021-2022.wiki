@@ -3,7 +3,7 @@
 
 Thursday January 27, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
-**Convenors**: Gabriel Bodard (U of London) & Daniel O'Flynn (British Museum)
+**Convenors**: Gabriel Bodard (U of London), Daniel O'Flynn (British Museum), Dan Pett (Cambridge)
 
 **Youtube link**: tba
 
