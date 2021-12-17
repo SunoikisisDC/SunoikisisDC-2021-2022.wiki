@@ -4,7 +4,7 @@ All sessions are at 17:15–18:45 CEST/CET (German timezone)
 
 1. **Thu, Jan 13, 2022** [Crowdsourcing and cultural heritage](1-Crowdsourcing) (Gabriel Bodard, Richard Nevell, John Pearce)
 1. **Thu, Jan 20** [Museum data, access and metadata](2-Museum-data) (Paula Granados García, Susanne Töpfer)
-1. **Thu, Jan 27** [3D imaging in museum research](3-3D-imaging) (Gabriel Bodard, Daniel O'Flynn)
+1. **Thu, Jan 27** [3D imaging in museum research](3-3D-imaging) (Gabriel Bodard, Daniel O'Flynn, Dan Pett)
 1. **Thu, Feb 3** [Digital heritage collections](4-Digital-heritage) (Paula Granados García, Rhiannon Lewis, Stella Wisdom)
 1. **Thu, Feb 10** [3D modelling and reconstruction](5-3D-modelling) (Orly Lewis, Tosca Lynch, Alicia Walsh)
 1. **Thu, Feb 17** [Linked geographical data and annotation](6-Linked-Geodata) (Paula Granados García, Valeria Vitale)
