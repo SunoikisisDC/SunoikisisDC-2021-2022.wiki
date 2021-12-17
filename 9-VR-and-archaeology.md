@@ -5,7 +5,7 @@ Thursday March 10, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 **Convenors**: Coré Ferrer-Alcantud (Universitat Jaume I), Andrew Reinhard (New York University)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/lL1GavATsXM
 
 **Slides**: tba
 
