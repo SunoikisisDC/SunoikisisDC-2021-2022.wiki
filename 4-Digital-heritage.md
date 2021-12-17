@@ -19,7 +19,7 @@ This session introduces the concept of digital collections and considers their i
 
 ### Further reading
 
-* …
+* Clark L., Rossi G.C., Wisdom S. (2020) “Archiving Interactive Narratives at the British Library.” In: Bosser AG., Millard D.E., Hargood C. (eds) _Interactive Storytelling_. ICIDS 2020. _Lecture Notes in Computer Science_, vol 12497. Springer, Cham. Available: https://bl.iro.bl.uk/concern/conference_items/ede94ef4-95b4-4bc7-bce0-b36343cb3542?locale=en
 
 ### Other resources
 
