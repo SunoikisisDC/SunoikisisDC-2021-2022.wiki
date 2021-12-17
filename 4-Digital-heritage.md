@@ -3,7 +3,7 @@
 
 Thursday February 3, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
-**Convenors**: Paula Granados García (Britsh Museum), Rhiannon Lewis (U London & Science Museums Group), Stella Wisdom (British Library)
+**Convenors**: Paula Granados García (British Museum), Rhiannon Lewis (U London & Science Museums Group), Stella Wisdom (British Library)
 
 **Youtube link**: https://youtu.be/v9bR2LbBqlU
 
