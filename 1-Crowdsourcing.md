@@ -34,6 +34,7 @@ This session will address some of the issues, opportunities and risks around "cr
 * [Portable Antiquities Scheme](https://finds.org.uk/)
 * [Thames Discovery Programme](http://www.thamesdiscovery.org/)
 * [Wikimedia Commons](https://commons.wikimedia.org/)
+* [Digital Classicist wiki](https://wiki.digitalclassicist.org/)
 
 ### Exercise
 
@@ -42,6 +43,8 @@ This session will address some of the issues, opportunities and risks around "cr
 1. tba
 
 **Alternative exercise (not involving Wikipedia)**
+
+This exercise will involve the [Digital Classicist wiki](https://wiki.digitalclassicist.org/) that has been introduced in the video.
 
 1. Contact [Gabriel Bodard](https://wiki.digitalclassicist.org/User:GabrielBodard) or one of the other [administrators](https://wiki.digitalclassicist.org/Members#Administrators) of the Digital Classicist Wiki, and request an editing account for the wiki
 1. Choose a topic, project or [category](https://wiki.digitalclassicist.org/index.php?title=Special:Categories&limit=500) or cluster of pages that you are familiar with or would like to know more about (for example [EpiDoc](https://wiki.digitalclassicist.org/EpiDoc), [EFES](https://wiki.digitalclassicist.org/EFES), [Recogito](https://wiki.digitalclassicist.org/Recogito), [GIS](https://wiki.digitalclassicist.org/GIS), [3D imaging](https://wiki.digitalclassicist.org/Advanced_Imaging_Techniques), [Sketchfab](https://wiki.digitalclassicist.org/Sketchfab)) or another topic from this semester's syllabus.
