@@ -19,7 +19,10 @@ This session considers the use of data about objects and other museum holdings a
 
 ### Further reading
 
-* …
+* Polis, St. et al., “Crossing Boundaries: Understanding Complex Scribal Practices in Ancient Egypt (with a 2019 Progress Report), Rivista del Museo Egizio 4 (2020); Online: https://rivista.museoegizio.it/article/crossing-boundaries-understanding-complex-scribal-practices-in-ancient-egypt-with-a-2019-progress-report/ 
+* Del Vesco, P. and F. Poole, “Deir el-Medina in the Egyptian Museum in Turin: An Overview, and the Way Forward”, in Dorn, Andreas and Stéphane Polis (eds.), Outside the Box: Selected Papers from the Conference “Deir el-Medina and the Theban Necropolis in Contact” Liège, 27-29 October 2014, Liège 2018, pp. 97–130. Online: https://www.academia.edu/40303973/Deir_el_Medina_in_the_Egyptian_Museum_of_Turin_An_Overview_and_the_Way_Forward 
+* Töpfer, S., “The Turin Papyrus Online Platform (TPOP): An Introduction”, Rivista del Museo Egizio 2 (2018), pp. 1–11. Online: https://rivista.museoegizio.it/article/the-turin-papyrus-online-platform-tpop-an-introduction/
+* Can Zhao, Michael B. Twidale & David M. Nichols. 2018. “Acquiring metadata to support biographies of museum artefacts.” _Proceedings of the 20th International Conference on Asia-Pacific Digital Libraries_. LNCS 11279. 304-315. Available: https://researchcommons.waikato.ac.nz/bitstream/handle/10289/12264/zhao-acquiring-metadata-icadl-2018.pdf
 
 ### Other resources
 
