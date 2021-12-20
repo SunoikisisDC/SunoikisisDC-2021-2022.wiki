@@ -19,7 +19,7 @@ This session explores some aspects of the use of advanced imaging and visualisat
 
 ### Further reading
 
-* Isabel Pedersen, Nathan Gale, Pejman Mirza-Babaei & Samantha Reid. 2017. “More than meets the eye: The benefits of augmented reality and holographic displays for digital cultural heritage.” _Journal of Computation and Cultural Heritage_ 10.2. Available: https://uxrlab.ca/wp-content/uploads/papers/2017-cultural-ar-jcch.pdf
+* Isabel Pedersen, Nathan Gale, Pejman Mirza-Babaei & Samantha Reid. 2017. “More than meets the eye: The benefits of augmented reality and holographic displays for digital cultural heritage.” _Journal on Computing and Cultural Heritage_ 10.2. Available: https://uxrlab.ca/wp-content/uploads/papers/2017-cultural-ar-jcch.pdf
 
 ### Other resources
 
