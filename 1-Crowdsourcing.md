@@ -43,7 +43,7 @@ This session will address some of the issues, opportunities and risks around "cr
 
 **Alternative exercise (not involving Wikipedia)**
 
-1. Contact [Gabriel Bodard](https://wiki.digitalclassicist.org/User:GabrielBodard) (or one of the other [administrators](https://wiki.digitalclassicist.org/Members#Administrators) of the Digital Classicist Wiki) and request an editing account for the wiki
+1. Contact [Gabriel Bodard](https://wiki.digitalclassicist.org/User:GabrielBodard) or one of the other [administrators](https://wiki.digitalclassicist.org/Members#Administrators) of the Digital Classicist Wiki, and request an editing account for the wiki
 1. Choose a topic, project or [category](https://wiki.digitalclassicist.org/index.php?title=Special:Categories&limit=500) or cluster of pages that you are familiar with or would like to know more about (for example [EpiDoc](https://wiki.digitalclassicist.org/EpiDoc), [EFES](https://wiki.digitalclassicist.org/EFES), [Recogito](https://wiki.digitalclassicist.org/Recogito), [GIS](https://wiki.digitalclassicist.org/GIS), [3D imaging](https://wiki.digitalclassicist.org/Advanced_Imaging_Techniques), [Sketchfab](https://wiki.digitalclassicist.org/Sketchfab)) or another topic from this semester's syllabus.
 1. Browse the pages and other pages in the wiki that are linked from it, and think about places you could improve the site, e.g. by adding links to relevant pages, updating references and presentations, expanding descriptions, bringing information up to date.
 1. Log into the site and make a few changes. Share these changes with your colleagues or through the SunoikisisDC issue tracker. Keep an eye on the page and see if anyone further edits your page in the next few days or weeks.
