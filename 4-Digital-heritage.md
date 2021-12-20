@@ -20,6 +20,8 @@ This session introduces the concept of digital collections and considers their i
 ### Further reading
 
 * Clark L., Rossi G.C., Wisdom S. (2020) “Archiving Interactive Narratives at the British Library.” In: Bosser AG., Millard D.E., Hargood C. (eds) _Interactive Storytelling_. ICIDS 2020. _Lecture Notes in Computer Science_, vol 12497. Springer, Cham. Available: https://bl.iro.bl.uk/concern/conference_items/ede94ef4-95b4-4bc7-bce0-b36343cb3542?locale=en
+* S. Münster, F. I. Apollonio et al. 2019. “Digital Cultural Heritage meets Digital Humanities.” _International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences_ 42.2. Available: https://cris.unibo.it/retrieve/handle/11585/715071/528139/isprs-archives-XLII-2-W15-813-2019.pdf
+* Sabine von Schorlemer. 2020. “UNESCO and the Challenge of Preserving the Digital Cultural Heritage.” _Santander Art and Culture Law Review_ 2.6, 33–64. Available: https://www.ejournals.eu/pliki/art/18632/
 
 ### Other resources
 
