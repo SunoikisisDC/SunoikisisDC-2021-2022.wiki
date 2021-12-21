@@ -11,7 +11,7 @@ Thursday March 3, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 ### Outline
 
-…
+This session introduces Geographic Information Systems (GIS) and illustrates how it can be used to explore spatial patterns in cultural heritage datasets. We begin with an overview of the basic building blocks of GIS, including raster and vector data types, spatial vs. attribute data, and coordinate reference systems. We demonstrate how to use QGIS, a free and open-source software, to open a geospatial dataset and change the way it is styled in order to create an informative map. We then showcase an example of how GIS software is used to visualize spatial patterns in data collected during archaeological survey. The discussion highlights success stories of using GIS to document cultural heritage and understand spatial patterns embedded within these datasets, while also stressing the importance of responsible use and consideration of ethical issues related to spatial data. We suggest an exercise for students to practice using QGIS to open a geospatial dataset and create their own map.
 
 ### Seminar readings
 
