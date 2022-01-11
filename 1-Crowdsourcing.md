@@ -27,6 +27,7 @@ This session will address some of the issues, opportunities and risks around "cr
 * Gill, D. 2010. "The Portable Antiquities Scheme and the Treasure Act: Protecting the Archaeology of England and Wales?" _Papers of the Institute of Archaeology_ 20, 1-11. Available: http://www.pia-journal.co.uk/3/volume/20/issue/0/ (you may also find the other short papers in this volume of interest)
 * Orlandi, S. 2016. "Ancient Inscriptions between Citizens and Scholars: The Double Soul of the EAGLE Project." In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.l
 * Mia Ridge (2013). "From Tagging to Theorizing: Deepening Engagement with Cultural Heritage through Crowdsourcing." _Curator_ 56.4, 435–450. Available: http://oro.open.ac.uk/39117/
+* Moore, Lucy, Nevell, Richard. 2021. "Race, gender, and Wikipedia: how the global encyclopaedia deals with inequality" _Bulletin of the History of Archaeology_ 31(1) http://doi.org/10.5334/bha-660
 * Ridge, Mia (2016). Making digital history: The impact of digitality on public participation and scholarly practices in historical research. PhD thesis Open University. Available: http://oro.open.ac.uk/45519/
 * Robbins, K. 2013. "Balancing the scales: exploring the variable effects of collection bias on data collected by the Portable Antiquities Scheme." _Landscapes_ 14.1, 54-72.
 
