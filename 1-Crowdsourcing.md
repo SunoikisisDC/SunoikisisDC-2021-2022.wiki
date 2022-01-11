@@ -15,7 +15,7 @@ This session will address some of the issues, opportunities and risks around "cr
 
 ### Seminar readings
 
-* Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. Available: https://hcommons.org/deposits/download/hc:23430/CONTENT/victoria-leonard-and-sarah-e.-bond-advancing-feminism-online-sla-2019.pdf/
+1. Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. Available: https://hcommons.org/deposits/download/hc:23430/CONTENT/victoria-leonard-and-sarah-e.-bond-advancing-feminism-online-sla-2019.pdf/
 
 ### Further reading
 
