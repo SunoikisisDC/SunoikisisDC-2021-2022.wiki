@@ -41,7 +41,8 @@ This session will address some of the issues, opportunities and risks around "cr
 
 **Default exercise**
 
-1. tba
+1. If you do not already have one, create an account on [Wikipedia](https://en.wikipedia.org/wiki/Main_Page). Please choose a username that your colleagues will be able to recognise as you (if you prefer not to use your real name, tell us what username you have chosen). If you cannot use Wikipedia for any reason, you must choose the alternative exercise below.
+1. tbc
 
 **Alternative exercise (not involving Wikipedia)**
 
