@@ -61,3 +61,9 @@ This exercise will involve the [Digital Classicist wiki](https://wiki.digitalcla
 1. Log into the site and make a few changes. Share these changes with your colleagues or through the SunoikisisDC issue tracker. Keep an eye on the page and see if anyone further edits your page in the next few days or weeks.
 1. If you would like to create a new page, ask [Gabby](https://wiki.digitalclassicist.org/User:GabrielBodard) for a list of suggested projects and tools that need to be added to the site. Have a look at the [advice for editing the wiki](https://wiki.digitalclassicist.org/Wiki_editing) page for suggested format for new pages.
 1. Also look at [recent changes](https://wiki.digitalclassicist.org/Special:RecentChanges) and any edits by your colleagues. Note the kinds of contributions that are appearing, and feel free to edit, correct or otherwise improve on those contributions.
+
+***Finding pages to work on***
+* The clean-up listing for archaeology articles https://bambots.brucemyers.com/cwb/bycat/Archaeology.html
+* WikiProject Archaeology has suggestions https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Archaeology
+* The Women's Classical Committee has resources and suggestions https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee
+* Check a subject you're interested in and see what needs improving
