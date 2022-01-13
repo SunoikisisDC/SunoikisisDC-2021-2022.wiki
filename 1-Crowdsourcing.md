@@ -51,6 +51,12 @@ This session will address some of the issues, opportunities and risks around "cr
    * For short articles that you may improve, you can browse the many “[stub](https://en.wikipedia.org/wiki/Category:Stub_categories)” categories in Wikipedia. For example there are many stub pages under [Greek mythology](https://en.wikipedia.org/wiki/Category:Greek_mythology_stubs), [Ancient Roman People](https://en.wikipedia.org/wiki/Category:Ancient_Roman_people_stubs), [Archaeology](https://en.wikipedia.org/wiki/Category:Archaeology_stubs), [Classical Studies](https://en.wikipedia.org/wiki/Category:Classical_studies_stubs). The most [recently created pages in WCC](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee#Outcomes) are also likely to need improvement.
    * If you wish to create a new page you could start by looking at one of the lists of ‘red links’ which identify pages which need creating. The #WCCWiki project has a list of [pages to create/expand here](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Aims#New_Pages_to_Create). There are also lists of Wikipedia [red links by topic](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/); those which may be of interest include [archaeology](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Social_sciences#Archaeology), [literature](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Arts_and_entertainment/Literature) and [philosophy](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Philosophy).
 
+***Finding pages to work on***
+* The clean-up listing for archaeology articles https://bambots.brucemyers.com/cwb/bycat/Archaeology.html
+* WikiProject Archaeology has suggestions https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Archaeology
+* The Women's Classical Committee has resources and suggestions https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee
+* Check a subject you're interested in and see what needs improving
+
 **Alternative exercise (not involving Wikipedia)**
 
 This exercise will involve the [Digital Classicist wiki](https://wiki.digitalclassicist.org/) that has been introduced in the video.
@@ -61,9 +67,3 @@ This exercise will involve the [Digital Classicist wiki](https://wiki.digitalcla
 1. Log into the site and make a few changes. Share these changes with your colleagues or through the SunoikisisDC issue tracker. Keep an eye on the page and see if anyone further edits your page in the next few days or weeks.
 1. If you would like to create a new page, ask [Gabby](https://wiki.digitalclassicist.org/User:GabrielBodard) for a list of suggested projects and tools that need to be added to the site. Have a look at the [advice for editing the wiki](https://wiki.digitalclassicist.org/Wiki_editing) page for suggested format for new pages.
 1. Also look at [recent changes](https://wiki.digitalclassicist.org/Special:RecentChanges) and any edits by your colleagues. Note the kinds of contributions that are appearing, and feel free to edit, correct or otherwise improve on those contributions.
-
-***Finding pages to work on***
-* The clean-up listing for archaeology articles https://bambots.brucemyers.com/cwb/bycat/Archaeology.html
-* WikiProject Archaeology has suggestions https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Archaeology
-* The Women's Classical Committee has resources and suggestions https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee
-* Check a subject you're interested in and see what needs improving
