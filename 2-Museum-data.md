@@ -32,8 +32,9 @@ This session considers the use of data about objects and other museum holdings a
 
 ### Other resources
 
-* [Turin Papyrus Online Platform (TPOP)](https://collezionepapiri.museoegizio.it/)
 * [Endangered Material Knowledge Programme (EMKP)](https://www.emkp.org/)
+* [Turin Papyrus Online Platform (TPOP)](https://collezionepapiri.museoegizio.it/)
+* [Virtual Tour of the Museo Egizio](https://virtualtour.museoegizio.it/)
 
 ### Exercise
 
