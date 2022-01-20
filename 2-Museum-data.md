@@ -37,4 +37,6 @@ This session considers the use of data about objects and other museum holdings a
 
 ### Exercise
 
-1. tba
+1. Look at at least one example from each case study in this session of an online exhibit, and think about what information, data and metadata it contains, who is the audience for the exhibit, and what other information different audiences might find useful.
+1. Come up with an idea for a virtual exhibit of your own, and make a note of what you would like to include in the page (images, description, data, etc.), what other data and metadata you would like to make available, and under what terms or licenses, and for what audiences.
+1. Bring a (rough_ mock-up of your exhibit and notes on these questions to class for discuss with the rest of the group.
