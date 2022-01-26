@@ -35,9 +35,11 @@ In this session we present some of the methods for 3D scanning and imaging that 
 
 ### Other resources
 
-* Kelly McClinton. 2019. [The Application of Photogrammetric 3D Modeling to Roman Domestic Space](https://youtu.be/IlS_SY_lbUo) (Video seminar)
-* Jari Pakkanen. 2019. [Digital Tools for Classical Archaeology and Architecture: Combining Total Station Drawing and Photogrammetry in Fieldwork Documentation](https://youtu.be/QjJuYEKnCUo) (Video seminar)
 * Kylie Thomsen. 2021. [The utilization of SfM and RTI to study ancient Egyptian statuary reuse](https://youtu.be/XX39VWlN_7A) (Video seminar)
+* Jari Pakkanen. 2019. [Digital Tools for Classical Archaeology and Architecture: Combining Total Station Drawing and Photogrammetry in Fieldwork Documentation](https://youtu.be/QjJuYEKnCUo) (Video seminar)
+* Kelly McClinton. 2019. [The Application of Photogrammetric 3D Modeling to Roman Domestic Space](https://youtu.be/IlS_SY_lbUo) (Video seminar)
+* Monica Berti, Franziska Naether & Eleni Bozia. 2018. [The Digital Rosetta Stone Project](https://youtu.be/Mm_705Zwf9Y) (Video seminar)
+* Daniel Pett & George Oates. 2016. [3D in Museums; Museums in 3D](https://youtu.be/HYN10GjdUgw) (Video seminar)
 * [Photogrammetry tutorials](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/Ehrenberg-2021#preliminary-viewing) from University of London
 
 ### Exercise
