@@ -38,9 +38,10 @@ Virtual 3D Reproduction, Pilgrim Badges, and the Stuff of Art History_Available:
 * S. Robson, S. MacDonald et al. (2011). "Chapter 5: 3D recording and museums." In C. Warwick et al., _Digital Humanities in Practice_. Facet Publishing. Available: https://blogs.ucl.ac.uk/dh-in-practice/chapter-5/
 * K. Sengoku-Haga, 2017. "Polykleitos and his followers at work: how the Doryphoros was used." In J. M. Daehner et al. _Artistry in Bronze: the Greeks and their Legacy_. LA: Getty Conservation Institute. Available: http://www.getty.edu/publications/artistryinbronze/the-artist/10-haga-et-al/
 * Vandenbeusch, M., O’Flynn, D., & Moreno, B. 2021. “Layer by Layer: The Manufacture of Graeco-Roman Funerary Masks.” _The Journal of Egyptian Archaeology_, 107(1–2), 281–298. Available: https://doi.org/10.1177/03075133211050657
-* Valeria Vitale (2018), "The Monster in Your Pocket." In ed. Bridges/al-Ayad, _Making Monsters: An anthology of classical monsters_. Futurefire.net Publishing. Pp. 107–120. Available: https://sas-space.sas.ac.uk/9287/
 * Victoria and Albert Museum 2018 ReACH (Reproduction of Art and Cultural Heritage) Available: [https://www.vam.ac.uk/research/projects/reach-reproduction-of-art-and-cultural-heritage](https://www.vam.ac.uk/research/projects/reach-reproduction-of-art-and-cultural-heritage)
+* Valeria Vitale (2018), "The Monster in Your Pocket." In ed. Bridges/al-Ayad, _Making Monsters: An anthology of classical monsters_. Futurefire.net Publishing. Pp. 107–120. Available: https://sas-space.sas.ac.uk/9287/
 * C. Voon 2016. _Could the Nefertiti Scan Be a Hoax — and Does that Matter?_ Available: https://hyperallergic.com/281739/could-the-nefertiti-scan-be-a-hoax-and-does-that-matter/
+
 ### Other resources
 
 * [Photogrammetry tutorials](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/Ehrenberg-2021#preliminary-viewing) from University of London
@@ -54,6 +55,12 @@ Virtual 3D Reproduction, Pilgrim Badges, and the Stuff of Art History_Available:
 * Monica Berti, Franziska Naether & Eleni Bozia. 2018. [The Digital Rosetta Stone Project](https://youtu.be/Mm_705Zwf9Y) (Video seminar)
 * Daniel Pett & George Oates. 2016. [3D in Museums; Museums in 3D](https://youtu.be/HYN10GjdUgw) (Video seminar)
 
+#### Software 
+
+* Capturing Reality PPI - [8000 free credits via Sketchfab](https://docs.google.com/forms/d/e/1FAIpQLSfEbNiw2pXbCHU6PwJpIUCP6cAdNLRB16ry1oE266PPqDcCRw/viewform) (you will need a pro account) 
+* Capturing Reality [Educational licensing](https://www.capturingreality.com/Contact?setEdu#Contact)
+* [Metashape](https://www.agisoft.com)  
+
 ### Exercise
 
 1. Install [Agisoft Metashape](https://www.agisoft.com/downloads/installer/) on your computer, and request a free 30-day [trial license](https://www.agisoft.com/downloads/request-trial/). (NB the trial license is for the professional version, not the standard.)
@@ -62,9 +69,3 @@ Virtual 3D Reproduction, Pilgrim Badges, and the Stuff of Art History_Available:
 1. Import your images to Metashape, and follow the [Metashape walkthrough](https://youtu.be/G-il2Neh928) video to process your photos to a 3D model. You may need to use the lowest quality for the first pass, but can increase to medium (which will take longer) if you want sharper results.
 1. Save your project progress after each step, and export your 3D model into a format such as STL or Collada that you can use elsewhere, as we will come back to this in future seminars.
 1. Bring your 3D model along to show in class, and discuss difficulties faced and lessons learned. Think about what metadata you would like to attach to this model?
-
-### Software 
-
-* Capturing Reality PPI - [8000 free credits via Sketchfab](https://docs.google.com/forms/d/e/1FAIpQLSfEbNiw2pXbCHU6PwJpIUCP6cAdNLRB16ry1oE266PPqDcCRw/viewform) (you will need a pro account) 
-* Capturing Reality [Educational licensing](https://www.capturingreality.com/Contact?setEdu#Contact)
-* [Metashape](https://www.agisoft.com)  
