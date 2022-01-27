@@ -31,6 +31,7 @@ In this session we present some of the methods for 3D scanning and imaging that 
 * Barry Molloy, Mariusz Wiśniewski, et al. 2016. “Tracing edges: A consideration of the applications of 3D modelling for metalwork wear analysis on Bronze Age bladed artefacts.” _Journal of Archaeological Science_ 76, 79-87. Available: https://www.academia.edu/30379988/Tracing_edges_A_consideration_of_the_applications_of_3D_modelling_for_metalwork_wear_analysis_on_Bronze_Age_bladed_artefacts
 * S. Robson, S. MacDonald et al. (2011). "Chapter 5: 3D recording and museums." In C. Warwick et al., _Digital Humanities in Practice_. Facet Publishing. Available: https://blogs.ucl.ac.uk/dh-in-practice/chapter-5/
 * K. Sengoku-Haga, 2017. "Polykleitos and his followers at work: how the Doryphoros was used." In J. M. Daehner et al. _Artistry in Bronze: the Greeks and their Legacy_. LA: Getty Conservation Institute. Available: http://www.getty.edu/publications/artistryinbronze/the-artist/10-haga-et-al/
+* Vandenbeusch, M., O’Flynn, D., & Moreno, B. 2021. “Layer by Layer: The Manufacture of Graeco-Roman Funerary Masks.” _The Journal of Egyptian Archaeology_, 107(1–2), 281–298. Available: https://doi.org/10.1177/03075133211050657
 * Valeria Vitale (2018), "The Monster in Your Pocket." In ed. Bridges/al-Ayad, _Making Monsters: An anthology of classical monsters_. Futurefire.net Publishing. Pp. 107–120. Available: https://sas-space.sas.ac.uk/9287/
 
 ### Other resources
@@ -46,4 +47,9 @@ In this session we present some of the methods for 3D scanning and imaging that 
 
 ### Exercise
 
-1. tba
+1. Install [Agisoft Metashape](https://www.agisoft.com/downloads/installer/) on your computer, and request a free 30-day [trial license](https://www.agisoft.com/downloads/request-trial/). (NB the trial license is for the professional version, not the standard.)
+1. Choose an object you would like to 3D image—for the purpose of this exercise it can be a heritage object or monument you have access to, or a replica, toy or other suitable object you have at home. Following the suggestions in the live session or the [photogrammetry tutorials](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/Ehrenberg-2021#preliminary-viewing) linked above, use your camera or smartphone to take as many photos as you need to capture the entire surface of the object in overlapping shots.
+* Transfer the photographs to your computer, making sure to use a compatible file format such as JPEG (not e.g. the iPhone proprietary HEIF format). Discard any images that are out of focus, over-exposed, or otherwise inadequate. If you are not left with enough photos, you may want to take some more.
+* Import your images to Metashape, and follow the [Metashape walkthrough](https://youtu.be/G-il2Neh928) video to process your photos to a 3D model. You may need to use the lowest quality for the first pass, but can increase to medium (which will take longer) if you want sharper results.
+* Save your project progress after each step, and export your 3D model into a format such as STL or Collada that you can use elsewhere, as we will come back to this in future seminars.
+* Bring your 3D model along to show in class, and discuss difficulties faced and lessons learned. Think about what metadata you would like to attach to this model?
