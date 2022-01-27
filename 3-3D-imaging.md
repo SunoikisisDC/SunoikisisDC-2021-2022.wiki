@@ -7,7 +7,7 @@ Thursday January 27, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 **Youtube link**: https://youtu.be/YoR_ZPyS9sU
 
-**Slides**: tba
+**Slides**: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Spring/3-3D-imaging.pdf)
 
 ### Outline
 
