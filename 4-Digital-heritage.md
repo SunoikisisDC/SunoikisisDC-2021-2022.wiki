@@ -21,10 +21,11 @@ This session introduces the concept of digital collections and considers their i
 ### Further reading
 
 * Bertacchini, Enrico, and Federico Morando. 2013. "The future of museums in the digital age: New models for access to and use of digital collections." _International Journal of Arts Management_ 15.2: 60-72. Available: https://iris.unito.it/retrieve/handle/2318/105581/58394/bertacchini_morando_ijam_paper-revised-final_reading.pdf 
-
+* Hindmarch, J., Terras, M., and Robson, S. 2019. "On Virtual Auras: The Cultural Heritage Object in the Age of 3D Digital Reproduction." In: H. Lewi; W Smith; S Cooke; D vom Lehn (eds), _The Routledge international Handbook of New Digital Practices in Galleries, Libraries, Archives, Museums and Heritage Sites_. London: Routledge, pp. 243-256. Available: https://melissaterras.files.wordpress.com/2019/11/onvirtualauras_hindmarchterrasrobson.pdf
 * Koščík, Michal, and Matěj Myška. 2019. "Copyright law challenges of preservation of" born-digital" digital content as cultural heritage." _European Journal of Law and Technology_ 10.1. Available: https://ejlt.org/index.php/ejlt/article/view/664
 * Mudge, Mark, Michael Ashley, and Carla Schroer. 2007. "A digital future for cultural heritage." XXI International CIPA Symposium, Athens. DOI. Vol. 10. No. 1.222. 2007. Available: https://www.isprs.org/proceedings/xxxvi/5-C53/papers/FP104.pdf
 * Sabine von Schorlemer. 2020. “UNESCO and the Challenge of Preserving the Digital Cultural Heritage.” _Santander Art and Culture Law Review_ 2.6, 33–64. Available: https://www.ejournals.eu/pliki/art/18632/
+* Chiara Zuanni. 2020. "Theorizing Born Digital Objects: Museums and Contemporary Materialities." _Museum and Society_ 19.2, 184–198. Available: https://journals.le.ac.uk/ojs1/index.php/mas/article/view/3790
 
 ### Other resources
 
