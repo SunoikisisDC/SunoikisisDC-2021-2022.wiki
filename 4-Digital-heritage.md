@@ -28,10 +28,13 @@ This session introduces the concept of digital collections and considers their i
 
 ### Other resources
 
-* UNESCO Digital Heritage https://en.unesco.org/themes/information-preservation/digital-heritage/concept-digital-heritage
-* Digital Preservation coalition: https://www.dpconline.org/
-* Digital Collections the British Library https://www.bl.uk/catalogues-and-collections/digital-collections
-* Digital repository Endangered Material Knowledge Programme: https://www.emkp.org/ and https://drs.britishmuseum.org/ 
+* [UNESCO Digital Heritage](https://en.unesco.org/themes/information-preservation/digital-heritage/concept-digital-heritage)
+* [Digital Preservation coalition)[https://www.dpconline.org/]
+* [Digital Collections the British Library https://www.bl.uk/catalogues-and-collections/digital-collections)
+  * [How to find and use the British Library's IIIF enabled images](https://www.bl.uk/collection-guides/iiif)
+* [British Museum Digital repository](https://drs.britishmuseum.org/)
+* [Endangered Material Knowledge Programme](https://www.emkp.org/) 
+* [Europeana and IIIF 3D: next steps and added dimensions?](https://pro.europeana.eu/post/europeana-and-iiif-3d-next-steps-and-added-dimensions)
 
 ### Exercise
 
