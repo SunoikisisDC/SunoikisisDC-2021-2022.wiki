@@ -37,7 +37,7 @@ This session introduces the concept of digital collections and considers their i
 * [British Museum Digital repository](https://drs.britishmuseum.org/)
 * [Endangered Material Knowledge Programme](https://www.emkp.org/) 
 * [Europeana and IIIF 3D: next steps and added dimensions?](https://pro.europeana.eu/post/europeana-and-iiif-3d-next-steps-and-added-dimensions)
-* [Preserving and Sharing Born Digital and Hybrid Objects](https://www.vam.ac.uk/research/projects/preserving-and-sharing-born-digital-and-hybrid-objects) from Towards a National Collection project
+* [Preserving and Sharing Born Digital and Hybrid Objects](https://www.vam.ac.uk/research/projects/preserving-and-sharing-born-digital-and-hybrid-objects) Towards a National Collection project
 
 ### Exercise
 
