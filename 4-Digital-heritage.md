@@ -20,6 +20,7 @@ This session introduces the concept of digital collections and considers their i
 
 ### Further reading
 
+* Arrigoni, G., Kane, N., McConnachie, S.,  and McKim, J. 2022. “Preserving and sharing born-digital and hybrid objects from and across the National Collection.” Project Report. Available: https://vanda-production-assets.s3.amazonaws.com/2022/01/20/12/49/45/92b733d4-929e-429e-9fd1-82d134405465/VA-ResearchReport-Jan22.pdf
 * Bertacchini, Enrico, and Federico Morando. 2013. "The future of museums in the digital age: New models for access to and use of digital collections." _International Journal of Arts Management_ 15.2: 60-72. Available: https://iris.unito.it/retrieve/handle/2318/105581/58394/bertacchini_morando_ijam_paper-revised-final_reading.pdf 
 * Hindmarch, J., Terras, M., and Robson, S. 2019. "On Virtual Auras: The Cultural Heritage Object in the Age of 3D Digital Reproduction." In: H. Lewi; W Smith; S Cooke; D vom Lehn (eds), _The Routledge international Handbook of New Digital Practices in Galleries, Libraries, Archives, Museums and Heritage Sites_. London: Routledge, pp. 243-256. Available: https://melissaterras.files.wordpress.com/2019/11/onvirtualauras_hindmarchterrasrobson.pdf
 * Koščík, Michal, and Matěj Myška. 2019. "Copyright law challenges of preservation of" born-digital" digital content as cultural heritage." _European Journal of Law and Technology_ 10.1. Available: https://ejlt.org/index.php/ejlt/article/view/664
@@ -36,9 +37,10 @@ This session introduces the concept of digital collections and considers their i
 * [British Museum Digital repository](https://drs.britishmuseum.org/)
 * [Endangered Material Knowledge Programme](https://www.emkp.org/) 
 * [Europeana and IIIF 3D: next steps and added dimensions?](https://pro.europeana.eu/post/europeana-and-iiif-3d-next-steps-and-added-dimensions)
+* [Preserving and Sharing Born Digital and Hybrid Objects](https://www.vam.ac.uk/research/projects/preserving-and-sharing-born-digital-and-hybrid-objects) from Towards a National Collection project
 
 ### Exercise
 
-1. Find an object/image or two from a digital collection that is IIIF enabled (see examples in session and in links above) and think about how you would present this in an online exhibit of your own. (See [exercise from session 2 for more examples](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/2-Museum-data#exercise).)
+1. Find an object/image or two from a digital collection that is [IIIF](https://iiif.io/) enabled (see examples in session and in links above) and think about how you would present this in an online exhibit of your own. (See [exercise from session 2 for more examples](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/2-Museum-data#exercise).)
 1. Use the [Exhibit.so](http://exhibit.so/) platform to create a public-facing story or narrative about your object, including the image/3D model, and paying attention to labels, audience·s, metadata, original catalogue record, etc.
 1. Share a link to your exhibit in the [issues](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/issues?q=is%3Aissue+label%3Aics03) for this session, or share with your tutor and colleagues for discussion.
