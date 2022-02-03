@@ -39,4 +39,6 @@ This session introduces the concept of digital collections and considers their i
 
 ### Exercise
 
-1. tba
+1. Find an object/image or two from a digital collection that is IIIF enabled (see examples in session and in links above) and think about how you would present this in an online exhibit of your own. (See [exercise from session 2 for more examples](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/2-Museum-data#exercise).)
+1. Use the [Exhibit.so](http://exhibit.so/) platform to create a public-facing story or narrative about your object, including the image/3D model, and paying attention to labels, audience·s, metadata, original catalogue record, etc.
+1. Share a link to your exhibit in the [issues](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/issues?q=is%3Aissue+label%3Aics03) for this session, or share with your tutor and colleagues for discussion.
