@@ -35,4 +35,21 @@ This session introduces the concept of 3D modelling or visualisation, the produc
 
 ### Exercise
 
-1. tba
+1. Install [Sketchup Make 2017](https://help.sketchup.com/en/downloading-older-versions) - the older, free version of the tool. NB: make sure you install exactly this version only! (Not the “Pro” or more recent versions.)
+1. Following the introductory demo in this week's video and the [PDF instructions by Valeria Vitale](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf), work through as much of the model of the Ekklesiasterion of the Iseum in Pompeii as you can. Save your progress regularly!
+1. If you have any problems or other questions, please use the [forum ticket](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/issues/23) to discuss with your colleagues or classmates.
+
+**Documentation of the Ekklesiasterion model:**
+
+* [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
+* [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/blob/master/EkklesiasterionTextures%20COMPLETE.zip)
+
+**Further video tutorials if needed:**
+
+* [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present)) (Gabriel Bodard & Alicia Walsh)
+* [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
+* [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
+* [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min) (Alicia Walsh)
+* [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
+* [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
+* [Alternative, longer tutorial at SunoikisisDC 2019](https://youtu.be/eEmTyIj38mo?t=3186) (starts at 53:06)
