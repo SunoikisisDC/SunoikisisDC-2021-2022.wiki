@@ -31,6 +31,7 @@ This session introduces the concept of 3D modelling or visualisation, the produc
 ### Other resources
 
 * [Sketchup Make 2017](https://help.sketchup.com/en/downloading-older-versions)
+* [Recollection Heritage](https://recollectionheritage.com/)
 
 ### Exercise
 
