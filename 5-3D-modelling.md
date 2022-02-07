@@ -3,7 +3,7 @@
 
 Thursday February 10, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
-**Convenors**: Orly Lewis (Hebrew University of Jerusalem), Tosca Lynch (Oxford), Alicia Walsh (Recollection Heritage)
+**Convenors**: Orly Lewis (Hebrew University of Jerusalem), Tosca Lynch (Oxford), Gabriel Bodard (U London)
 
 **Youtube link**: https://youtu.be/UHxHFd9VgpA
 
