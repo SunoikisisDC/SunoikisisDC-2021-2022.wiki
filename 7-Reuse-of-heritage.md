@@ -1,5 +1,5 @@
 ## SunoikisisDC Digital Approaches to Cultural Heritage, Spring 2022
-## Session 7: Reuse of heritage data and open licenses
+## Session 7: Reuse of heritage data and open licences
 
 Thursday February 24, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
