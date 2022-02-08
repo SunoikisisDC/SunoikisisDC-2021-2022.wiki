@@ -19,6 +19,7 @@ This session explores some aspects of the use of advanced imaging and visualisat
 
 ### Further reading
 
+* Collar, Anna and Eve, Stuart James. 2021. "Fire for Zeus: using Virtual Reality to explore meaning and experience at Mount Kasios." _World Archaeology_ 52.3, 521-538. Available: https://doi.org/10.1080/00438243.2021.1920458
 * Isabel Pedersen, Nathan Gale, Pejman Mirza-Babaei & Samantha Reid. 2017. “More than meets the eye: The benefits of augmented reality and holographic displays for digital cultural heritage.” _Journal on Computing and Cultural Heritage_ 10.2. Available: https://uxrlab.ca/wp-content/uploads/papers/2017-cultural-ar-jcch.pdf
 
 ### Other resources
