@@ -52,3 +52,10 @@ This session introduces the concept of 3D modelling or visualisation, the produc
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
 * [Alternative, longer tutorial at SunoikisisDC 2019](https://youtu.be/eEmTyIj38mo?t=3186) (starts at 53:06)
+
+### Optional exercise
+
+If you completed the practice above, you may like to try modelling another building without such a detailed walkthrough. You will need to find floor-plans, dimensions and preferably photographs in the archaeological literature. If you prefer, you may find some building plans in the two publications herebelow:
+
+1. [Mycaenean Tomb beneath the Middle Stoa](https://www.ascsa.edu.gr/uploads/media/hesperia/147313.pdf); see especially Figure 1 and Plate 1a as the basis for your model.
+1. [Roman Villa Gardens](https://www.cambridge.org/core/books/gardens-of-the-roman-empire/archaeology-of-gardens-in-the-roman-villa/50B1C861F1D148B9DB39056C4AC44A5E/core-reader) pick any of the figures, depending on how ambitious you want to be! (3.2, 3.5, 3.11 may be at the more manageable end of the scale.)
