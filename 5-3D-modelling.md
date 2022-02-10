@@ -32,6 +32,7 @@ This session introduces the concept of 3D modelling or visualisation, the produc
 
 * [Sketchup Make 2017](https://help.sketchup.com/en/downloading-older-versions)
 * [The Louvre Aulos on Sketchfab](http://skfb.ly/o7oUB)
+* [ATLOMY - Greco-Roman Anatomy Atlas](https://www.atlomy.com/)
 * [Recollection Heritage](https://recollectionheritage.com/)
 
 ### Exercise
