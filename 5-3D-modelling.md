@@ -7,7 +7,7 @@ Thursday February 10, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 **Youtube link**: https://youtu.be/UHxHFd9VgpA
 
-**Slides**: [Tosca](https://doi.org/10.5281/zenodo.6052598)
+**Slides**: [Tosca](https://doi.org/10.5281/zenodo.6052598) and Orly ([1](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Spring/5-3Dmodelling-reconstruction_b.pdf) and [2](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Spring/5-3Dmodelling-reconstruction_c.pdf))
 
 ### Outline
 
