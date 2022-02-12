@@ -7,7 +7,7 @@ Thursday February 10, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 **Youtube link**: https://youtu.be/UHxHFd9VgpA
 
-**Slides**: tba
+**Slides**: [Tosca](https://doi.org/10.5281/zenodo.6052598)
 
 ### Outline
 
