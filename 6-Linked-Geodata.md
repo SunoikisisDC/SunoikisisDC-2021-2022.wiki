@@ -37,4 +37,10 @@ In this session we discuss the concept of Linked Open Data (LOD), the cornerston
 
 ### Exercise
 
-1. tba
+Annotation with Recogito
+1. Create a free account on the [Recogito online platform](https://recogito.pelagios.org/)
+2. Click on [this link](https://recogito.pelagios.org/document/2ynvy9oxuqtpks) to access a collection of inscriptions found near the Theatre of Dionysos in Athens. You will notice that the document is made of a number of separate files, each of them an inscription.
+3. Have a preliminary look at the texts, and then decide how do you want to annotate them. What aspects of these texts might be interesting to highlight? What tags would be useful to employ? What can the map-based visualisation tell us? Can the use of the relationships annotations bring different insights? And, above all, does the use of this tool help you to formulate research questions?
+4. Feel free to experiment with the different visualisation modes. Try visualising by tags and by part. Do these changes suggest new questions?
+
+You can also choose a different text of your choice. Just remember that the file has to be in .txt format. Also, keep in mind that not all places are covered by granular historical gazetteers. We recommend to stick with classical texts, because we can count on the identifiers provided by the [Pleiades gazetteer of the ancient world](https://pleiades.stoa.org/)
