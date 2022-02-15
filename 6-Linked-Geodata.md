@@ -15,8 +15,8 @@ In this session we discuss the concept of Linked Open Data (LOD), the cornerston
 
 ### Seminar readings
 
-* Vitale, V., Soto, P. D., Simon, R., Barker, E., Isaksen, L., & Kahn, R. (2021). Pelagios–Connecting Histories of Place. Part I: Methods and Tools. _International Journal of Humanities and Arts Computing_ 15(1-2), 5-32. Available https://www.euppublishing.com/doi/abs/10.3366/ijhac.2021.0260
 * Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
+* Vitale, V., Soto, P. D., Simon, R., Barker, E., Isaksen, L., & Kahn, R. (2021). Pelagios–Connecting Histories of Place. Part I: Methods and Tools. _International Journal of Humanities and Arts Computing_ 15(1-2), 5-32. Available https://www.euppublishing.com/doi/abs/10.3366/ijhac.2021.0260
 
 ### Further reading
 
