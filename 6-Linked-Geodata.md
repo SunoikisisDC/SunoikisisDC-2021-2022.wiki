@@ -16,7 +16,7 @@ In this session we discuss the concept of Linked Open Data (LOD), the cornerston
 ### Seminar readings
 
 * Vitale, V., Soto, P. D., Simon, R., Barker, E., Isaksen, L., & Kahn, R. (2021). Pelagios–Connecting Histories of Place. Part I: Methods and Tools. _International Journal of Humanities and Arts Computing_ 15(1-2), 5-32. Available https://www.euppublishing.com/doi/abs/10.3366/ijhac.2021.0260
-
+* Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
 
 ### Further reading
 
@@ -31,8 +31,7 @@ In this session we discuss the concept of Linked Open Data (LOD), the cornerston
 * _EuropeanaTech_ Issue 12: Pelagios. Available: https://pro.europeana.eu/page/issue-12-pelagios
 * Gill, T. (2004). Building semantic bridges between museums, libraries and archives: The CIDOC Conceptual Reference Model. _First Monday_ 9(5). Available: https://doi.org/10.5210/fm.v9i5.1145
 * Goodchild, M.F., & Hill, L.L. (2008). "Introduction to digital gazetteer research." _International Journal of Geographical Information Science_ 22(10), 1039-1044. Available: https://www.tandfonline.com/doi/pdf/10.1080/13658810701850497
-* Alison Hitchens (2015). What is #LODLAM?! Understanding Linked Open Data in Libraries, Archives [and Museums]. _UWSpace_. Available: http://hdl.handle.net/10012/12052
-* Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
+* Alison Hitchens (2015). "What is #LODLAM?! Understanding Linked Open Data in Libraries, Archives [and Museums]"  (Presentation slides). _UWSpace_. Available: http://hdl.handle.net/10012/12052
 * Rainer Simon et al. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14.3, 150-163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
 * Southall, H., Mostern, R., & Berman, M.L. (2011). "On historical gazetteers." _International Journal of Humanities and Arts Computing_ 5(2), 127-145. Available: https://www.euppublishing.com/doi/pdfplus/10.3366/ijhac.2011.0028
 * Zuiderwijk, A., Jeffery, K., & Janssen, M. (2012). The Potential of Metadata for Linked Open Data and its Value for Users and Publishers. JeDEM - _EJournal of EDemocracy and Open Government_ 4(2), 222-244. Available: https://doi.org/10.29379/jedem.v4i2.138
