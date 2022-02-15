@@ -32,7 +32,6 @@ In this session we discuss the concept of Linked Open Data (LOD), the cornerston
 * Rainer Simon et al. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14.3, 150-163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
 * Southall, H., Mostern, R., & Berman, M.L. (2011). "On historical gazetteers." _International Journal of Humanities and Arts Computing_ 5(2), 127-145. Available: https://www.euppublishing.com/doi/pdfplus/10.3366/ijhac.2011.0028
 * Vitale, V., Soto, P. D., Simon, R., Barker, E., Isaksen, L., & Kahn, R. (2021). Pelagios–Connecting Histories of Place. Part I: Methods and Tools. _International Journal of Humanities and Arts Computing_ 15(1-2), 5-32. Available https://www.euppublishing.com/doi/abs/10.3366/ijhac.2021.0260
-* Dunn, S., & Vitale, V. (2021). Linking Text and Maps: Annotation as a Critical Tool for Teaching in the Spatial Humanities. Literary Geographies, 7(2), 292-310. Available: https://www.literarygeographies.net/index.php/LitGeogs/article/view/253
 
 ### Other resources
 
