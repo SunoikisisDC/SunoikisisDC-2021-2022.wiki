@@ -39,6 +39,12 @@ In this session we discuss the concept of Linked Open Data (LOD), the cornerston
 ### Other resources
 
 * [Recogito tutorial](https://github.com/pelagios/pelagios.github.io/wiki)
+* [Getty AAT Vocabulary available as Linked Open Data](http://vocab.getty.edu/)
+* [The Getty Vocabularies: Introduction and editorial perspective](https://www.getty.edu/research/tools/vocabularies/Linked_Data_Getty_Vocabularies.pdf)
+* [LODLAM, Linked Open Data in Libraries, Archives and Museums](http://lodlam.net/)
+* [American Art Collaborative](http://americanartcollaborative.org/); Resources related to the Smithsonian American Art Museum’s conversion of collection data to LOD.
+* [ResearchSpace semantic data application](http://www.researchspace.org/)
+* [CIDOC-CRM – Conceptual reference model for cultural heritage documentation](http://cidoc-crm.org/)
 
 ### Exercise
 
