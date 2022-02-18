@@ -15,7 +15,7 @@ How do cultural heritage institutions make their data available for reuse, and w
 
 ### Seminar readings
 
-* …
+* Douglas McCarthy and Andrea Wallace. 2020. "The Case for Open Access." Apollo Available: https://www.apollo-magazine.com/open-access-images-museum-mission-open-glam/ 
 
 ### Further reading
 
