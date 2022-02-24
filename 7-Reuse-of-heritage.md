@@ -7,7 +7,7 @@ Thursday February 24, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 **Youtube link**: https://youtu.be/gx5hKZ16d6I
 
-**Slides**: tba
+**Slides**: https://docs.google.com/presentation/d/1CFB7T9Ey4cPS8FjC3_art9lvhSdp3YSDRGId90eEMKM/edit?usp=sharing
 
 ### Outline
 
