@@ -44,6 +44,7 @@ How do cultural heritage institutions make their data available for reuse, and w
 
 * [openglam.org](https://openglam.org/)
 * [Open GLAM Medium](https://medium.com/open-glam/)
+* [Open GLAM Survey (spreadsheet)](https://bit.ly/openglamsurvey)
 
 ### Exercise
 
