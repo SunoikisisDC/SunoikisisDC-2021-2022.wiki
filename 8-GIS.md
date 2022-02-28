@@ -15,7 +15,8 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 
 ### Seminar readings
 
-* …
+* Murrieta-Flores, P., C. Donaldson, and I. Gregory. 2017. “GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature.” _Digital Humanities Quarterly_ 11. Available: http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html
+* Seifried, R.M. and C.A.M. Gardner. 2019. "Reconstructing historical journeys with least-cost analysis: Colonel William Leake in the Mani Peninsula, Greece." _Journal of Archaeological Science: Reports_ 24:391-411. Pre-print available: https://works.bepress.com/rebecca-seifried/11/
 
 ### Further reading
 
@@ -32,7 +33,6 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 * Murrieta-Flores, P., C. Donaldson, and I. Gregory. 2017. “GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature.” _Digital Humanities Quarterly_ 11. Available: http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html
 * Rayne, L., J. Bradbury, D. Mattingly, G. Philip, R. Bewley, and A. Wilson. 2017. "From Above and on the Ground: Geospatial Methods for Recording Endangered Archaeology in the Middle East and North Africa." _Geosciences_ 7(4):100. Available: https://doi.org/10.3390/geosciences7040100
 * Richards-Rissetto, H. 2017. "An iterative 3D GIS analysis of the role of visibility in ancient Maya landscapes: A case study from Copan, Honduras." _Digital Scholarship in the Humanities_ 32(S2):ii195–ii212. Available: https://doi.org/10.1093/llc/fqx014
-* Seifried, R.M. and C.A.M. Gardner. 2019. "Reconstructing historical journeys with least-cost analysis: Colonel William Leake in the Mani Peninsula, Greece." _Journal of Archaeological Science: Reports_ 24:391-411. Pre-print available: https://works.bepress.com/rebecca-seifried/11/
 * Turchetto, J. and G. Salemi. 2017. “Hide and Seek. Roads, Lookouts and Directional Visibility Cones in Central Anatolia.” _Open Archaeology_ 3:69-82. Available: https://doi.org/10.1515/opar-2017-0004
 * Weiss, C. 2010. "Determining Function of Pompeian Sidewalk Features through GIS Analysis." In: Frischer, B., J. Webb Crawford, and D. Koller (eds.) _Making History Interactive. Computer Applications and Quantitative Methods in Archaeology (CAA). Proceedings of the 37th International Conference, Williamsburg, Virginia, United States of America, March 22-26 2009_. BAR International Series S2079. Archaeopress, Oxford, pp. 363-372. Available: http://proceedings.caaconference.org/files/2009/43_Weiss_CAA2009.pdf
 
