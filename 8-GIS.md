@@ -64,7 +64,7 @@ Use QGIS to explore spatial patterns in an archaeological dataset, then export a
 You will need some kind of point data for this exercise - ideally one that is already in a geospatial format (.shp) or is in table format with latitude and longitude fields (.csv). 
 * Option 1: Use a dataset you created in a previous Sunoikisis session, such as your Recogito annotations from [Session 6](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/6-Linked-Geodata#exercise). Make sure to export the annotations in .csv format.
 * Option 2: Find a new dataset in the [Portable Antiquities Scheme](https://finds.org.uk/database) to practice visualizing data with low spatial resolution.
-* Option 3: Download the example dataset used in the virtual demo. This is a processed version of the survey data from the Pyla-Koutsopetria Archaeological Project, published on [Open Context](https://opencontext.org/projects/3F6DCD13-A476-488E-ED10-47D25513FCB2). If you need an application to unzip a compressed file, you can download the free [7-zip tool](https://www.7-zip.org/) for Windows.
+* Option 3: Download the [example dataset](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/data/SunoikisisDC_Spring2020_Ch8_Data.zip) used in the virtual demo. This is a processed version of the survey data from the Pyla-Koutsopetria Archaeological Project, published on [Open Context](https://opencontext.org/projects/3F6DCD13-A476-488E-ED10-47D25513FCB2). If you need an application to unzip a compressed file, you can download the free [7-zip tool](https://www.7-zip.org/) for Windows.
 
 #### Questions
 
