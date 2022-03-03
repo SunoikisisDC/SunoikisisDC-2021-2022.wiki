@@ -45,6 +45,7 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 * [QGIS Training Manual](https://docs.qgis.org/3.16/en/docs/training_manual/) by the QGIS community
 * [Geometric Aspects of Mapping](https://kartoweb.itc.nl/geometrics/) by R. Knippers
 * [List of DH GIS projects](http://anterotesis.com/wordpress/mapping-resources/dh-gis-projects/)
+* [Georeference a Historical Map](https://umass-gis.github.io/workshops/content/georeferencing/) by R.M. Seifried
 
 ### Exercise
 
