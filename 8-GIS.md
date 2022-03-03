@@ -7,7 +7,7 @@ Thursday March 3, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 **Youtube link**: https://youtu.be/FjonOEnrLWQ
 
-**Slides**: tba
+**Slides**: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Spring/8-GIS.pdf)
 
 ### Outline
 
