@@ -3,11 +3,11 @@
 
 Thursday March 3, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
-**Convenors**: Sarah Murray (Toronto), Rebecca Seifried (U Mass Amherst)
+**Convenors**: Sarah Murray (Toronto), Rebecca Seifried (UMass Amherst)
 
 **Youtube link**: https://youtu.be/FjonOEnrLWQ
 
-**Slides**: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Spring/8-GIS.pdf)
+**Slides**: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Spring/8-GIS.pdf)
 
 ### Outline
 
