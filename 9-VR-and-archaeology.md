@@ -28,7 +28,11 @@ This session explores some aspects of the use of advanced imaging and visualisat
 
 ### Other resources
 
+* [Itchio](http://itch.io/)
+* [Niantic](https://nianticlabs.com/en/products/)
+* [Unity](https://unity.com/)
 * [Rekrei](https://rekrei.org/)
+* [3D Catalhoyuk: Project Animation](http://www.catalhoyuk.com/content/3d-catalhoyuk-project-animation)
 
 ### Exercise
 
@@ -40,4 +44,4 @@ This session explores some aspects of the use of advanced imaging and visualisat
 
     You are not expected to build these games or even understand how the software works—even better for your imagination to be unfettered by the limitations of the technology!—but think about the possibilities and outcomes. What audiences would you address your games to? What would be the learning outcomes? What development would you need to make this work? Share these ideas in the [discussion forum](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/issues/31).
 
-3. (optional) Continue to think about your game design over the next couple of weeks, and try to come up with some storyboards, mock-ups, high-level design factors. (These can be pen-and-paper, or using whatever technoogy you are comfortable with.)
+3. (optional) Continue to think about your game design over the next couple of weeks, and try to come up with some storyboards, mock-ups, high-level design factors. (These can be pen-and-paper, or using whatever technology you are comfortable with.)
