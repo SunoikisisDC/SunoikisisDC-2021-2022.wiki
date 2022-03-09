@@ -15,8 +15,8 @@ This session explores some aspects of the use of advanced imaging and visualisat
 
 ### Seminar readings
 
-* Jeremy Huggett. 2020. "Virtually Real or Really Virtual: Towards a Heritage Metaverse." _Studies in Digital Heritage_ 4(1), 1–15. Available: https://doi.org/10.14434/sdh.v4i1.26218
 * Colleen Morgan. 2016. "The Lessons of Pokémon Go for Heritage." Available: https://colleen-morgan.com/2016/07/22/pokemon-go/
+* Jeremy Huggett. 2020. "Virtually Real or Really Virtual: Towards a Heritage Metaverse." _Studies in Digital Heritage_ 4(1), 1–15. Available: https://doi.org/10.14434/sdh.v4i1.26218
 
 ### Further reading
 
