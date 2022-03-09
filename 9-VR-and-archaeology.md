@@ -28,7 +28,7 @@ This session explores some aspects of the use of advanced imaging and visualisat
 
 ### Other resources
 
-* …
+* [Rekrei](https://rekrei.org/)
 
 ### Exercise
 
