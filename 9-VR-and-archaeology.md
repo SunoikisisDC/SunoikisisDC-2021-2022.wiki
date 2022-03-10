@@ -32,7 +32,7 @@ This session explores some aspects of the use of advanced imaging and visualisat
 * [Unity](https://unity.com/)
 * [Rekrei](https://rekrei.org/)
 * [3D Catalhoyuk: Project Animation](http://www.catalhoyuk.com/content/3d-catalhoyuk-project-animation)
-* [Archaeogaming blog] (http://www.archaeogaming.com)
+* [Archaeogaming blog](http://www.archaeogaming.com)
 
 ### Exercise
 
