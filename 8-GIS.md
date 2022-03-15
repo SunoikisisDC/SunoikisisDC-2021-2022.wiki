@@ -53,7 +53,7 @@ Use QGIS to explore spatial patterns in an archaeological dataset, then export a
 
 #### Software Setup
 
-1. Download and install [QGIS version 3.22 (long-term release)](https://www.qgis.org/en/site/forusers/download.html). 
+1. Download and install [QGIS version 3.22 (long-term release)](https://www.qgis.org/en/site/forusers/download.html). NB you want the "Standalone installers (MSI)" version of the software, which is not the first one on the list.
 1. Open QGIS and install the QuickMapServices plugin:
    1. From the "Plugins" menu, select "Manage and Install Plugins...".
    1. In the filter box, search for "QuickMapServices".
