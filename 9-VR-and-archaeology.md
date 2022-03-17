@@ -7,7 +7,7 @@ Thursday March 10, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 **Youtube link**: https://youtu.be/lL1GavATsXM
 
-**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Spring/9-Archaeology-VR.pdf)
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Spring/9-Archaeology-VR.pdf) (PDF)
 
 ### Outline
 
