@@ -1,7 +1,7 @@
 ## Sunoikisis Digital Classics, Summer 2022
 ## Session 9: Map NLP
 
-Thursday April 23, 2022, starting at 17:15 CEST (for 90 minutes)
+Thursday June 23, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Convenors**: Katie McDonough and Ludovic Moncla
 
