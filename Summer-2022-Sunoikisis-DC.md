@@ -12,7 +12,8 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. **Thu, June 16** NO CLASS
 1. **Thu, June 23** [Map NLP](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-9) (Katie McDonough and Ludovic Moncla)
 1. **Thu, June 30** [Exhibiting the Ancient World - online and offline](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-10) (Franziska Naether)
-1. **Thu, July 7** [DFHG and Translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-11) (Monica Berti, Chiara Palladino, David Wright, and Tariq Yousef)
+1. **Thu, July 7** [Translation Alignment for Ancient Greek and Latin
+](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-11) (Monica Berti, Chiara Palladino, David Wright, and Tariq Yousef)
 
 ***
 
