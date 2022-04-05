@@ -17,4 +17,6 @@ Thursday May 19, 2022, starting at 17:15 CEST (for 90 minutes)
 
 ### Other resources
 
+https://topostext.org/
+
 ### Exercise
