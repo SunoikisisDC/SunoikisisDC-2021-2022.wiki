@@ -6,10 +6,10 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. **Thu, May 5** [Text Analysis and Fragment Detection in Aelian's De Natura Animalium](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-2) (Monica Berti, Gabriel Bodard, and Alexandra Trachsel)
 1. **Thu, May 12** [Encoding Pre-modern Writing Systems](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-3) (Paolo Monella)
 1. **Thu, May 19** [ToposText and Wikidata](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-4) (Brady Kiessling)
-1. **Thu, May 26** NO CLASS
+1. **Thu, May 26** NO SESSION
 1. **Thu, June 2** [Machina Callida](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-6) (Andrea Beyer and Konstantin Schulz)
 1. **Thu, June 9** [South Africa, Greece and Rome: Classical Confrontations in the Digital Age](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-7) (Samantha Masters)
-1. **Thu, June 16** NO CLASS
+1. **Thu, June 16** NO SESSION
 1. **Thu, June 23** [Map NLP](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-9) (Katie McDonough and Ludovic Moncla)
 1. **Thu, June 30** [Exhibiting the Ancient World - online and offline](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-10) (Franziska Naether)
 1. **Thu, July 7** [Translation Alignment for Ancient Greek and Latin
