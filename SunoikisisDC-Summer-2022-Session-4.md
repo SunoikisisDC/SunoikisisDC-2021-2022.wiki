@@ -1,9 +1,9 @@
 ## Sunoikisis Digital Classics, Summer 2022
-## Session 4:
+## Session 4:  ToposText and Wikidata
 
 Thursday May 19, 2022, starting at 17:15 CEST (for 90 minutes)
 
-**Convenors**: 
+**Convenors**: Brady Kiessling
 
 **Youtube link**:
 
