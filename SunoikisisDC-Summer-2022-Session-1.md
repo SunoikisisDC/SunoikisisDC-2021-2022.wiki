@@ -3,7 +3,7 @@
 
 Thursday April 28, 2022, starting at 17:15 CEST (for 90 minutes)
 
-**Convenors**: Erica Biagetti and Chiara Zanchi (University of Pavia)
+**Convenors**: Erica Biagetti and Chiara Zanchi (Universit di Pavia)
 
 **Youtube link**:
 
