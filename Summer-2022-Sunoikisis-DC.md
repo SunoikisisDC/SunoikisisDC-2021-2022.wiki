@@ -1,6 +1,6 @@
 ## Sunoikisis Digital Classics, Summer 2022 programme
 
-All sessions are at 17:15–18:45 CEST (German timezone)
+All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 17:15–18:45 CEST (German timezone)
 
 1. **Thu, April 28** [WordNets for ancient Indo-European languages](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-1) (Erica Biagetti and Chiara Zanchi)
 1. **Thu, May 5** [Text analysis and fragment detection in Aelian NA](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-2) (Monica Berti, Gabriel Bodard, and Alexandra Trachsel)
