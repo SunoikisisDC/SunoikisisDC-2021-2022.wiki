@@ -3,16 +3,16 @@
 All sessions are at 17:15–18:45 CEST (German timezone)
 
 1. **Thu, April 28** [WordNets for ancient Indo-European languages](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-1) (Erica Biagetti and Chiara Zanchi)
-1. **Thu, May 5** Text analysis and fragment detection in Aelian NA (Monica Berti, Gabriel Bodard, and Alexandra Trachsel)
-1. **Thu, May 12** Encoding Pre-modern Writing Systems (Paolo Monella)
-1. **Thu, May 19** ToposTex and Wikidata (Brady Kiessling)
+1. **Thu, May 5** [Text analysis and fragment detection in Aelian NA]https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-2) (Monica Berti, Gabriel Bodard, and Alexandra Trachsel)
+1. **Thu, May 12** [Encoding Pre-modern Writing Systems](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-3) (Paolo Monella)
+1. **Thu, May 19** [ToposTex and Wikidata]https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-4) (Brady Kiessling)
 1. **Thu, May 26** NO CLASS
-1. **Thu, June 2** Machina Callida (Andrea Beyer and Konstantin Schulz)
-1. **Thu, June 9** South Africa, Greece and Rome: Classical Confrontations in the Digital Age (Samantha Masters)
+1. **Thu, June 2** [Machina Callida](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-6) (Andrea Beyer and Konstantin Schulz)
+1. **Thu, June 9** [South Africa, Greece and Rome: Classical Confrontations in the Digital Age](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-7) (Samantha Masters)
 1. **Thu, June 16** NO CLASS
-1. **Thu, June 23** Map NLP (Katie McDonough and Ludovic Moncla)
-1. **Thu, June 30** Exhibiting the Ancient World - online and offline (Franziska Naether)
-1. **Thu, July 7** DFHG and translation alignment (Monica Berti, Chiara Palladino, David Wright, and Tariq Yousef)
+1. **Thu, June 23** [Map NLP](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-9) (Katie McDonough and Ludovic Moncla)
+1. **Thu, June 30** [Exhibiting the Ancient World - online and offline](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-10) (Franziska Naether)
+1. **Thu, July 7** [DFHG and translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-11) (Monica Berti, Chiara Palladino, David Wright, and Tariq Yousef)
 
 ***
 
