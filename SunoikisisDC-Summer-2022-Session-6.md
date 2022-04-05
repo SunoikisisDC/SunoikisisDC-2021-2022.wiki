@@ -1,9 +1,9 @@
 ## Sunoikisis Digital Classics, Summer 2022
-## Session 6:
+## Session 6: Machina Callida
 
 Thursday June 2, 2022, starting at 17:15 CEST (for 90 minutes)
 
-**Convenors**: 
+**Convenors**: Andrea Beyer and Konstantin Schulz (Humboldt Universität zu Berlin)
 
 **Youtube link**:
 
