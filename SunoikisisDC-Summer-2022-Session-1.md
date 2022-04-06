@@ -3,7 +3,7 @@
 
 Thursday April 28, 2022, starting at 17:15 CEST (for 90 minutes)
 
-**Convenors**: Erica Biagetti and Chiara Zanchi (Università di Pavia)
+**Convenors**: Erica Biagetti (Università di Pavia), Chiara Zanchi (Università di Pavia), and William Short (University of Exeter) 
 
 **Youtube link**:
 
