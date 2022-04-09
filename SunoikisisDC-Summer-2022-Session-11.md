@@ -5,7 +5,7 @@ Thursday July 7, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Convenors**: Monica Berti (Universität Leipzig), Chiara Palladino (Furman University), David Wright (Furman University), and Tariq Yousef (Universität Leipzig)
 
-**Youtube link**:
+**Youtube link**: https://youtu.be/F4upzNsyTYA
 
 **Slides**:
 
