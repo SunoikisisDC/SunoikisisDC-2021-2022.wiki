@@ -5,7 +5,7 @@ Thursday May 19, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Convenors**: Brady Kiessling
 
-**Youtube link**:
+**Youtube link**: https://youtu.be/e79Yl6VMUE8
 
 **Slides**:
 
