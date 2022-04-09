@@ -5,7 +5,7 @@ Thursday May 12, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Convenors**: Paolo Monella (Università di Roma La Sapienza)
 
-**Youtube link**:
+**Youtube link**: https://youtu.be/3E74vJpXFCw
 
 **Slides**:
 
