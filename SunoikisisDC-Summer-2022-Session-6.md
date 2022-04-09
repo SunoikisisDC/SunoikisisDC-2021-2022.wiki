@@ -5,7 +5,7 @@ Thursday June 2, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Convenors**: Andrea Beyer and Konstantin Schulz (Humboldt Universität zu Berlin)
 
-**Youtube link**:
+**Youtube link**: https://youtu.be/q_XeQkC8NGg
 
 **Slides**:
 
