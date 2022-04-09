@@ -5,7 +5,7 @@ Thursday June 30, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Convenors**: Franziska Naether (Universität Leipzig)
 
-**Youtube link**:
+**Youtube link**: https://youtu.be/Fr5QBNg51Ns
 
 **Slides**:
 
