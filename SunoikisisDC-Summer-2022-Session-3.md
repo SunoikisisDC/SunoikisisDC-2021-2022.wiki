@@ -7,7 +7,7 @@ Thursday May 12, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/3E74vJpXFCw
 
-**Slides**:
+**Slides**: *Forthcoming*
 
 ### Outline
 
@@ -16,7 +16,9 @@ In principle each textual document features a specific writing system. This appl
 TEI suggests a Unicode-based pragmatic approach to the representation of ancient ("non-standard") graphemes, and recommends to use "g" (glyph) elements only for "non-standard" graphemes not present in Unicode. As a consequence, each project produces transcriptional data following its own editorial conventions and, therefore, based on its own data model. 
 
 This issue does not only apply to writing systems that we might consider "non-standard" from a western-centric point of view.
-Let us assume that manuscript A, written with a Latin script, has two distinct graphemes 'u' and 'v', while manuscript B has only one 'u' grapheme. If we identified both the 'u' of the first manuscript and the 'u' of the second manuscript with the same Unicode codepoint (`U+0075`), our encoding would imply that they are the same grapheme, while they are not. Each of them, instead, is defined contrastively by the net of relations in the context of its own writing system, as Saussure taught us, and the net of contrastive relations of manuscript A is different from that of manuscript B, because the latter does not have a 'u/v' distinction. This is even more evident with other graphic signs such as punctuation, whose expression (shape) and content (value) varied enormously through the centuries, and across scribal conventions. We may represent the colon-shaped sign ':' in a medieval manuscript and the colon-shaped sign ':' in a contemporary book with the same Unicode code point (`U+003A`) only because they have comparable appearances, but their function (therefore their nature, their 'meaning') is different and uncomparable.
+Let us assume that manuscript A, written with a Latin script, has two distinct graphemes 'u' and 'v', while manuscript B has only one 'u' grapheme. If we identified both the 'u' of the first manuscript and the 'u' of the second manuscript with the same Unicode codepoint (`U+0075`), our encoding would imply that they are the same grapheme, while they are not. Each of them, instead, is defined contrastively by the net of relations in the context of its own writing system, as Saussure taught us, and the net of contrastive relations of manuscript A is different from that of manuscript B, because the latter does not have a 'u/v' distinction.
+
+This is even more evident with other graphic signs such as punctuation, whose expression (shape) and content (value) varied enormously through the centuries, and across scribal conventions. We may represent the colon-shaped sign ':' in a medieval manuscript and the colon-shaped sign ':' in a contemporary book with the same Unicode code point (`U+003A`) only because they have comparable appearances, but their function (therefore their nature, their 'meaning') is different and uncomparable.
 
 Tito Orlandi ("Informatica testuale", 2010) suggests to create a "table of signs" for each document we create a digital transcription of, in order to declare and define formally each graphic sign in that document that the encoder decides to distinguish, identify and encode in his or her digital edition.
 
