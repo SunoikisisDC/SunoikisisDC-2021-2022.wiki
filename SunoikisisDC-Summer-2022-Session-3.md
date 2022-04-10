@@ -16,12 +16,23 @@ In principle each textual document features a specific writing system. This appl
 TEI suggests a Unicode-based pragmatic approach to the representation of ancient ("non-standard") graphemes, and recommends to use "g" (glyph) elements only for "non-standard" graphemes not present in Unicode. As a consequence, each project produces transcriptional data following its own editorial conventions and, therefore, based on its own data model. 
 
 This issue does not only apply to writing systems that we might consider "non-standard" from a western-centric point of view.
-Let us assume that manuscript A, written with a Latin script, has two distinct graphemes 'u' and 'v', while manuscript B has only one 'u' grapheme. If we identified both the 'u' of the first manuscript and the 'u' of the second manuscript with the same Unicode codepoint (U+0075), our encoding would imply that they are the same grapheme, while they are not. Each of them, instead, is defined contrastively by the net of relations in the context of its own writing system, as Saussure taught us, and the net of contrastive relations of manuscript A is different from that of manuscript B, because the latter does not have a 'u/v' distinction. This is even more evident with other graphic signs such as punctuation, whose expression (shape) and content (value) varied enormously through the centuries, and across scribal conventions.
+Let us assume that manuscript A, written with a Latin script, has two distinct graphemes 'u' and 'v', while manuscript B has only one 'u' grapheme. If we identified both the 'u' of the first manuscript and the 'u' of the second manuscript with the same Unicode codepoint (`U+0075`), our encoding would imply that they are the same grapheme, while they are not. Each of them, instead, is defined contrastively by the net of relations in the context of its own writing system, as Saussure taught us, and the net of contrastive relations of manuscript A is different from that of manuscript B, because the latter does not have a 'u/v' distinction. This is even more evident with other graphic signs such as punctuation, whose expression (shape) and content (value) varied enormously through the centuries, and across scribal conventions. We may represent the colon-shaped sign ':' in a medieval manuscript and the colon-shaped sign ':' in a contemporary book with the same Unicode code point (`U+003A`) only because they have comparable appearances, but their function (therefore their nature, their 'meaning') is different and uncomparable.
 
-Tito Orlandi ("Informatica testuale", 2010) suggests to create a "table of signs" to declare and define formally, for each document, each graphic sign that the encoder decides to distinguish, identify and encode in his or her digital edition.
+Tito Orlandi ("Informatica testuale", 2010) suggests to create a "table of signs" for each document we create a digital transcription of, in order to declare and define formally each graphic sign in that document that the encoder decides to distinguish, identify and encode in his or her digital edition.
 
-In this session we will first highligth the theoretial issue as sketched above. Then, we will see the solutions recommended by TEI, including the use of "g" elemnent. Eventually, we will explore ways to implement practically Orlandi's concept of "table of signs" in one's digital edition. We will look  at the good practices in projects such as 
-Zibaldone Laurenziano, Canterbury Tales, Menota, Wittgenstein's Nachlass as well as my own editions of Ursus Beneventanus and Romualdus Salernitanus. In addition to looking at the source code of those projects, will edit our own files, including TEI XML files and CSV tables .
+In this session:
+
+1. We will first identify the theoretical issue as sketched above.
+2. We will examine the solutions recommended by TEI, including the use of "g" elemnent.
+3. We will explore ways to implement practically Orlandi's concept of "table of signs" in one's digital edition. We will look at the good practices in projects such as 
+    * Zibaldone Laurenziano
+    * Canterbury Tales
+    * Menota
+    * Wittgenstein's Nachlass
+    * Ursus Beneventanus
+    * Romualdus Salernitanus.
+
+
 
 ### Seminar readings
 
@@ -30,31 +41,48 @@ Zibaldone Laurenziano, Canterbury Tales, Menota, Wittgenstein's Nachlass as well
 - [Canterbury Tales](https://www.canterburytalesproject.org/)
     - Original guidelines, [par. 2. The practice of this transcription](https://wiki.usask.ca/display/CTP2/Original+Transcription+Guidelines#OriginalTranscriptionGuidelines-2.Thepracticeofthistranscription) ([PDF](https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.531.655)
     - [Quick start transcription guide](https://wiki.usask.ca/display/CTP2/Quick+start+transcription+guide)
-    - Bitner, K. & Dase, K. (2021). "A Macron Signifying Nothing: Revisiting The Canterbury Tales Project Transcription Guidelines", [doi:10.16995/dm.8068](https://doi.org/10.16995/dm.8068)
+
 - [Menota - Medieval Nordic Text Archive](https://www.menota.org/EN_forside.xhtml)
     - The Menota handbook: Guidelines for the electronic encoding of Medieval Nordic primary sources - Version 3.0, [par. 5.2 Characters](https://www.menota.org/HB3_index.xml)
-    - Haugen, Odd Einar (2004). *Parallel Views: Multi-level Encoding of Medieval Nordic Primary Sources*, [doi:10.1093/llc/19.1.73](https://doi.org/10.1093/llc/19.1.73)
+
 - [Boccaccio's Zibaldone Laurenziano](http://rmcisadu.let.uniroma1.it/boccaccio/), ed. by R. Mordenti
     - [Table of signs](http://rmcisadu.let.uniroma1.it/boccaccio/tabellegenda.htm)
-    - Mordenti, Raul (2012). *Filologia digitale (a partire dal lavoro per l'edizione informatica dello Zibaldone Laurenziano di Boccaccio)*, [doi:10.5399/uo/hsda.2.1.2991](https://doi.org/10.5399/uo/hsda.2.1.2991)
 
 #### Machine-readable tables of signs
 
 - [Wittgenstein's Nachlass](http://wab.uib.no/wab_nachlass.page/)
     - [Table of signs](http://wab.uib.no/cost-a32/skjema/wab_entities.txt)
-    - Huitfeldt, Claus and Sperberg-McQueen, C. M. (2008). *What is transcription?*, [doi:10.1093/llc/fqn013](https://doi.org/10.1093/llc/fqn013)
+
 - [Ursus Beneventanus](http://www.paolomonella.it/ursus)
     - [Table of signs](https://github.com/paolomonella/ursus/blob/master/GToS.csv) in [GitHub](https://github.com/paolomonella/ursus)
-    - Monella, Paolo (2018). *Livelli di rappresentazione del testo nell'edizione del De nomine di Orso Beneventano*, [doi:10.6092/issn.2532-8816/7286](https://doi.org/10.6092/issn.2532-8816/7286)
-    - Orlandi, Tito (2010). *Informatica testuale. Teoria e prassi*, Laterza: Roma.
+
 - [Romualdus Salernitanus](http://www.paolomonella.it/romualdus/)
     - [Tables of signs](https://github.com/paolomonella/romualdus/tree/master/csv) in [GitHub](https://github.com/paolomonella/romualdus)
-    - Monella, Paolo (2018). *A sustainable work flow for a multi-layer edition of the Chronicon by Romualdus Salernitanus*, [doi:10.6092/unibo/amsacta/5997](https://doi.org/10.6092/unibo/amsacta/5997)
 
 ### Further reading
 
-### Other resources
+- [Canterbury Tales](https://www.canterburytalesproject.org/)
+    - Bitner, K. & Dase, K. (2021). "A Macron Signifying Nothing: Revisiting The Canterbury Tales Project Transcription Guidelines", [doi:10.16995/dm.8068](https://doi.org/10.16995/dm.8068)
+
+- [Menota - Medieval Nordic Text Archive](https://www.menota.org/EN_forside.xhtml)
+    - Haugen, Odd Einar (2004). *Parallel Views: Multi-level Encoding of Medieval Nordic Primary Sources*, [doi:10.1093/llc/19.1.73](https://doi.org/10.1093/llc/19.1.73)
+
+- [Boccaccio's Zibaldone Laurenziano](http://rmcisadu.let.uniroma1.it/boccaccio/), ed. by R. Mordenti
+    - Mordenti, Raul (2012). *Filologia digitale (a partire dal lavoro per l'edizione informatica dello Zibaldone Laurenziano di Boccaccio)*, [doi:10.5399/uo/hsda.2.1.2991](https://doi.org/10.5399/uo/hsda.2.1.2991)
+
+- [Wittgenstein's Nachlass](http://wab.uib.no/wab_nachlass.page/)
+    - Huitfeldt, Claus and Sperberg-McQueen, C. M. (2008). *What is transcription?*, [doi:10.1093/llc/fqn013](https://doi.org/10.1093/llc/fqn013)
+
+- [Ursus Beneventanus](http://www.paolomonella.it/ursus)
+    - Monella, Paolo (2018). *Livelli di rappresentazione del testo nell'edizione del De nomine di Orso Beneventano*, [doi:10.6092/issn.2532-8816/7286](https://doi.org/10.6092/issn.2532-8816/7286)
+    - **(B)** Orlandi, Tito (2010). *Informatica testuale. Teoria e prassi*, Laterza: Roma.
+
+- [Romualdus Salernitanus](http://www.paolomonella.it/romualdus/)
+    - Monella, Paolo (2018). *A sustainable work flow for a multi-layer edition of the Chronicon by Romualdus Salernitanus*, [doi:10.6092/unibo/amsacta/5997](https://doi.org/10.6092/unibo/amsacta/5997)
+
 
 ### Exercise
 
-TBA
+During the session, we will only look at the source code of those projects. 
+
+As an additional exercise (to be done after the session), attendants can download and edit the Ursus Beneventanus table of graphemes (a CSV file) to adapt it to the writing system of the primary source (manuscript or print) that they are interested in.
