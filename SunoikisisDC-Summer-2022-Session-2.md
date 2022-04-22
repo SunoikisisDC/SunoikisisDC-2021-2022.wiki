@@ -17,4 +17,7 @@ Thursday May 5, 2022, starting at 17:15 CEST (for 90 minutes)
 
 ### Other resources
 
+* [Voyant Tools](https://voyant-tools.org/)
+* [Aelian's *NA*](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Summer/Aelian_NA.zip) to download: 17 txt files in a ZIP archive -- in Ancient Greek; [lemmatised forms](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Summer/Aelian_NA_lemmatized.txt) -- single file, Greek dictionary headings.
+
 ### Exercise
