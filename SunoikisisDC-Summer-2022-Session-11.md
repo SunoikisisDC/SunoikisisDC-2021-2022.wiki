@@ -13,6 +13,8 @@ Thursday July 7, 2022, starting at 17:15 CEST (for 90 minutes)
 
 ### Seminar readings
 
+T. Yousef, C. Palladino, D.J. Wright, M. Berti. "Automatic Translation Alignment for Ancient Greek and Latin". Preprint DOI: https://doi.org/10.31219/osf.io/8epsy
+
 ### Further reading
 
 ### Other resources
