@@ -23,7 +23,15 @@ Schulz, K. (2021). Natural Language Processing for Teaching Ancient Languages. T
 
 ### Other resources
 
-https://www.projekte.hu-berlin.de/de/callidus/machina-callida
+* project description: https://www.projekte.hu-berlin.de/de/callidus/machina-callida
+* interactive exercise framework: https://h5p.org/
+* viewer for linguistic annotations: https://github.com/rug-compling/conllu-viewer
+* AGLDT treebank: https://perseusdl.github.io/treebank_data/
+* PROIEL treebank: https://proiel.github.io/
+* corpus search tool: https://corpus-tools.org/annis/
+* Machina Callida public server: https://korpling.org/mc/
+* Machina Callida source code: https://scm.cms.hu-berlin.de/callidus/machina-callida
+* Machina Callida technical documentation: https://korpling.org/mc-service/mc/api/v1.0/ui/
 
 ### Exercise
 1. Level 1:  About the Software
