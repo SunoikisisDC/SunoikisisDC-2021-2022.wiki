@@ -7,7 +7,7 @@ Thursday April 28, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/SSlxEFvQ2rI
 
-**Slides**: [Biagetti](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session1_Biagetti.pdf), [Short](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session1__Short.pdf), [Znachi](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session1_Zanchi.pdf)
+**Slides**: [Biagetti](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session1_Biagetti.pdf), [Short](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session1__Short.pdf), [Zanchi](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session1_Zanchi.pdf)
 
 ### Outline
 
