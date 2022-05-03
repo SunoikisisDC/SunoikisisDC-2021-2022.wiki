@@ -25,7 +25,7 @@ The second part of the session is devoted to the analysis of quotations and text
 
 * M. Berti. _Digital Editions of Historical Fragmentary Texts_. Digital Classics Books, Band 5. Heidelberg: Propylaeum, 2021. DOI: https://doi.org/10.11588/propylaeum.898
 
-* ...
+* L. Rodríguez-Noriega Guillén. "Aelianus, Claudius". In _The Encyclopedia of Ancient History_, R.S. Bagnall et al. (eds.), 121‑22. Wiley Online Library: Wiley Online Library, 2013: [https://doi.org/10.1002/9781444338386.wbeah21007.pub2](https://doi.org/10.1002/9781444338386.wbeah21007.pub2) (not open access)
 
 ### Further reading
 
