@@ -21,6 +21,8 @@ The second part of the session is devoted to the analysis of quotations and text
 
 ### Seminar readings
 
+* A. Trachsel. "Presenting Fragments as Quotations or Quotations as Fragments". _Digital Classics Online_ 3.2 (2017), 17-27. Available: http://journals.ub.uni-heidelberg.de/index.php/dco/issue/view/3634
+
 * M. Berti. "Historical Fragmentary Texts in the Digital Age", in _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. Ed. by M. Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter 2019, 257-276. DOI: https://doi.org/10.1515/9783110599572-015
 
 * M. Berti. _Digital Editions of Historical Fragmentary Texts_. Digital Classics Books, Band 5. Heidelberg: Propylaeum, 2021. DOI: https://doi.org/10.11588/propylaeum.898
