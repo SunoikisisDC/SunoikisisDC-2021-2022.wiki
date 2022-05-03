@@ -33,3 +33,4 @@ Individual session pages list bibliographies on each topic. For general, introdu
 * _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_ (2019). Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter. DOI: https://doi.org/10.1515/9783110599572
 * _Linked Ancient World Data: Practical Introductions_ (2020). Edited by Paul Dilley, Ryan Horne & Sarah Bond. _ISAW Papers_ 20. Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20/
 * Monica Berti. _Digital Editions of Historical Fragmentary Texts_ (2021). Digital Classics Books, Band 5. Heidelberg: Propylaeum. DOI: https://doi.org/10.11588/propylaeum.898
+* Classics@20: Digital Text Analysis of Greek and Latin sources; Methods, Tools, Perspectives. Volume 20, 2022. Available: https://classics-at.chs.harvard.edu/category/volume-20/
