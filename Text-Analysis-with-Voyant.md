@@ -8,9 +8,7 @@ Convenors: Aurélien Berra (Paris-Nanterre), Gabriel Bodard (U of London), Chris
 
 Youtube link: https://youtu.be/bKvhmgk1uVo
 
-Slides: 
-
-- Intro to Text Analysis slides can be accessed [here](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/text-analysis-intro-2021.pdf).
+Slides: [Intro to Text Analysis](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/text-analysis-intro-2021.pdf) (PDF)
 
 ### Session outline
 
