@@ -22,11 +22,8 @@ The second part of the session is devoted to the analysis of quotations and text
 ### Seminar readings
 
 * A. Trachsel. "Presenting Fragments as Quotations or Quotations as Fragments". _Digital Classics Online_ 3.2 (2017), 17-27. DOI: https://doi.org/10.11588/dco.2017.0.35671
-
 * M. Berti. "Historical Fragmentary Texts in the Digital Age", in _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. Ed. by M. Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter 2019, 257-276. DOI: https://doi.org/10.1515/9783110599572-015
-
 * M. Berti. _Digital Editions of Historical Fragmentary Texts_. Digital Classics Books, Band 5. Heidelberg: Propylaeum, 2021. DOI: https://doi.org/10.11588/propylaeum.898
-
 * L. Rodríguez-Noriega Guillén. "Aelianus, Claudius". In _The Encyclopedia of Ancient History_, R.S. Bagnall et al. (eds.), 121‑22. Wiley Online Library: Wiley Online Library, 2013: [https://doi.org/10.1002/9781444338386.wbeah21007.pub2](https://doi.org/10.1002/9781444338386.wbeah21007.pub2) (not open access)
 
 ### Further reading
@@ -39,6 +36,9 @@ The second part of the session is devoted to the analysis of quotations and text
 * Bibliography on Claudius Aelianus: https://www.lnoriega.es/eliano.html
 * [Voyant Tools](https://voyant-tools.org/)
 * [Aelian's *NA*](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Summer/Aelian_NA.zip) to download: 17 txt files in a ZIP archive -- in Ancient Greek; [lemmatised forms](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Summer/Aelian_NA_lemmatized.txt) -- single file, Greek dictionary headings.
+* Voyant Tools visualisations to browse: [Raw text (in 17 books)](https://voyant-tools.org/?corpus=79d755a9e99cdcb7f721044d419bb0af&stopList=stop.grc.ancient-greek.txt&panels=cirrus,reader,trends,summary,contexts); [Lemmatised text (in single file)](https://voyant-tools.org/?corpus=7d34e887a78cf96c04d4ae0902d05f73&stopList=stop.grc.ancient-greek.txt&panels=cirrus,reader,trends,summary,contexts)
+* [Diorisis Annotated Ancient Greek Corpus](https://figshare.com/articles/dataset/The_Diorisis_Ancient_Greek_Corpus/6187256)
+
 
 ### Exercise
 
