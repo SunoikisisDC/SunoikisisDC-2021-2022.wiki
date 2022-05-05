@@ -3,7 +3,7 @@
 
 Thursday May 5, 2022, starting at 17:15 CEST (for 90 minutes)
 
-**Convenors**: Monica Berti (Universität Leipzig), Gabriel Bodard (ICS London), Lucía Rodríguez-Noriega Guillén (Universidad de Oviedo) and Alexandra Trachsel (Universität Erfurt)
+**Convenors**: Monica Berti (Universität Leipzig), Aurélien Berra (Paris Nanterre), Gabriel Bodard (ICS London), Lucía Rodríguez-Noriega Guillén (Universidad de Oviedo) and Alexandra Trachsel (Universität Erfurt)
 
 **Youtube link**: https://youtu.be/x0ahU5jmhw4
 
