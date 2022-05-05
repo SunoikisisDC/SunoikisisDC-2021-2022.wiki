@@ -10,7 +10,7 @@ Youtube link: https://youtu.be/bKvhmgk1uVo
 
 Slides: 
 
-- Intro to Text Analysis slides can be accessed [here](https://docs.google.com/presentation/d/1FbFOpTF6TOqyXu5XqhEkO-Q5DZ3SAJLgU_5wJ6dUmzE/edit?usp=sharing).
+- Intro to Text Analysis slides can be accessed [here](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/text-analysis-intro-2021.pdf).
 
 ### Session outline
 
