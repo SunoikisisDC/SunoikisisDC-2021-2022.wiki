@@ -7,7 +7,7 @@ Thursday May 5, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/x0ahU5jmhw4
 
-**Slides**: TBA
+[**Slides**](https://docs.google.com/presentation/d/1ml0f-dE_p1GJRCeUEz55gejynP0k7-5fnp-0nX89JrU/edit?usp=sharing)
 
 ### Outline
 
