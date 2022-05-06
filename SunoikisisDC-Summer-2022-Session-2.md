@@ -42,4 +42,4 @@ The second part of the session is devoted to the analysis of quotations and text
 
 ### Exercise
 
-TBA
+===
