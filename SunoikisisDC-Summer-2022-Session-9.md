@@ -1,5 +1,5 @@
 ## Sunoikisis Digital Classics, Summer 2022
-## Session 9: Map NLP
+## Session 9: Natural Language Processing (NLP) for Historical Maps
 
 Thursday June 23, 2022, starting at 17:15 CEST (for 90 minutes)
 
