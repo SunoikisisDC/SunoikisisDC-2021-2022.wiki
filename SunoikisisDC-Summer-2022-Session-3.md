@@ -25,7 +25,7 @@ Tito Orlandi ("Informatica testuale", 2010) suggests to create a "table of signs
 In this session:
 
 1. We will first identify the theoretical issue as sketched above.
-2. We will examine the solutions recommended by TEI, including the use of "g" elemnent.
+2. We will examine current solutions
 3. We will explore ways to implement practically Orlandi's concept of "table of signs" in one's digital edition. We will look at the good practices in projects such as 
     - [Canterbury Tales](https://www.canterburytalesproject.org/)
     - [Menota](https://www.menota.org/EN_forside.xhtml)
@@ -78,4 +78,7 @@ In this session:
 
 During the session, we will only look at the source code of those projects. 
 
-As an additional exercise (to be done after the session), attendants can download and edit the Ursus Beneventanus table of graphemes (a CSV file) to adapt it to the writing system of the primary source (manuscript or print) that they are interested in.
+As an additional exercise (to be done after the session), attendants can download and edit the Ursus Beneventanus table of graphemes (a CSV file) to adapt it to the writing system of the primary source (manuscript or print) that they are interested in. Files are in the Ursus Project [GitHub repository](https://github.com/paolomonella/ursus). Direct download links:
+
+- [GToS.csv](https://raw.githubusercontent.com/paolomonella/ursus/master/GToS.csv): the table of signs of the Graphematic Layer of the edition
+- [AToS.csv](https://raw.githubusercontent.com/paolomonella/ursus/master/AToS.csv): the table of signs of the Alphabetic Layer of the edition
