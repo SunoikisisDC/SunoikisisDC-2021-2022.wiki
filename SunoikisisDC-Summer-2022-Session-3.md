@@ -7,7 +7,7 @@ Thursday May 12, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/3E74vJpXFCw
 
-**Slides**: *Forthcoming*
+**Slides**: [ODP](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session3_Monella.odp), [PDF](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session3_Monella.pdf)
 
 ### Outline
 
