@@ -23,7 +23,7 @@ In describing [ToposText](https://topostext.org/) and its awkward childhood in o
 
 ### Seminar readings
 
-### Further reading
+[ToposText Project](https://topostext.org/the-project)
 
 ### Other resources
 
