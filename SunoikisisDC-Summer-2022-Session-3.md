@@ -7,7 +7,7 @@ Thursday May 12, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/3E74vJpXFCw
 
-**Slides**: [ODP](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session3_Monella.odp), [PDF](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session3_Monella.pdf) (*draft*)
+**Slides**: [ODP](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session3_Monella.odp), [PDF](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session3_Monella.pdf)
 
 ### Outline
 
@@ -55,7 +55,7 @@ In this session:
 - [Ursus Beneventanus](http://www.paolomonella.it/ursus)
     - [Table of signs](https://github.com/paolomonella/ursus/blob/master/GToS.csv) in [GitHub](https://github.com/paolomonella/ursus)
 - [Romualdus Salernitanus](http://www.paolomonella.it/romualdus/)
-    - [Tables of signs](https://github.com/paolomonella/romualdus/tree/master/csv) in [GitHub](https://github.com/paolomonella/romualdus)
+    - [Tables of signs and of common abbreviations](https://github.com/paolomonella/romualdus/tree/master/csv) in [GitHub](https://github.com/paolomonella/romualdus)
 
 ### Further reading
 
@@ -78,7 +78,7 @@ In this session:
 
 During the session, we will only look at the source code of those projects. 
 
-As an additional exercise (to be done after the session), attendants can download and edit the Ursus Beneventanus table of graphemes (a CSV file) to adapt it to the writing system of the primary source (manuscript or print) that they are interested in. Files are in the Ursus Project [GitHub repository](https://github.com/paolomonella/ursus). Direct download links:
+As an additional exercise (to be done after the session), attendants can download and edit the tables of graphemes and abbreviations (CSV files) of MS A of the edition of Romualdus Salernitanus to adapt it to the writing system of the primary source (manuscript or print) that they are interested in. Files are in the Romualdus Project [GitHub repository](https://github.com/paolomonella/romualdus). Direct download links:
 
-- [GToS.csv](https://raw.githubusercontent.com/paolomonella/ursus/master/GToS.csv): the table of signs of the Graphematic Layer of the edition
-- [AToS.csv](https://raw.githubusercontent.com/paolomonella/ursus/master/AToS.csv): the table of signs of the Alphabetic Layer of the edition
+- [a-tos.csv](https://raw.githubusercontent.com/paolomonella/romualdus/master/csv/a-tos.csv): the table of signs of the Graphematic Layer of the atranscription of MS A
+- [a-combi.csv](https://raw.githubusercontent.com/paolomonella/ursus/master/AToS.csv): the table of common abbreviation combinations for MS A
