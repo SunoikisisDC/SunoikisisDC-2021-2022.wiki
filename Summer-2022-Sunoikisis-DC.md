@@ -4,7 +4,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 
 1. **Thu, April 28** [WordNets for Ancient Indo-European Languages](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-1) (Erica Biagetti, Chiara Zanchi, and William Michael Short)
 1. **Thu, May 5** [Text Analysis and Fragment Detection in Aelian's De Natura Animalium](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-2) (Monica Berti, Gabriel Bodard, and Alexandra Trachsel)
-1. **Thu, May 12** [Encoding Pre-modern Writing Systems](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-3) (Paolo Monella)
+1. **Thu, May 12** [Encoding Pre-modern Writing Systems](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-3) (Paolo Monella) - CANCELLED
 1. **Thu, May 19** [ToposText and Wikidata](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-4) (Brady Kiesling)
 1. **Thu, May 26** NO SESSION
 1. **Thu, June 2** [Machina Callida](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-6) (Andrea Beyer and Konstantin Schulz)
