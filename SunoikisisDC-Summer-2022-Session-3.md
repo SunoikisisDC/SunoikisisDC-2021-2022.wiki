@@ -54,8 +54,14 @@ In this session:
     - [Table of signs](http://wab.uib.no/cost-a32/skjema/wab_entities.txt)
 - [Ursus Beneventanus](http://www.paolomonella.it/ursus)
     - [Table of signs](https://github.com/paolomonella/ursus/blob/master/GToS.csv) in [GitHub](https://github.com/paolomonella/ursus)
+    - Grapheme → alphabeme(s) substitutions:
+        - Lines 566-582 of script [jsparser.js](https://github.com/paolomonella/ursus/blob/master/jsparser.js)
 - [Romualdus Salernitanus](http://www.paolomonella.it/romualdus/)
     - [Tables of signs and of common abbreviations](https://github.com/paolomonella/romualdus/tree/master/csv) in [GitHub](https://github.com/paolomonella/romualdus)
+    - Grapeheme → aphabeme(s) substitutions:
+        - Lines 207-227 of script [layers.py](https://github.com/paolomonella/romualdus/blob/master/python/layers.py), based on the [a-combi.csv](https://raw.githubusercontent.com/paolomonella/ursus/master/AToS.csv) table of common abbreviations, transforms common abbreviations into alphabemes
+        - Lines 229-233 of script [layers.py](https://github.com/paolomonella/romualdus/blob/master/python/layers.py), based on the [a-tos.csv](https://github.com/paolomonella/romualdus/blob/master/csv/a-tos.csv) table of signs, transforms individual graphemes into alphabemes
+     
 
 ### Further reading
 
