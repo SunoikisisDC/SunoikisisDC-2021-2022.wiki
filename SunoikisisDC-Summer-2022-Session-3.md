@@ -45,13 +45,14 @@ In this session:
 - [Canterbury Tales](https://www.canterburytalesproject.org/)
     - Original guidelines, [par. 2. The practice of this transcription](https://wiki.usask.ca/display/CTP2/Original+Transcription+Guidelines#OriginalTranscriptionGuidelines-2.Thepracticeofthistranscription) ([PDF](https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.531.655)
     - [Quick start transcription guide](https://wiki.usask.ca/display/CTP2/Quick+start+transcription+guide)
-- [Menota - Medieval Nordic Text Archive](https://www.menota.org/HB3_ch5.xml#sec5.2)
-    - The Menota handbook: Guidelines for the electronic encoding of Medieval Nordic primary sources - Version 3.0, [par. 5.2 Characters](https://www.menota.org/HB3_index.xml)
 - [Boccaccio's Zibaldone Laurenziano](http://rmcisadu.let.uniroma1.it/boccaccio/), ed. by R. Mordenti
     - [Table of signs](http://rmcisadu.let.uniroma1.it/boccaccio/tabellegenda.htm)
 
 #### Machine-readable tables of signs
 
+- [Menota - Medieval Nordic Text Archive](https://www.menota.org/EN_forside.xhtml)
+    - The Menota handbook: Guidelines for the electronic encoding of Medieval Nordic primary sources - Version 3.0, [par. 5.2 Characters](https://www.menota.org/HB3_ch5.xml#sec5.2)
+    - [Menota entity list](https://www.menota.org/menota-entities.txt)
 - [Wittgenstein's Nachlass](http://wab.uib.no/wab_nachlass.page/)
     - [Table of signs](http://wab.uib.no/cost-a32/skjema/wab_entities.txt)
 - [Ursus Beneventanus](http://www.paolomonella.it/ursus)
