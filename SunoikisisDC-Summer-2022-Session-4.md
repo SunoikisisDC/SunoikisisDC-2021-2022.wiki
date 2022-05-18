@@ -29,6 +29,8 @@ In describing [ToposText](https://topostext.org/) and its awkward childhood in o
 
 https://topostext.org/
 
+[Wikidata query examples](https://docs.google.com/document/d/1IvfkOzqrk3uZmDf-tPiFXtmBEjY3rgFCr1eLVLVP3iE/edit)
+
 ### Exercise
 
 I. 
