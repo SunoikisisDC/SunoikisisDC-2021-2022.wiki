@@ -44,7 +44,7 @@ II.
 
 5. Use the [Wikidata SPARQL query service](https://query.wikidata.org/) [[sample queries](https://docs.google.com/document/d/1IvfkOzqrk3uZmDf-tPiFXtmBEjY3rgFCr1eLVLVP3iE/edit)] to download in your preferred format (csv works well) all the notable monuments OR archaeological sites OR famous artworks, that have Wikidata IDs within bicycling distance of, or within the NUTS level 3 (Greek regional unit, French Department, German Kreis) administrative district of, your home location or favorite place intellectually.
 6. Import this file into a spreadsheet (check for UTF8 encoding) and into Google Earth Pro or your favorite GIS program, and save the result at a kml file (or kmz if you use custom icons). [if objects in museums, use the museum coordinates].
-7. Compare the ToposText and Wikidata maps. If a Wikidata item from above matches closely with a ToposText place, add the ToposText ID (123456ABcd in the URL) to the Wikidata item [Property P8068 "ToposText Place ID".
+7. Compare the ToposText and Wikidata maps. If a Wikidata item from above matches closely with a ToposText place, add the ToposText ID (123456ABcd in the URL) to the Wikidata item [Property P8068 "ToposText Place ID"].
 
 III.
 
