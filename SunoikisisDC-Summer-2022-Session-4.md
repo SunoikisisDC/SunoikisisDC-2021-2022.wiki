@@ -7,7 +7,7 @@ Thursday May 19, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/e79Yl6VMUE8
 
-**Slides**:
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session4_Kiesling.pdf)
 
 ### Outline
 
