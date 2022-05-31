@@ -3,7 +3,7 @@
 
 Thursday June 9, 2022, starting at 17:15 CEST (for 90 minutes)
 
-**Convenors**: Samantha Masters (Stellenbosch University)
+**Convenors**: Samantha Masters (Stellenbosch University) and Franziska Naethers (Universität Leipzig)
 
 **Youtube link**: https://youtu.be/-t32rKF1NbA
 
