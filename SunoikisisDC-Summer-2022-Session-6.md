@@ -7,7 +7,7 @@ Thursday June 2, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/q_XeQkC8NGg
 
-**Slides**:
+**Slides**: https://doi.org/10.5281/zenodo.6598973
 
 ### Outline
 In this session we present the so-called Machina Callida (https://korpling.org/mc/home) that we developed within the context of the research project CALLIDUS (https://www.projekte.hu-berlin.de/en/callidus-en/index.html). The Machina Callida is first and foremost a tool for supporting corpus-based Latin vocabulary learning, but offers also more traditional vocabulary learning material that was provided by Potsdam University. In addition to this language acquisition focus, we enhanced the software with features for philological research.
