@@ -7,7 +7,7 @@ Thursday June 9, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/-t32rKF1NbA
 
-**Slides**:
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session7_Masters.pdf)
 
 ### Outline
 
