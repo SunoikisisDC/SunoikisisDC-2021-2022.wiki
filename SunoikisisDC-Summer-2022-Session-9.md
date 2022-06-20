@@ -22,11 +22,9 @@ We will also compare Period’s NER annotations (e.g. its output) to the results
 
 Finally, the discussion will highlight research opportunities and remaining limitations of  these methods for NER and geocoding historical texts in French (and other non-English, historical languages) that will be relevant for classicists, e.g. the role of historical gazetteers, issues with place name variation, or multilingual texts combining, for example, Greek, Latin, and Romance languages.
 
-
-
 ### Seminar readings
 
-* McDonough, K., Moncla, L., & van de Camp, M. (2019). Named entity recognition goes to old regime France: geographic text analysis for early modern French corpora. _International Journal of Geographical Information Science_, 33, 2498–2522.
+* McDonough, K., Moncla, L., & van de Camp, M. (2019). Named entity recognition goes to old regime France: geographic text analysis for early modern French corpora. _International Journal of Geographical Information Science_, 33, 2498–2522. [Available](https://www.researchgate.net/publication/333403190_Named_entity_recognition_goes_to_old_regime_France_geographic_text_analysis_for_early_modern_French_corpora)
 
 * Moncla, L., McDonough, K., Vigier, D., Joliveau, T., & Brenon, A. (2019). Toponym disambiguation in historical documents using network analysis of qualitative relationships. _Proceedings of the 3rd ACM SIGSPATIAL International Workshop on Geospatial Humanities_, 1–4. Chicago, IL, USA.
 
