@@ -24,9 +24,9 @@ Finally, the discussion will highlight research opportunities and remaining limi
 
 ### Seminar readings
 
-* McDonough, K., Moncla, L., & van de Camp, M. (2019). Named entity recognition goes to old regime France: geographic text analysis for early modern French corpora. _International Journal of Geographical Information Science_, 33, 2498–2522. [Available](https://www.researchgate.net/publication/333403190_Named_entity_recognition_goes_to_old_regime_France_geographic_text_analysis_for_early_modern_French_corpora)
+* McDonough, K., Moncla, L., & van de Camp, M. (2019). Named entity recognition goes to old regime France: geographic text analysis for early modern French corpora. _International Journal of Geographical Information Science_, 33, 2498–2522. [Available].(https://www.researchgate.net/publication/333403190_Named_entity_recognition_goes_to_old_regime_France_geographic_text_analysis_for_early_modern_French_corpora)
 
-* Moncla, L., McDonough, K., Vigier, D., Joliveau, T., & Brenon, A. (2019). Toponym disambiguation in historical documents using network analysis of qualitative relationships. _Proceedings of the 3rd ACM SIGSPATIAL International Workshop on Geospatial Humanities_, 1–4. Chicago, IL, USA.
+* Moncla, L., McDonough, K., Vigier, D., Joliveau, T., & Brenon, A. (2019). Toponym disambiguation in historical documents using network analysis of qualitative relationships. _Proceedings of the 3rd ACM SIGSPATIAL International Workshop on Geospatial Humanities_, 1–4. Chicago, IL, USA. [Available](https://www.researchgate.net/publication/336979141_Toponym_disambiguation_in_historical_documents_using_network_analysis_of_qualitative_relationships).
 
 
 ### Further reading
