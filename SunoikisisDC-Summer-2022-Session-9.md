@@ -55,7 +55,7 @@ Finally, the discussion will highlight research opportunities and remaining limi
 
 ### Other resources
 
-* [Perdido Geoparser](https://github.com/ludovicmoncla/perdido) Python library by [Ludovic Moncla](https://ludovicmoncla.github.io)
+* [Perdido Geoparser](https://github.com/ludovicmoncla/perdido) Python library
 * [spaCy](https://spacy.io) Python library
 * [Stanza](https://stanfordnlp.github.io/stanza/index.html) Python library
 * [World Historical Gazetteer](https://whgazetteer.org)
