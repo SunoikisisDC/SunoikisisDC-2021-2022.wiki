@@ -9,6 +9,8 @@ Thursday June 23, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Slides**:
 
+**Link to notebook**: [https://github.com/ludovicmoncla/SunoikisisDC-Summer2022-Session9](https://github.com/ludovicmoncla/SunoikisisDC-Summer2022-Session9)
+
 ### Outline
 
 Place names are a basic type of information in texts that help researchers understand the spatial coverage of one document or a corpus. This can be a useful part of exploratory data analysis, or a means to answering a research question about, for example, bias in the representation of place. When working with many texts at once, having an automatic method for tagging and locating place names among other textual elements is useful.
@@ -79,7 +81,7 @@ For today’s session, we’ll be working through a Jupyter notebook to demonstr
 
 You are welcome to run the notebook locally or in Colab, or to simply follow along as we share the notebook over zoom. For an introduction to using Jupyter notebooks, don’t miss this [Programming Historian lesson](https://programminghistorian.org/en/lessons/jupyter-notebooks).
 
-Link to notebook
+Link to notebook: [https://github.com/ludovicmoncla/SunoikisisDC-Summer2022-Session9](https://github.com/ludovicmoncla/SunoikisisDC-Summer2022-Session9)
 
 
 ### Discussion Part 2
