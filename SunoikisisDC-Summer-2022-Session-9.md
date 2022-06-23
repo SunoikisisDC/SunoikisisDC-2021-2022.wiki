@@ -7,7 +7,7 @@ Thursday June 23, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/7NK2KyP2BYs
 
-**Slides**:
+**Slides**: https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session9_McDonough.pdf
 
 **Link to notebook**: [https://github.com/ludovicmoncla/SunoikisisDC-Summer2022-Session9](https://github.com/ludovicmoncla/SunoikisisDC-Summer2022-Session9)
 
