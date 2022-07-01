@@ -36,9 +36,8 @@ Thirdly, the focus moves to the creation of digital exhibitions. Presenting 3D m
 * Online exhibits National Museum Leiden, Egyptian Collection (in Dutsch): https://www.rmo.nl/tentoonstellingen/popup-tentoonstellingen/
 * Audio tour Walking Dead at Saqqara by Lara Weiss (National Museum Leiden, Egyptian Collection): https://mapmyvisit.com/listen/WDMRGW?l=en
 
-### Related Events
-* MUSEUM MATTERS 2022. Egyptian and Sudanese Collections in Latin America and the Caribbean, April 23, 2022, 4pm to 5:30pm CEST (ICOM): http://cipeg.icom.museum/media/docs/musmatters2022_eng.pdf
-
+### [Upcoming Related Meetings and Events]
+* Museum Matters II about the display of human remains, April 15, 2023: more info will be available at http://cipeg.icom.museum/index.php?c=Activities
 
 ### Exercise
 Think of a topic for a digital exhibition. Give it a title. Think of the message, the arguments, your intention you would like to convey.
