@@ -25,6 +25,7 @@ Thirdly, the focus moves to the creation of digital exhibitions. Presenting 3D m
 ### Further reading
 * In general, the young online journal of the Egyptology section of the museum association ICOM has a couple of relevant articles: https://journals.ub.uni-heidelberg.de/index.php/cipeg/issue/archive
 * Dealing with human remains was the topic of an informative session of the „Everyday Orientalism“ blog and talk series: https://everydayorientalism.wordpress.com/2020/07/22/eotalks-your-mummies-their-ancestors-caring-for-and-about-ancient-egyptian-human-remains/
+* MUSEUM MATTERS 2022. Egyptian and Sudanese Collections in Latin America and the Caribbean, April 23, 2022, 4pm to 5:30pm CEST (ICOM): http://cipeg.icom.museum/media/docs/musmatters2022_eng.pdf
 
 ### Other resources
 * Rosetta Stone digital exhibition: https://ausstellungen.deutsche-digitale-bibliothek.de/rosetta-stone/ 
