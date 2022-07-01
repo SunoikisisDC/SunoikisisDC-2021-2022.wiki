@@ -36,7 +36,7 @@ Thirdly, the focus moves to the creation of digital exhibitions. Presenting 3D m
 * Online exhibits National Museum Leiden, Egyptian Collection (in Dutsch): https://www.rmo.nl/tentoonstellingen/popup-tentoonstellingen/
 * Audio tour Walking Dead at Saqqara by Lara Weiss (National Museum Leiden, Egyptian Collection): https://mapmyvisit.com/listen/WDMRGW?l=en
 
-### [Upcoming Related Meetings and Events]
+### Upcoming Related Meetings and Events
 * Museum Matters II about the display of human remains, April 15, 2023: more info will be available at http://cipeg.icom.museum/index.php?c=Activities
 
 ### Exercise
