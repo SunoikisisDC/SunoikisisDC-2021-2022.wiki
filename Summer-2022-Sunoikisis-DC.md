@@ -11,7 +11,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. **Thu, June 9** [South Africa, Greece and Rome: Classical Confrontations in the Digital Age](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-7) (Samantha Masters)
 1. **Thu, June 16** NO SESSION
 1. **Thu, June 23** [Natural Language Processing (NLP) for Historical Texts](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-9) (Katie McDonough and Ludovic Moncla)
-1. **Thu, June 30** [Exhibiting the Ancient World - online and offline](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-10) (Franziska Naether)
+1. **Thu, June 30** [Exhibiting the Ancient World - online and offline](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-10) (Franziska Naether and Lara Weiss)
 1. **Thu, July 7** [Translation Alignment for Ancient Greek and Latin
 ](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-11) (Monica Berti, Chiara Palladino, David Wright, and Tariq Yousef)
 
