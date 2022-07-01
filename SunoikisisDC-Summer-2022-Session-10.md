@@ -34,7 +34,7 @@ Thirdly, the focus moves to the creation of digital exhibitions. Presenting 3D m
 * 3D scans Stellenbosch (student-driven project): https://sketchfab.com/ancient.studies.stellenbosch 
 * Audio guide Leipzig (student-highschool-driven project): https://soundcloud.com/user-778792758/tracks
 * Online exhibits National Museum Leiden, Egyptian Collection (in Dutsch): https://www.rmo.nl/tentoonstellingen/popup-tentoonstellingen/
-* Audio tour Walking Dead at Saqqara (National Museum Leiden, Egyptian Collection): https://mapmyvisit.com/listen/WDMRGW?l=en
+* Audio tour Walking Dead at Saqqara by Lara Weiss (National Museum Leiden, Egyptian Collection): https://mapmyvisit.com/listen/WDMRGW?l=en
 
 ### Exercise
 Think of a topic for a digital exhibition. Give it a title. Think of the message, the arguments, your intention you would like to convey.
