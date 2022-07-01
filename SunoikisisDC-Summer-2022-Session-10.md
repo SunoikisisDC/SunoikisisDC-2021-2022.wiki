@@ -8,7 +8,7 @@ Thursday June 30, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/Fr5QBNg51Ns
 
-[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session10_Naether.pdf)
+**Slides**: https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/blob/main/Summer/Session10_Naether.pdf
 
 ### Outline
 Curating exhibitions – in ‘analogue‘ form in museums and galleries, and in digital form online – is the subject of Museum Studies. Nevertheless, many curators are trained ‘on the job‘ after conventional studies in Classics, Egyptology, History etc. However, there are a couple of issues important to know when working with ancient artifacts and combining it with digital media and scholarship.
