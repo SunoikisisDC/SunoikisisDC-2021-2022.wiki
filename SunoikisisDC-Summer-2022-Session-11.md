@@ -37,7 +37,7 @@ Revolution_. Ed. M. Berti. De Gruyter, Berlin 2019, 257–276. DOI: https://doi.
 * Dimitar Iliev, “Laptops in the Auditorium: Facing Educational Challenges in Classics by Teaching Digital Tools,” Digital Presentation and Preservation of Cultural and Scientific Heritage, no. X (2020): 65–78. Available: https://dipp.math.bas.bg/images/2020/065-078_1.4_iDiPP2020-11_v.1c.pdf.
 * Philipp Koehn (2009). _Statistical Machine Translation_, Chapter 4: “Word-Based Models.” Cambridge University Press
 * Despoina Panou (2013). “Equivalence in Translation Theories: A Critical Evaluation, Theory and Practice.” _Language Studies_ 3.1, pp. 1-6. Available: http://www.academypublication.com/issues/past/tpls/vol03/01/01.pdf
-* Maia Shukhoskvili, “Methodology of Translation Alignment of Georgian Text of Plato’s ‘Theaetetus,’” International Journal of Language and Linguistics 4, no. 4 (December 2017): 63–69. Available: http://ijllnet.com/journals/Vol_4_No_4_December_2017/8.pdf. 
+* Maia Shukhoskvili, “Methodology of Translation Alignment of Georgian Text of Plato’s ‘Theaetetus,’” International Journal of Language and Linguistics 4, no. 4 (December 2017): 63–69.  
 * Tariq Yousef (2019), "Ugarit: Translation Alignment Visualization". LEVIA’19: Leipzig Symposium on Visualization in Applications 2019. Leipzig. Available: https://osf.io/thsp5.
 
 
