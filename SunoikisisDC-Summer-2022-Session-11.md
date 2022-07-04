@@ -30,9 +30,16 @@ Revolution_. Ed. M. Berti. De Gruyter, Berlin 2019, 257–276. DOI: https://doi.
 
 ### Further reading
 
+* Raquel de Pedro (1999). The Translatability of Texts: A Historical Overview. Meta, XLIV, 4, 1999. Available: http://www3.uji.es/~aferna/EA0921/4a-Translatability.pdf
 * C. Palladino, M. Foradi, T. Yousef. "Translation alignment for Historical Language Learning. A case study." _DHQ_ 15.3 (2021). Available: http://www.digitalhumanities.org/dhq/vol/15/3/000563/000563.html
 * C. Palladino. "Reading texts in digital environments: applications of translation alignment for Classical language learning." _Journal of Interactive Technology and Pedagogy_, 18 (2020). Available: https://jitp.commons.gc.cuny.edu/reading-texts-in-digital-environments-applications-of-translation-alignment-for-classical-language-learning/
 * T. Yousef, C. Palladino, F. Shamsian, M. Foradi. "Translation Alignment with Ugarit." _Information_ 13(2):65. Available: https://www.mdpi.com/2078-2489/13/2/65
+* Dimitar Iliev, “Laptops in the Auditorium: Facing Educational Challenges in Classics by Teaching Digital Tools,” Digital Presentation and Preservation of Cultural and Scientific Heritage, no. X (2020): 65–78. Available: https://dipp.math.bas.bg/images/2020/065-078_1.4_iDiPP2020-11_v.1c.pdf.
+* Philipp Koehn (2009). _Statistical Machine Translation_, Chapter 4: “Word-Based Models.” Cambridge University Press
+* Despoina Panou (2013). “Equivalence in Translation Theories: A Critical Evaluation, Theory and Practice.” _Language Studies_ 3.1, pp. 1-6. Available: http://www.academypublication.com/issues/past/tpls/vol03/01/01.pdf
+* Maia Shukhoskvili, “Methodology of Translation Alignment of Georgian Text of Plato’s ‘Theaetetus,’” International Journal of Language and Linguistics 4, no. 4 (December 2017): 63–69. Available: http://ijllnet.com/journals/Vol_4_No_4_December_2017/8.pdf. 
+* Tariq Yousef (2019), "Ugarit: Translation Alignment Visualization". LEVIA’19: Leipzig Symposium on Visualization in Applications 2019. Leipzig. Available: https://osf.io/thsp5.
+
 
 
 ### Other resources
