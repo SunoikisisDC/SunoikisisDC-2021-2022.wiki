@@ -36,6 +36,7 @@ Revolution_. Ed. M. Berti. De Gruyter, Berlin 2019, 257–276. DOI: https://doi.
 * DFHG Automatic Translation Alignment: https://ugarit.ialigner.com/dfhg/
 * Automatic Translation Alignment of Ancient Greek Texts: https://huggingface.co/UGARIT/grc-alignment
 * Ugarit Translation Alignment Editor: https://ugarit.ialigner.com/
+* Alignment Gold Standards for Ancient Greek: https://github.com/UgaritAlignment/Alignment-Gold-Standards
 
 ### Exercise
 
