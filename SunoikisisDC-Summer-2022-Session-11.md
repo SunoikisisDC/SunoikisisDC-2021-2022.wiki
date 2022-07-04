@@ -30,14 +30,22 @@ Revolution_. Ed. M. Berti. De Gruyter, Berlin 2019, 257–276. DOI: https://doi.
 
 ### Further reading
 
+* C. Palladino, M. Foradi, T. Yousef. "Translation alignment for Historical Language Learning. A case study." _DHQ_ 15.3 (2021). Available: http://www.digitalhumanities.org/dhq/vol/15/3/000563/000563.html
+* C. Palladino. "Reading texts in digital environments: applications of translation alignment for Classical language learning." _Journal of Interactive Technology and Pedagogy_, 18 (2020). Available: https://jitp.commons.gc.cuny.edu/reading-texts-in-digital-environments-applications-of-translation-alignment-for-classical-language-learning/
+* T. Yousef, C. Palladino, F. Shamsian, M. Foradi. "Translation Alignment with Ugarit." _Information_ 13(2):65. Available: https://www.mdpi.com/2078-2489/13/2/65
+
+
 ### Other resources
 
 * Digital Fragmenta Historicorum Graecorum (DFHG): https://www.dfhg-project.org/
 * DFHG Automatic Translation Alignment: https://ugarit.ialigner.com/dfhg/
 * Automatic Translation Alignment of Ancient Greek Texts: https://huggingface.co/UGARIT/grc-alignment
 * Ugarit Translation Alignment Editor: https://ugarit.ialigner.com/
+* Ugarit Automatic Alignment Tool (Beta): http://ugarit-aligner.com/
 * Alignment Gold Standards for Ancient Greek (including guidelines): https://github.com/UgaritAlignment/Alignment-Gold-Standards
 
 ### Exercise
 
-TBA
+**Option 1)** Use the Automatic Alignment Tool provided (http://ugarit-aligner.com/) to automatically align a short sentence or text. You can select a short fragment from the DHFG corpus, a verset of the Bible, or a line of the Iliad among the resources provided. Evaluate the output of the automatic aligner: discuss why something is not aligned, why something may be incorrect or inaccurate, and so on.  
+
+**Option 2)** Work with a partner and align the same text manually on the Ugarit Editor (https://ugarit.ialigner.com/). You can follow the Guidelines provided in our resources, or make your own. After you complete the alignments, compare them and evaluate the agreement and disagreement. Why are there differences? How do Guidelines contribute to solving potential issues? Where did you have the most disagreement? 
