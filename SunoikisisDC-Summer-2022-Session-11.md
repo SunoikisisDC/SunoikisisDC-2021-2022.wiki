@@ -55,4 +55,10 @@ Revolution_. Ed. M. Berti. De Gruyter, Berlin 2019, 257–276. DOI: https://doi.
 
 **Option 1)** Use the Automatic Alignment Tool provided (http://ugarit-aligner.com/) to automatically align a short sentence or text. You can select a short fragment from the DHFG corpus, a verset of the Bible, or a line of the Iliad among the resources provided. Evaluate the output of the automatic aligner: discuss why something is not aligned, why something may be incorrect or inaccurate, and so on.  
 
-**Option 2)** Work with a partner and align the same text manually on the Ugarit Editor (https://ugarit.ialigner.com/). You can follow the Guidelines provided in our resources, or make your own. After you complete the alignments, compare them and evaluate the agreement and disagreement. Why are there differences? How do Guidelines contribute to solving potential issues? Where did you have the most disagreement? 
+**Option 2)** Work with a partner and align the same text manually on the Ugarit Editor (https://ugarit.ialigner.com/). You can follow the Guidelines provided in our resources, or make your own. After you complete the alignments, compare them and evaluate the agreement and disagreement. Why are there differences? How do Guidelines contribute to solving potential issues? Where did you have the most disagreement?
+
+**Sample Corpora**
+* DHFG: https://www.dfhg-project.org/
+* ScaifeViewer: Iliad and its various translations in English: https://scaife.perseus.org/library/urn:cts:greekLit:tlg0012.tlg001/ 
+* Bible Corpus: https://github.com/christos-c/bible-corpus/tree/master/bibles
+
