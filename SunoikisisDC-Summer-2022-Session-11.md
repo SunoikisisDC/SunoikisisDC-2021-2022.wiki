@@ -59,6 +59,6 @@ Revolution_. Ed. M. Berti. De Gruyter, Berlin 2019, 257–276. DOI: https://doi.
 
 **Sample Corpora**
 * DHFG: https://www.dfhg-project.org/
-* ScaifeViewer: Iliad and its various translations in English: https://scaife.perseus.org/library/urn:cts:greekLit:tlg0012.tlg001/ 
+* Scaife Viewer: _Iliad_ and its various translations in English: https://scaife.perseus.org/library/urn:cts:greekLit:tlg0012.tlg001/ 
 * Bible Corpus: https://github.com/christos-c/bible-corpus/tree/master/bibles
 
