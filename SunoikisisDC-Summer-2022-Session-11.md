@@ -30,6 +30,7 @@ Revolution_. Ed. M. Berti. De Gruyter, Berlin 2019, 257–276. DOI: https://doi.
 
 ### Further reading
 
+* F. Shamsian, Learning Ancient Greek in Persian through digital annotations. Digital Classicist London Seminars. Friday July 1, 2022 - 17:00 UK Time. Institute of Classical Studies London. Link: https://youtu.be/ACRkAD9AzYw 
 * Raquel de Pedro (1999). The Translatability of Texts: A Historical Overview. Meta, XLIV, 4, 1999. Available: http://www3.uji.es/~aferna/EA0921/4a-Translatability.pdf
 * C. Palladino, M. Foradi, T. Yousef. "Translation alignment for Historical Language Learning. A case study." _DHQ_ 15.3 (2021). Available: http://www.digitalhumanities.org/dhq/vol/15/3/000563/000563.html
 * C. Palladino. "Reading texts in digital environments: applications of translation alignment for Classical language learning." _Journal of Interactive Technology and Pedagogy_, 18 (2020). Available: https://jitp.commons.gc.cuny.edu/reading-texts-in-digital-environments-applications-of-translation-alignment-for-classical-language-learning/
