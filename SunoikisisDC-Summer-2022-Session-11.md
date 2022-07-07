@@ -7,7 +7,7 @@ Thursday July 7, 2022, starting at 17:15 CEST (for 90 minutes)
 
 **Youtube link**: https://youtu.be/F4upzNsyTYA
 
-**Slides**:
+[**Slides**](https://docs.google.com/presentation/d/1jcglimeXZPVwAOd6bOq0Oj7fQfM8D9Kwpd5buZWO9EQ/edit#slide=id.g13b32d0ccf2_0_311)
 
 ### Outline
 
