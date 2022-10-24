@@ -40,7 +40,7 @@ Siebel, K. (2011). Lateinischer Wortschatz als Brücke zur Mehrsprachigkeit? Ein
 
 Utz, C. (2000). Mutter Latein und unsere Schüler—Überlegungen zu Umfang und Aufbau des Wortschatzes [BWS]. Antike Literatur–Mensch, Sprache, Welt. Dialog Schule und Wissenschaft, 34, 146–172.
 
-Van de Loo, T. (2016). Wortschatzarbeit – neuere Perspektiven und schulische Praxis. Pegasus-Onlinezeitschrift, 16, 131–151.
+Van de Loo, T. (2016). Wortschatzarbeit – neuere Perspektiven und schulische Praxis. Pegasus-Onlinezeitschrift, 16, 131–151. https://doi.org/10.11588/pegas.2016.0.35254
 
 Vyatkina, N. (2016). Data-driven learning for beginners: The case of German verb-preposition collocations. ReCALL, 28(2), 207–226.
 
