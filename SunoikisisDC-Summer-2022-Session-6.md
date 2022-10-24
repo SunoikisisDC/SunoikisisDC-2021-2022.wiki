@@ -34,7 +34,7 @@ Schirok, E. (2010). Wortschatzarbeit. In T. Doepner & M. Keip (Hrsg.), Interakti
 
 Schulz, K., Beyer, A., Dreyer, M., & Kipf, S. (2020, Januar 20). A data-driven platform for creating educational content in language learning. Proceedings of the Conference on Digital Curation Technologies (Qurator 2020). QURATOR 2020 – Conference on Digital Curation Technologies, Berlin, Germany. http://ceur-ws.org/Vol-2535/paper_9.pdf
 
-Schulz, K. (2021). Building a Repository of Exercises for Learning Latin. Digital Classics Online, 7, 21–38. https://doi.org/10.11588/dco.2021.
+Schulz, K. (2021). Building a Repository of Exercises for Learning Latin. Digital Classics Online, 7, 21–38. https://doi.org/10.11588/dco.2021.7.77313
 
 Siebel, K. (2011). Lateinischer Wortschatz als Brücke zur Mehrsprachigkeit? Eine Durchsicht des Aufgabenspektrums aktueller Lateinlehrwerke. Pegasus-Onlinezeitschrift, XI(1), 102–132.
 
