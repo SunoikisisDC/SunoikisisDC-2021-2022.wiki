@@ -20,7 +20,7 @@ This led to the _South African Classical Antiquities_ (SACA) database project. T
 In this session I will demonstrate briefly the phases of data collection and solutions so far. An evaluation of the problems and suggestions for data safety, accessibility and continuity will be welcome.
 
 ### Seminar readings
-* Masters, S.  2018. ‘Museum space and displacement: collecting classical antiquities in South Africa’. In Parker, G. (ed.) _South Africa, Greece and Rome: Classical confrontations_. Cambridge, et al.: Cambridge University Press
+* Masters, S.  2017. ‘Museum space and displacement: collecting classical antiquities in South Africa’. In Parker, G. (ed.) _South Africa, Greece and Rome: Classical confrontations_. Cambridge, et al.: Cambridge University Press
 * Masters, S. & F. Naether. 2021. ‘South Africa and the Ancient World: Artefacts and Their Use in Teaching and Outreach’. In van Dijk-Coombes, R., Swanepoel, L & G. Kotze. _From Stone Age to Stellenbosch: Studies on the Ancient Near East in Honour of Izak (Sakkie) Cornelius_. Munster: Zaphon- 
 * Masters S. & T. Welman. 2015. ‘Disrupting context: Making a case for the digital curation of classical antiquities in South Africa’. _Akroterion_ 60: 83-99 [https://akroterion.journals.ac.za/pub/article/view/955](https://akroterion.journals.ac.za/pub/article/view/955)
 
