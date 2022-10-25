@@ -25,7 +25,7 @@ In this session I will demonstrate briefly the phases of data collection and sol
 * Masters S. & T. Welman. 2015. ‘Disrupting context: Making a case for the digital curation of classical antiquities in South Africa’. _Akroterion_ 60: 83-99 [https://akroterion.journals.ac.za/pub/article/view/955](https://akroterion.journals.ac.za/pub/article/view/955)
 
 ### Further reading
-* Parker, G. (ed.) _South Africa, Greece and Rome: Classical confrontations_. Cambridge, et al.: Cambridge University Press
+* Parker, G. (ed.) _South Africa, Greece and Rome: Classical confrontations_. Cambridge, et al.: Cambridge University Press 2017
 
 ### Other resources
 * _South Africa, Greece, Rome: a Digital Museum_: [https://exhibits.stanford.edu/SAGR](https://exhibits.stanford.edu/SAGR) 
