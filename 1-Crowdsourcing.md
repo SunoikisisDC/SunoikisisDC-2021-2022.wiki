@@ -16,7 +16,7 @@ This session will address some of the issues, opportunities and risks around "cr
 ### Seminar readings
 
 1. Lala Hajibayova & Kiersten F. Latham. 2017. “Exploring Museum Crowdsourcing Projects through Bordieu’s Lens.” _Knowledge Organization_ 44-7, 506-514. Available: https://www.ergon-verlag.de/isko_ko/downloads/ko_44_2017_7_e.pdf
-1. Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. Available: https://hcommons.org/deposits/download/hc:23430/CONTENT/victoria-leonard-and-sarah-e.-bond-advancing-feminism-online-sla-2019.pdf/
+1. Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. Available: https://www.nomos-elibrary.de/10.5771/0943-7444-2017-7-506.pdf?download_full_pdf=1&page=1
 
 ### Further reading
 
