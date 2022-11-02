@@ -43,7 +43,7 @@ In this session:
 #### Human-readable tables of signs
 
 - [Canterbury Tales](https://www.canterburytalesproject.org/)
-    - Original guidelines, [par. 2. The practice of this transcription](https://wiki.usask.ca/display/CTP2/Original+Transcription+Guidelines#OriginalTranscriptionGuidelines-2.Thepracticeofthistranscription) ([PDF](https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.531.655)
+    - Original guidelines, [par. 2. The practice of this transcription](https://wiki.usask.ca/display/CTP2/Original+Transcription+Guidelines#OriginalTranscriptionGuidelines-2.Thepracticeofthistranscription)
     - [Quick start transcription guide](https://wiki.usask.ca/display/CTP2/Quick+start+transcription+guide)
 - [Boccaccio's Zibaldone Laurenziano](http://rmcisadu.let.uniroma1.it/boccaccio/), ed. by R. Mordenti
     - [Table of signs](http://rmcisadu.let.uniroma1.it/boccaccio/tabellegenda.htm)
