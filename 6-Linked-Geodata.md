@@ -26,7 +26,7 @@ In this session we discuss the concept of Linked Open Data (LOD), the cornerston
 * _EuropeanaTech_ Issue 12: Pelagios. Available: https://pro.europeana.eu/page/issue-12-pelagios
 * Hugh A. Cayless (2019). "Sustaining Linked Ancient World Data." In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Available: https://doi.org/10.1515/9783110599572-004
 * Dunn, S., & Vitale, V. (2021). Linking Text and Maps: Annotation as a Critical Tool for Teaching in the Spatial Humanities. _Literary Geographies_ 7(2), 292-310. Available: https://www.literarygeographies.net/index.php/LitGeogs/article/view/253
-* Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/articles/10.5334/kula.53/
+* Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/index.php/kula/article/view/77
 * Tom Elliott and Sean Gillies (2009). "Digital Geography and Classics." _Digital Humanities Quarterly_ 3.1. Available: http://digitalhumanities.org/dhq/vol/3/1/000031/000031.html
 * _EuropeanaTech_ Issue 12: Pelagios. Available: https://pro.europeana.eu/page/issue-12-pelagios
 * Gill, T. (2004). Building semantic bridges between museums, libraries and archives: The CIDOC Conceptual Reference Model. _First Monday_ 9(5). Available: https://doi.org/10.5210/fm.v9i5.1145
