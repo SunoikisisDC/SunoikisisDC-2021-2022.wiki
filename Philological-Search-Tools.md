@@ -31,7 +31,7 @@ In this session we will present a few tools and platforms available for searchin
 * [Trismegistos Words](https://www.trismegistos.org/words/)
 * [Diogenes v.4](https://d.iogen.es/d/)
 * [Perseus Search](http://www.perseus.tufts.edu/hopper/search)
-* [Papyri.info Search](http://papyri.info/search/)
+* [Papyri.info Search](http://papyri.info/search)
 * [EAGLE search](https://www.eagle-network.eu/basic-search/)
 * [Logeion](https://logeion.uchicago.edu/)
 * [InsAph search](http://insaph.kcl.ac.uk/iaph2007/search/search_text.html)
