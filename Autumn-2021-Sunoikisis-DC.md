@@ -18,7 +18,7 @@ All sessions start at 16:15 UK/17:15 CEST/CET and last for approx 90 minutes.
 
 Individual session pages list bibliographies on each topic. For general, introductory readings see the list below:
 
-* _"Though much is taken, much abides": Recovering antiquity through innovative digital methodologies_, edited by Gabriel Bodard & Simon Mahony, _Digital Medievalist_ 4 (2008). Available: https://journal.digitalmedievalist.org/4/volume/4/issue/0/
+* _"Though much is taken, much abides": Recovering antiquity through innovative digital methodologies_, edited by Gabriel Bodard & Simon Mahony, _Digital Medievalist_ 4 (2008). Available: https://journal.digitalmedievalist.org/article/id/6969/
 * _Changing the Center of Gravity: Transforming Classical Studies Through Cyberinfrastructure_, edited by Gregory Crane & Melissa Terras. _Digital Humanities Quarterly_ 3.1 (2009). Available: http://www.digitalhumanities.org/dhq/vol/3/1/
 * _Digital Research in the Study of Classical Antiquity_, edited by Gabriel Bodard & Simon Mahony. Ashgate 2010. Some chapters available from (see comments): http://www.stoa.org/archives/1136
 * _The Digital Classicist 2013_, edited by Stuart Dunn & Simon Mahony. BICS Supplement 122. Some chapters available from (see comments): http://blog.stoa.org/archives/1937
