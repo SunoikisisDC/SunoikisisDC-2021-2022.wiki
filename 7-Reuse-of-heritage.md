@@ -11,7 +11,7 @@ Thursday February 24, 2022, starting at 16:15 GMT = 17:15 CET (for 90 minutes)
 
 ### Outline
 
-How do cultural heritage institutions make their data available for reuse, and what barriers remain? In this session, we will present an overview of contemporary open access practice (known as 'Open GLAM') and share insights into its challenges and opportunities, with a focus on real world examples.
+How do cultural heritage institutions make their data available for reuse, and what barriers remain? In this session, we present an overview of contemporary open access practice (known as 'Open GLAM') and share insights into its challenges and opportunities, with a focus on real world examples.
 
 ### Seminar readings
 
