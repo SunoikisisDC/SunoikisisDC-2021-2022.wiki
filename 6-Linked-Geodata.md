@@ -23,7 +23,6 @@ In this session we discuss the concept of Linked Open Data (LOD), the cornerston
 * Berman, M.L., Åhlfeldt, J., & Wick, M. (2012). Historical Gazetteer System Integration: CHGIS, Regnum Francorum, and GeoNames. 2016-12-10. Available: https://pdfs.semanticscholar.org/53a1/9e3be077ca259e78947f6ebdba7bf7715dd2.pdf
 * Berners-Lee, Tim, *Linked Data*, 2006. (available: https://www.w3.org/DesignIssues/LinkedData.html
 * Blaney, Jonathan, "Introduction to the Principles of Linked Open Data." In *The Programming Historian* (2017). Available: https://programminghistorian.org/lessons/intro-to-linked-data
-* _EuropeanaTech_ Issue 12: Pelagios. Available: https://pro.europeana.eu/page/issue-12-pelagios
 * Hugh A. Cayless (2019). "Sustaining Linked Ancient World Data." In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Available: https://doi.org/10.1515/9783110599572-004
 * Dunn, S., & Vitale, V. (2021). Linking Text and Maps: Annotation as a Critical Tool for Teaching in the Spatial Humanities. _Literary Geographies_ 7(2), 292-310. Available: https://www.literarygeographies.net/index.php/LitGeogs/article/view/253
 * Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/index.php/kula/article/view/77
